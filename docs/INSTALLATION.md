@@ -1,70 +1,70 @@
 <div align="center">
 
-# 📖 Installation & Anleitung
+# 📖 Installation & Guide
 
-So bringst du **GrandTheftMenu** auf deine PS5 und benutzt es.
+How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
-[⬅️ Zurück zur Übersicht](../README.md) &nbsp;·&nbsp; [Alle Funktionen](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
+[⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
 ---
 
-## ✅ Voraussetzungen
+## ✅ Requirements
 
 | | |
 |---|---|
-| 🎮 **Konsole** | PS5 oder PS5 Pro mit Jailbreak |
-| 📦 **ELF-Loader** | Ein laufender ELF-Loader, der Payloads auf **Port `9021`** annimmt (z. B. der von etaHEN oder `elfldr` aus dem ps5-payload-dev-Projekt) |
-| 💿 **Spiel** | **GTA VI, Version 01.002.001**, Title-ID **`PPSA38500`** |
-| 💻 **PC / Handy** | Ein Programm, das eine Datei an die PS5 sendet (z. B. ein Payload-Sender, `netcat` oder PS5Upload) |
-| 🌐 **Netzwerk** | PS5 und PC im selben Netzwerk. Die IP-Adresse der PS5 findest du unter *Einstellungen → Netzwerk → Verbindungsstatus* |
+| 🎮 **Console** | PS5 or PS5 Pro with a jailbreak |
+| 📦 **ELF loader** | A running ELF loader that accepts payloads on **port `9021`** (e.g. the one in etaHEN or `elfldr` from the ps5-payload-dev project) |
+| 💿 **Game** | **GTA VI, version 01.002.001**, title ID **`PPSA38500`** |
+| 💻 **PC / phone** | A tool that sends a file to the PS5 (e.g. a payload sender, `netcat` or PS5Upload) |
+| 🌐 **Network** | PS5 and PC on the same network. You find the PS5's IP address under *Settings → Network → Connection Status* |
 
-> ⚠️ Andere Spielversionen werden **nicht** unterstützt. Das Menü erkennt den Spielstand nicht und kann dann nicht starten oder das Spiel abstürzen lassen.
+> ⚠️ Other game versions are **not** supported. The menu will not find what it needs and may fail to start or crash the game.
 
 ---
 
-## ⬇️ 1. Herunterladen
+## ⬇️ 1. Download
 
-Öffne die **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** und lade **`GTM_Loader.elf`** herunter.
+Open **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and download **`GTM_Loader.elf`**.
 
 <details>
-<summary>Welche Datei brauche ich?</summary>
+<summary>Which file do I need?</summary>
 
-| Datei | Wann |
+| File | When |
 |---|---|
-| **`GTM_Loader.elf`** | Normalfall. Enthält ViceTuner und startet das Menü automatisch im Story-Modus |
-| `GTM.elf` | Du willst ViceTuner nicht oder startest ihn selbst. Erst senden, wenn der Story-Modus geladen ist |
-| `GTM_Classic_Loader.elf` / `GTM_Classic.elf` | Gleiche Funktionen, klassisches Design (ein Panel, Vorschau links) |
+| **`GTM_Loader.elf`** | The normal case. Contains ViceTuner and starts the menu on its own in story mode |
+| `GTM.elf` | You don't want ViceTuner or start it yourself. Send it only after story mode has loaded |
+| `GTM_Classic_Loader.elf` / `GTM_Classic.elf` | Same features, classic design (one panel, preview on the left) |
 
-Sende immer nur **eine** dieser Dateien.
+Only ever send **one** of these files.
 
 </details>
 
 ---
 
-## 📤 2. An die PS5 senden
+## 📤 2. Send it to the PS5
 
-1. Schalte die PS5 ein und starte den **Jailbreak** und den **ELF-Loader**.
-2. Bleib auf dem **Startbildschirm**. GTA VI darf **noch nicht** laufen.
-3. Sende `GTM_Loader.elf` an **`<IP-deiner-PS5>:9021`**.
+1. Turn on the PS5 and start the **jailbreak** and the **ELF loader**.
+2. Stay on the **home screen**. GTA VI must **not** be running yet.
+3. Send `GTM_Loader.elf` to **`<your-PS5-IP>:9021`**.
 
 <details>
-<summary>Beispiel mit netcat (Linux / macOS / WSL)</summary>
+<summary>Example with netcat (Linux / macOS / WSL)</summary>
 
 ```sh
 nc -q 1 192.168.178.50 9021 < GTM_Loader.elf
 ```
 
-`192.168.178.50` durch die IP deiner PS5 ersetzen.
+Replace `192.168.178.50` with your PS5's IP.
 
 </details>
 
 <details>
-<summary>Beispiel mit PowerShell (Windows)</summary>
+<summary>Example with PowerShell (Windows)</summary>
 
 ```powershell
-$ip = "192.168.178.50"   # IP deiner PS5
+$ip = "192.168.178.50"   # your PS5's IP
 $c = New-Object Net.Sockets.TcpClient($ip, 9021)
 $s = $c.GetStream(); $b = [IO.File]::ReadAllBytes("GTM_Loader.elf")
 $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
@@ -74,96 +74,96 @@ $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
 
 ---
 
-## 🎮 3. Spiel starten
+## 🎮 3. Start the game
 
-1. Starte **GTA VI**.
-2. Lade einen **Story-Spielstand**.
-3. Etwa **2 Sekunden** nach dem Laden startet das Menü von selbst.
-4. Öffne es mit **R3 + Touchpad-Klick**.
+1. Start **GTA VI**.
+2. Load a **story save**.
+3. About **2 seconds** after loading, the menu starts by itself.
+4. Open it with **R3 + touchpad click**.
 
-Das Menü startet auch bei jedem späteren Start von GTA VI automatisch, solange die PS5 nicht neu gestartet oder in den Ruhemodus versetzt wurde. Danach `GTM_Loader.elf` einfach erneut senden.
+The menu also starts on its own every later time you start GTA VI, as long as the PS5 has not been restarted or put into rest mode. After that, just send `GTM_Loader.elf` again.
 
 ---
 
-## 🕹️ Bedienung
+## 🕹️ Controls
 
-| Taste | Funktion |
+| Button | Action |
 |---|---|
-| **R3 + Touchpad-Klick** | Menü öffnen / schließen |
-| **L1 / R1** | Kategorie wechseln (Spieler, Waffen, Fahrzeuge …) |
-| **Steuerkreuz ↑ / ↓** | Zeile wählen |
-| **✕** | Bestätigen, Schalter umlegen, Untermenü öffnen |
-| **◯** | Zurück (auf der obersten Ebene: Menü schließen) |
-| **Steuerkreuz ← / →** | Werte und Auswahlen ändern |
-| **Steuerkreuz →** auf einer Funktion | Zeigt die Tasten dieser Funktion (z. B. No-Clip, Freecam, Tiersteuerung) |
-| **L2 / R2** | In langen Listen zum nächsten Buchstaben springen |
-| **Steuerkreuz ← 1 Sekunde halten** | Alle Mods auf einmal ausschalten |
+| **R3 + touchpad click** | Open / close the menu |
+| **L1 / R1** | Change category (Player, Weapons, Vehicles …) |
+| **D-pad ↑ / ↓** | Select a row |
+| **✕** | Confirm, toggle, open a submenu |
+| **◯** | Back (on the top level: close the menu) |
+| **D-pad ← / →** | Change values and choices |
+| **D-pad →** on a feature | Shows the buttons of that feature (e.g. no clip, freecam, animal control) |
+| **L2 / R2** | Jump to the next letter in long lists |
+| **Hold D-pad ← for 1 second** | Turn all mods off at once |
 
-**Gut zu wissen**
+**Good to know**
 
-- Unter jeder Zeile steht, was die Funktion macht.
-- Funktionen wie *Alle Waffen geben* oder *Fahrzeug sprengen* musst du **zweimal** drücken.
-- Einträge mit **(exp)** sind experimentell.
-- Eine Mission aus *Missionen* startest du, indem du sie **zweimal innerhalb von 4 Sekunden** wählst. Danach mit *Wiederholte Mission zurücksetzen* den alten Stand herstellen.
-- Der **Story-Tausch** im Model Changer wirkt erst, nachdem du einen Spielstand geladen hast.
+- The line below every row explains what it does.
+- Features like *Give all weapons* or *Explode vehicle* have to be pressed **twice**.
+- Entries marked **(exp)** are experimental.
+- To replay a mission from *Missions*, select it **twice within 4 seconds**. Afterwards, *Restore replayed mission* brings back your old state.
+- The **soft swap (story)** of the Model Changer only takes effect after you load a save.
 
 <details>
-<summary>Tasten der Sonderfunktionen</summary>
+<summary>Buttons of special features</summary>
 
-| Funktion | Tasten |
+| Feature | Buttons |
 |---|---|
-| **No-Clip** | Linker Stick bewegen · L1 / R1 runter / hoch · L3 halten = schneller |
-| **Supersprung** | ◻ springen |
-| **Freecam** | R3 + ← an/aus · Sticks bewegen/umsehen · L1 / R1 runter / hoch · L2 / R2 langsamer / schneller · ↑ / ↓ doppelte / halbe Geschwindigkeit |
-| **Ego-Perspektive** | R3 + → Ansicht wechseln |
-| **Gyro-Zielen** | L2 halten und Controller neigen |
-| **Ohne Kleidung** | ↓ + R3 Kleidung aus / an |
-| **Tiersteuerung** | R2 angreifen · ◻ springen / abheben · Linker Stick in der Luft lenken · ◻ halten = steigen · ✕ halten = schneller · ◯ landen / Angriff abbrechen · L1 Vogelkot |
+| **No clip** | Left stick to move · L1 / R1 down / up · hold L3 = faster |
+| **Super jump** | ◻ to jump |
+| **Freecam** | R3 + ← on/off · sticks move / look around · L1 / R1 down / up · L2 / R2 slower / faster · ↑ / ↓ double / half speed |
+| **First person** | R3 + → switch view |
+| **Gyro aim** | Hold L2 and tilt the controller |
+| **No clothing** | ↓ + R3 clothes off / on |
+| **Animal control** | R2 attack · ◻ jump / take off · left stick steers in the air · hold ◻ = climb · hold ✕ = faster · ◯ land / stop the attack · L1 droppings (birds) |
 
 </details>
 
 ---
 
-## ⚙️ Einstellungen & Sprache
+## ⚙️ Settings & language
 
-- **Sprache, Farben, FPS-Anzeige:** im Menü unter *Info & Anzeige*. Sprachen: Deutsch und Englisch.
-- **Anzeigemodus:** Stimmen die Farben des Menüs nicht (z. B. Rot und Blau vertauscht), stelle *Anzeigemodus* auf **Auto**.
-- Das Menü speichert seine Einstellungen auf der PS5 unter **`/data/GTM`**.
+- **Language, colours, FPS counter:** in the menu under *Info & Display*. Languages: English and German.
+- **Display mode:** if the menu's colours look wrong (e.g. red and blue swapped), set *Display Mode* to **Auto**.
+- The menu saves its settings on the PS5 in **`/data/GTM`**.
 
-### ViceTuner (nur mit `GTM_Loader.elf`)
+### ViceTuner (only with `GTM_Loader.elf`)
 
-FPS, Auflösung, 120 Hz, Frame Generation, Wetter-Fix, FOV und Ultrawide stellt **ViceTuner** ein:
+FPS, resolution, 120 Hz, frame generation, weather fix, FOV and ultrawide are set by **ViceTuner**:
 
-- im Browser: **`http://<IP-deiner-PS5>:6160`**
-- im Spiel: Menü → *Patches* → **Versteckte Einstellungen** einschalten, dann *Einstellungen → PATCHES* im Spielmenü
+- in a browser: **`http://<your-PS5-IP>:6160`**
+- in the game: menu → *Patches* → switch on **Unlock hidden settings**, then *Settings → PATCHES* in the game's menu
 
-Beide Wege zeigen immer dieselben Werte. ViceTuner speichert in `/data/vicetuner/config.txt`.
+Both always show the same values. ViceTuner saves to `/data/vicetuner/config.txt`.
 
 ---
 
-## 🛠️ Probleme lösen
+## 🛠️ Troubleshooting
 
-| Problem | Lösung |
+| Problem | Solution |
 |---|---|
-| Menü erscheint nicht | Spielversion prüfen (**01.002.001**). Den Loader **vor** dem Spielstart senden. Warten, bis der Story-Modus ganz geladen ist |
-| Meldung *ALREADY RUNNING* / Menü kommt nach erneutem Senden nicht | Das Menü läuft schon und lässt sich nicht zweimal laden. GTA VI beenden und neu starten: Der Loader startet das Menü dann von selbst wieder |
-| Farben falsch | *Info & Anzeige → Anzeigemodus* auf **Auto** |
-| Eine Funktion stört | Steuerkreuz ← 1 Sekunde halten schaltet alle Mods aus |
-| Absturz | Spiel neu starten. Die Protokolle `/data/GTM.log`, `/data/GTM/loader.log` und `/data/vicetuner/vicetuner.log` helfen bei einem Fehlerbericht |
+| The menu does not appear | Check the game version (**01.002.001**). Send the loader **before** starting the game. Wait until story mode has fully loaded |
+| *ALREADY RUNNING* / the menu does not come back after sending again | The menu is already running and cannot be loaded twice. Quit and restart GTA VI: the loader starts the menu again by itself |
+| Wrong colours | *Info & Display → Display Mode* to **Auto** |
+| A feature gets in the way | Holding D-pad ← for 1 second turns all mods off |
+| Crash | Restart the game. The logs `/data/GTM.log`, `/data/GTM/loader.log` and `/data/vicetuner/vicetuner.log` help with a bug report |
 
-Fehler gefunden? Öffne ein **[Issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)** und hänge möglichst `/data/GTM.log` an.
+Found a bug? Open an **[issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)** and attach `/data/GTM.log` if you can.
 
 ---
 
-## 🗑️ Entfernen
+## 🗑️ Removing it
 
-Das Menü installiert nichts dauerhaft. Es ist nach einem Neustart der PS5 weg.
-Um auch die Einstellungen zu löschen, entferne auf der PS5 die Ordner **`/data/GTM`** und **`/data/vicetuner`** (z. B. per FTP).
+The menu installs nothing permanently. It is gone after the PS5 restarts.
+To delete the settings too, remove the folders **`/data/GTM`** and **`/data/vicetuner`** on the PS5 (e.g. via FTP).
 
 ---
 
 <div align="center">
 
-[⬅️ Zurück zur Übersicht](../README.md)
+[⬅️ Back to overview](../README.md)
 
 </div>

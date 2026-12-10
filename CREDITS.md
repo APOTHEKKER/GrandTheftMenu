@@ -2,56 +2,56 @@
 
 # ❤️ Credits
 
-GrandTheftMenu gäbe es ohne diese Projekte und ihre Entwickler nicht. **Danke!**
+GrandTheftMenu would not exist without these projects and their developers. **Thank you!**
 
-[⬅️ Zurück zur Übersicht](README.md)
+[⬅️ Back to overview](README.md)
 
 </div>
 
 ---
 
-## 🧱 Grundlage & enthaltene Teile
+## 🧱 Foundation & included parts
 
-| Projekt | Von | Was GrandTheftMenu davon nutzt |
+| Project | By | What GrandTheftMenu uses |
 |---|---|---|
-| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | Ist in `GTM_Loader.elf` **enthalten** (Version 2.1.1): FPS-Freischaltung, 120 Hz, Frame Generation, VRR, FOV, Ultrawide, Wetter-Fix. Das Menü spricht mit seiner Weboberfläche, die dafür leicht angepasst wurde ([Änderung & Quelltext](vicetuner-patch/)). Lizenz: GPL-3.0 |
-| **[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)** | [Kuroosh](https://github.com/Kuroosh) | Die Basis des Menüs: Injector, Overlay, Fahrzeug-Spawner, Konfiguration |
-| **[Vice Suite](https://github.com/voidgrain/vice-suite)** | [voidgrain](https://github.com/voidgrain) | Vorbild für das Glas-Design der Oberfläche (Aufbau, Symbole, Animationen). Lizenz: CC BY-NC-SA |
-| **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch-Daten der Gruppen unter *Patches* (Ego-Perspektive, Freecam, Gyro-Zielen, versteckte Einstellungen u. a.) |
-| **LeonidaLoader / LeonidaMenu** (v0.4b – v0.6) | die Leonida-Entwickler | Wichtigste Referenz beim Reverse Engineering: Story-Erkennung, Missionen erneut spielen, Model Changer & Story-Tausch, Tierangriff, Waffen geben, Geld, Teleport |
+| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.1.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that ([change & source](vicetuner-patch/)). License: GPL-3.0 |
+| **[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)** | [Kuroosh](https://github.com/Kuroosh) | The base of the menu: injector, overlay, vehicle spawner, config |
+| **[Vice Suite](https://github.com/voidgrain/vice-suite)** | [voidgrain](https://github.com/voidgrain) | Model for the glass design of the interface (layout, icons, animations). License: CC BY-NC-SA |
+| **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more) |
+| **LeonidaLoader / LeonidaMenu** (v0.4b – v0.6) | the Leonida developers | The main reference for reverse engineering: story detection, mission replay, Model Changer & story swap, animal attack, giving weapons, money, teleport |
 
-## 📚 Daten & Bilder
+## 📚 Data & pictures
 
-| Quelle | Wofür |
+| Source | What for |
 |---|---|
-| **[rage.tools](https://rage.tools)** · [ragetools/vi-data](https://github.com/ragetools/vi-data) | Bilder und Daten der Fahrzeuge, Waffen und Figuren in der Vorschau, Fahrzeugnamen, Kartensymbole der Polizei |
-| **[scripthook-vi](https://github.com/modpapi/scripthook-vi)** von [modpapi](https://github.com/modpapi) | NativeDB: Namen und Prüfung der Spielfunktionen (Natives). Lizenz: GPL-3.0 |
-| **[Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans)** | Schrift der Oberfläche. Lizenz: SIL Open Font License 1.1 |
-| **[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)** | Schrift der Tastenleiste. Lizenz: SIL Open Font License 1.1 |
+| **[rage.tools](https://rage.tools)** · [ragetools/vi-data](https://github.com/ragetools/vi-data) | Pictures and data of vehicles, weapons and characters in the preview, vehicle names, police map icons |
+| **[scripthook-vi](https://github.com/modpapi/scripthook-vi)** by [modpapi](https://github.com/modpapi) | NativeDB: names and checks of the game's functions (natives). License: GPL-3.0 |
+| **[Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans)** | Interface font. License: SIL Open Font License 1.1 |
+| **[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)** | Font of the button bar. License: SIL Open Font License 1.1 |
 
-## 🛠️ Werkzeuge
+## 🛠️ Tools
 
-| Werkzeug | Wofür |
+| Tool | What for |
 |---|---|
-| **[ps5-payload-sdk](https://github.com/ps5-payload-dev/sdk)** von [ps5-payload-dev](https://github.com/ps5-payload-dev) | Compiler-Umgebung für die PS5-Payloads |
-| **ps5debug-NG** von Pharaoh2k | Kernel-Log und Speicherzugriff beim Testen |
-| **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** | Reverse Engineering |
-| **[Claude Code](https://claude.com/claude-code)** & **Codex** | KI-Assistenz bei Entwicklung, Reverse Engineering und Tests |
+| **[ps5-payload-sdk](https://github.com/ps5-payload-dev/sdk)** by [ps5-payload-dev](https://github.com/ps5-payload-dev) | Toolchain for the PS5 payloads |
+| **ps5debug-NG** by Pharaoh2k | Kernel log and memory access while testing |
+| **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)** | Reverse engineering |
+| **[Claude Code](https://claude.com/claude-code)** & **Codex** | AI assistance with development, reverse engineering and testing |
 
-## 👀 Ebenfalls angeschaut
+## 👀 Also looked at
 
-Diese Projekte haben bei der Entwicklung als Vergleich und Inspiration gedient:
+These projects served as comparison and inspiration during development:
 
-- **[LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen)** von [Lilpez](https://github.com/Lilpez)
-- **[ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg)** von [Swordpdf](https://github.com/Swordpdf)
+- **[LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen)** by [Lilpez](https://github.com/Lilpez)
+- **[ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg)** by [Swordpdf](https://github.com/Swordpdf)
 
 ---
 
 <div align="center">
 
-Du hast an einem dieser Projekte mitgearbeitet und möchtest anders genannt werden oder vermisst etwas?
-Öffne einfach ein **[Issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)**.
+Did you work on one of these projects and want to be credited differently, or is something missing?
+Just open an **[issue](https://github.com/APOTHEKKER/GrandTheftMenu/issues)**.
 
-*Grand Theft Auto VI ist eine Marke von Take-Two Interactive. GrandTheftMenu ist ein inoffizielles Fanprojekt ohne Verbindung zu Rockstar Games, Take-Two Interactive oder Sony Interactive Entertainment.*
+*Grand Theft Auto VI is a trademark of Take-Two Interactive. GrandTheftMenu is an unofficial fan project and is not affiliated with Rockstar Games, Take-Two Interactive or Sony Interactive Entertainment.*
 
 </div>

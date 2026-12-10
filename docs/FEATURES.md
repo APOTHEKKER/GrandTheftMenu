@@ -1,20 +1,22 @@
 <div align="center">
 
-# 📋 Alle Menüfunktionen
+# 📋 All Menu Features
 
-Vollständige Liste aller Einträge von **GrandTheftMenu** (Stand **v0.6.0**, 09.12.2026).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.6.0**, 2026-12-09).
 
-**11** Kategorien · **87** Seiten · **2.596** Menüeinträge · **288** Fahrzeuge · **111** Waffen · **1.071** Figuren & Tiere · **111** Missionen · **377** Bildeffekte
+**11** categories · **87** pages · **2,596** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
+
+[⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
 ---
 
-**Legende:** 🔘 Schalter (an/aus) · ▶️ Aktion (einmal ausführen) · 🔽 Auswahl · 🔢 Wert (Schieberegler) · 📂 Untermenü · ℹ️ Info
+**Legend:** 🔘 Toggle (on/off) · ▶️ Action (runs once) · 🔽 Choice · 🔢 Value (slider) · 📂 Submenu · ℹ️ Info
 
-> Einträge mit **(exp)** sind experimentell. Mit **Steuerkreuz rechts** zeigt das Menü bei vielen Funktionen die passenden Tasten an.
+> Entries marked **(exp)** are experimental. Press **D-pad right** on many features to see their buttons.
 
-## Inhalt
+## Contents
 
 - [🧍 Player](#-player)
 - [🔫 Weapons](#-weapons)
@@ -27,456 +29,456 @@ Vollständige Liste aller Einträge von **GrandTheftMenu** (Stand **v0.6.0**, 09
 - [🔧 Patches](#-patches)
 - [⭐ Vice Extras](#-vice-extras)
 - [👁️ Info & Display](#-info--display)
-- [📚 Kataloge (Fahrzeuge, Waffen, Figuren, Effekte, Missionen)](#-kataloge)
+- [📚 Catalogs (vehicles, weapons, characters, effects, missions)](#-catalogs)
 
 
 ## 🧍 Player
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Unsterblich** | God mode | 🔘 Schalter | Nichts kann dich verletzen: keine Kugeln, Explosionen, Feuer, Unfälle oder Stürze. |
-| **Schutzweste** | Armor | 🔘 Schalter | Hält deine Schutzweste dauerhaft voll. |
-| **Unsichtbar** | Invisible | 🔘 Schalter | Deine Figur wird nicht mehr angezeigt. |
-| **Wenig Schwerkraft** | Low gravity | 🔘 Schalter | Du fällst langsamer und springst weiter. |
-| **Kein Umfallen** | No ragdoll | 🔘 Schalter | Treffer und Stürze werfen dich nicht mehr um. |
-| **Schnell laufen** | Fast run | 🔘 Schalter | Du gehst und läufst schneller. |
-| **Heilen** | Heal | ▶️ Aktion | Füllt dein Leben einmal auf. |
-| **Figur säubern** | Clean player | ▶️ Aktion | Entfernt Blut und Nässe von deiner Figur. |
-| **Wiederbeleben** | Resurrect | ▶️ Aktion | Belebt deine Figur wieder. |
-| **Unendlich Luft** | Infinite breath | 🔘 Schalter | Du kannst beliebig lange tauchen. |
-| **Position einfrieren** | Freeze position | 🔘 Schalter | Deine Figur bleibt genau da, wo sie ist. |
-| **Auf dem Bike bleiben** | Stay on bike | 🔘 Schalter | Nichts wirft dich mehr vom Motorrad oder Fahrrad. |
-| **Halb durchsichtig** | Half transparent | ▶️ Aktion | Macht deine Figur halb durchsichtig. |
-| **Perfektes Zielen** | Perfect aim | ▶️ Aktion | Setzt die Treffsicherheit deiner Figur auf 100 %. |
-| **Schmutz entfernen** | Clear dirt | ▶️ Aktion | Entfernt Schmutz von deiner Figur. |
-| **Keine Kollision** | No collision | 🔘 Schalter | Deine Figur stößt nirgends mehr an. |
-| **Schwerelos** | Zero gravity | 🔘 Schalter | Schaltet die Schwerkraft für deine Figur ab. |
-| **Kollision ganz aus** | Disable collision fully | 🔘 Schalter | Schaltet jede Kollision ab, du kannst durch den Boden fallen. |
-| **Wieder sichtbar** | Reset transparency | ▶️ Aktion | Macht deine Figur wieder ganz sichtbar. |
-| **Drehen** | Spin | ▶️ Aktion | Versetzt deine Figur in Drehung. |
-| **Nach Norden drehen** | Face north | ▶️ Aktion | Dreht deine Figur nach Norden. |
-| **Beste Kampffähigkeit** | Max combat ability | ▶️ Aktion | Setzt die Kampffähigkeit deiner Figur auf die höchste Stufe. |
-| **Figur nass machen** | Soak player | ▶️ Aktion | Macht deine Figur klatschnass. |
-| **Unendlich Ausdauer** | Unlimited stamina | 🔘 Schalter | Du kannst rennen, ohne müde zu werden. |
-| **Hochschleudern** | Launch up | ▶️ Aktion | Schleudert deine Figur in die Luft. |
-| **Fähigkeiten & Teleport** | Abilities & teleport | 📂 Untermenü | Supersprung, No-Clip, Explosivgeschosse und Teleports. |
+| Feature | Type | Description |
+|---|---|---|
+| **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
+| **Armor** | 🔘 Toggle | Keeps your armor full all the time. |
+| **Invisible** | 🔘 Toggle | Your character is not shown any more. |
+| **Low gravity** | 🔘 Toggle | You fall slower and jump further. |
+| **No ragdoll** | 🔘 Toggle | Hits and crashes no longer knock you over. |
+| **Fast run** | 🔘 Toggle | You walk and run faster. |
+| **Heal** | ▶️ Action | Fills up your health once. |
+| **Clean player** | ▶️ Action | Removes blood and water from your character. |
+| **Resurrect** | ▶️ Action | Brings your character back to life. |
+| **Infinite breath** | 🔘 Toggle | You can stay under water as long as you like. |
+| **Freeze position** | 🔘 Toggle | Your character stays exactly where it is. |
+| **Stay on bike** | 🔘 Toggle | Nothing throws you off a motorbike or bicycle. |
+| **Half transparent** | ▶️ Action | Makes your character half transparent. |
+| **Perfect aim** | ▶️ Action | Sets the accuracy of your character to 100 %. |
+| **Clear dirt** | ▶️ Action | Removes dirt from your character. |
+| **No collision** | 🔘 Toggle | Your character no longer bumps into things. |
+| **Zero gravity** | 🔘 Toggle | Switches off gravity for your character. |
+| **Disable collision fully** | 🔘 Toggle | Switches off all collision, you can fall through the ground. |
+| **Reset transparency** | ▶️ Action | Makes your character fully visible again. |
+| **Spin** | ▶️ Action | Gives your character a spin. |
+| **Face north** | ▶️ Action | Turns your character to the north. |
+| **Max combat ability** | ▶️ Action | Sets the fighting skill of your character to the highest level. |
+| **Soak player** | ▶️ Action | Makes your character soaking wet. |
+| **Unlimited stamina** | 🔘 Toggle | You can sprint without getting tired. |
+| **Launch up** | ▶️ Action | Throws your character into the air. |
+| **Abilities & teleport** | 📂 Submenu | Super jump, no clip, explosive bullets and teleports. |
 
 ### Player / Abilities & teleport
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Supersprung** | Super jump | 🔘 Schalter | Springt so hoch wie unten eingestellt, mit sanfter Landung. |
-| **Sprunghöhe** | Jump height | 🔢 Wert | Wie hoch der Supersprung geht, von 2 bis 40 Meter. *(Bereich 1 bis 10)* |
-| **No-Clip** | No clip | 🔘 Schalter | Durch Wände fliegen. Steuerkreuz rechts zeigt die Tasten. |
-| **No-Clip-Tempo** | No clip speed | 🔽 Auswahl | Wie schnell du mit No-Clip fliegst.<br>**Optionen:** Slow \| Normal \| Fast \| Very fast \| Max |
-| **Explosivgeschosse** | Explosive bullets | 🔽 Auswahl | Jeder Schuss explodiert am Einschlag. Wähle die Art der Explosion.<br>**Optionen:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
-| **Zum Wegpunkt** | Teleport to waypoint | ▶️ Aktion | Bringt dich zum Wegpunkt, den du auf der Karte gesetzt hast. |
-| **10 m nach vorn** | Teleport forward 10 m | ▶️ Aktion | Versetzt dich 10 Meter nach vorn, aber nicht durch Wände. |
-| **50 m nach oben** | Teleport up 50 m | ▶️ Aktion | Versetzt dich 50 Meter nach oben in die Luft. |
-| **Nächste Person übernehmen (exp)** | Possess nearest ped (exp) | ▶️ Aktion | Du steuerst die nächste Person. Experimentell. |
-| **Nächstes Tier übernehmen (exp)** | Possess nearest animal (exp) | ▶️ Aktion | Du steuerst das nächste Tier. Experimentell. |
-| **Zurück zu meiner Figur** | Return to my character | ▶️ Aktion | Beendet die Verwandlung, du bist wieder du selbst. |
-| **Koordinaten** | Coordinates | 📂 Untermenü | Zu genauen Koordinaten teleportieren und Orte speichern. |
+| Feature | Type | Description |
+|---|---|---|
+| **Super jump** | 🔘 Toggle | Jumps as high as set below, with a soft landing. |
+| **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 40 metres. *(range 1 to 10)* |
+| **No clip** | 🔘 Toggle | Fly through walls. D-pad right shows the buttons. |
+| **No clip speed** | 🔽 Choice | How fast you fly with no clip.<br>**Options:** Slow \| Normal \| Fast \| Very fast \| Max |
+| **Explosive bullets** | 🔽 Choice | Every shot explodes where it hits. Pick the kind of explosion.<br>**Options:** Off \| Grenade \| Sticky bomb \| Molotov \| Big fire \| Hi-octane \| Car \| Plane \| Petrol pump \| Train \| Tanker \| Truck \| Helicopter \| Boat \| Rocket \| Torpedo \| Dynamite \| Dynamite stack \| Lightning \| Firework \| Gas canister \| Lantern \| Smoke \| Tear gas \| Steam \| Flame jet \| Water jet \| Extinguisher \| Bird crap |
+| **Teleport to waypoint** | ▶️ Action | Takes you to the waypoint you set on the map. |
+| **Teleport forward 10 m** | ▶️ Action | Moves you 10 metres forward, but not through walls. |
+| **Teleport up 50 m** | ▶️ Action | Moves you 50 metres up into the air. |
+| **Possess nearest ped (exp)** | ▶️ Action | You control the nearest person. Experimental. |
+| **Possess nearest animal (exp)** | ▶️ Action | You control the nearest animal. Experimental. |
+| **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
+| **Coordinates** | 📂 Submenu | Teleport to exact coordinates and save places. |
 
 ### Player / Abilities & teleport / Coordinates
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **X** | X | 🔢 Wert | West-Ost-Position des Ziels in Metern. *(Bereich -20000 bis 20000)* |
-| **Y** | Y | 🔢 Wert | Süd-Nord-Position des Ziels in Metern. *(Bereich -20000 bis 20000)* |
-| **Z** | Z | 🔢 Wert | Höhe des Ziels in Metern. *(Bereich -500 bis 5000)* |
-| **Zu X Y Z springen** | Go to X Y Z | ▶️ Aktion | Bringt dich zu den oben eingestellten Koordinaten. |
-| **Position nach X Y Z kopieren** | Copy current position to X Y Z | ▶️ Aktion | Schreibt deine jetzige Position in X, Y und Z. |
-| **Speicherplatz** | Slot | 🔢 Wert | Welcher der 9 Plätze benutzt wird. Sie gehen beim Beenden verloren. *(Bereich 1 bis 9)* |
-| **Position speichern** | Save position to slot | ▶️ Aktion | Merkt sich deine Position im gewählten Platz. |
-| **Zum Speicherplatz** | Go to slot | ▶️ Aktion | Bringt dich zum gespeicherten Ort. |
+| Feature | Type | Description |
+|---|---|---|
+| **X** | 🔢 Value | West-east position of the target in metres. *(range -20000 to 20000)* |
+| **Y** | 🔢 Value | South-north position of the target in metres. *(range -20000 to 20000)* |
+| **Z** | 🔢 Value | Height of the target in metres. *(range -500 to 5000)* |
+| **Go to X Y Z** | ▶️ Action | Takes you to the coordinates set above. |
+| **Copy current position to X Y Z** | ▶️ Action | Writes where you are now into X, Y and Z. |
+| **Slot** | 🔢 Value | Which of the 9 places to use. They are lost when you quit. *(range 1 to 9)* |
+| **Save position to slot** | ▶️ Action | Remembers where you are in the chosen place. |
+| **Go to slot** | ▶️ Action | Takes you to the saved place. |
 
 ## 🔫 Weapons
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Waffe geben** | Give weapon | 📂 Untermenü | Eine einzelne Waffe aussuchen, nach Art sortiert. |
-| **Ausrüstungen** | Loadouts | 📂 Untermenü | Fertige Waffensets des Spiels. |
-| **Alle Waffen geben** | Give all weapons | ▶️ Aktion | Gibt dir jede Waffe. Zweimal drücken. |
-| **Alle Waffen tragen** | Carry every gun | 🔘 Schalter | Keine Grenze, wie viele Waffen du bei dir trägst. |
-| **Nächste getragene Waffe** | Next carried gun | ▶️ Aktion | Nimmt die nächste getragene Waffe in die Hand. |
-| **Geschossart** | Bullet type | 🔽 Auswahl | Deine Waffe verschießt etwas anderes, zum Beispiel Raketen.<br>**Optionen:** Off \| Rocket \| Grenade \| Flare \| Stun \| Spear \| Railgun \| Railgun XL |
-| **Munition auffüllen** | Refill ammo | ▶️ Aktion | Füllt die Munition der Waffe in deiner Hand auf. |
-| **Unendlich Munition** | Infinite ammo | 🔘 Schalter | Du musst die Waffe in deiner Hand nie nachladen. |
-| **Unendlich Munition (alle)** | Infinite ammo (all) | 🔘 Schalter | Endlose Munition für alle deine Waffen. |
-| **Waffen fallen lassen** | Allow weapon drop | 🔘 Schalter | Du kannst jede Waffe ablegen, auch solche, die das Spiel sonst behält. |
-| **Waffe verstecken** | Hide weapon | 🔘 Schalter | Die Waffe in deiner Hand wird nicht angezeigt. |
+| Feature | Type | Description |
+|---|---|---|
+| **Give weapon** | 📂 Submenu | Pick a single weapon, sorted by kind. |
+| **Loadouts** | 📂 Submenu | Ready-made weapon sets of the game. |
+| **Give all weapons** | ▶️ Action | Gives you every weapon. Press twice. |
+| **Carry every gun** | 🔘 Toggle | No limit on how many weapons you carry. |
+| **Next carried gun** | ▶️ Action | Takes the next weapon you carry into your hand. |
+| **Bullet type** | 🔽 Choice | Your gun fires something else, for example rockets.<br>**Options:** Off \| Rocket \| Grenade \| Flare \| Stun \| Spear \| Railgun \| Railgun XL |
+| **Refill ammo** | ▶️ Action | Fills up the ammo of the weapon in your hand. |
+| **Infinite ammo** | 🔘 Toggle | You never have to reload the weapon in your hand. |
+| **Infinite ammo (all)** | 🔘 Toggle | Endless ammo for every weapon you own. |
+| **Allow weapon drop** | 🔘 Toggle | Lets you drop any weapon, also ones the game normally keeps. |
+| **Hide weapon** | 🔘 Toggle | The weapon in your hand is not shown. |
 
 ### Weapons / Give weapon
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Pistolen** | Pistols | 📂 Untermenü | Kleine Handfeuerwaffen. |
-| **Revolver** | Revolvers | 📂 Untermenü | Handfeuerwaffen mit Trommel. |
-| **Maschinenpistolen** | SMGs | 📂 Untermenü | Schnelle, leichte Automatikwaffen. |
-| **Schrotflinten** | Shotguns | 📂 Untermenü | Stark auf kurze Entfernung. |
-| **Gewehre** | Rifles | 📂 Untermenü | Sturm- und Jagdgewehre. |
-| **Scharfschützen & MG** | Snipers & LMG | 📂 Untermenü | Scharfschützengewehre und Maschinengewehre. |
-| **Werfer** | Launchers | 📂 Untermenü | Raketen- und Granatwerfer. |
-| **Wurfwaffen** | Throwables | 📂 Untermenü | Granaten, Molotows und Bomben. |
-| **Spezial** | Special | 📂 Untermenü | Elektroschocker, Leuchtpistole und Arcade-Waffen. |
-| **Nahkampf** | Melee | 📂 Untermenü | Messer, Schläger und Werkzeuge für den Nahkampf. |
-| **Sport** | Sports | 📂 Untermenü | Sportgeräte, im Spawner Sportwagen. |
-| **Werkzeuge** | Tools | 📂 Untermenü | Fernglas, Kamera, Angel und mehr. |
+| Feature | Type | Description |
+|---|---|---|
+| **Pistols** | 📂 Submenu | Small handguns. |
+| **Revolvers** | 📂 Submenu | Handguns with a drum. |
+| **SMGs** | 📂 Submenu | Fast and light automatic weapons. |
+| **Shotguns** | 📂 Submenu | Strong at close range. |
+| **Rifles** | 📂 Submenu | Assault and hunting rifles. |
+| **Snipers & LMG** | 📂 Submenu | Sniper rifles and machine guns. |
+| **Launchers** | 📂 Submenu | Rocket and grenade launchers. |
+| **Throwables** | 📂 Submenu | Grenades, Molotovs and bombs. |
+| **Special** | 📂 Submenu | Stun gun, flare gun and arcade weapons. |
+| **Melee** | 📂 Submenu | Knives, bats and tools for close combat. |
+| **Sports** | 📂 Submenu | Sports gear, and sports cars in the spawner. |
+| **Tools** | 📂 Submenu | Binoculars, camera, fishing rod and more. |
 
 ## 💰 Money
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Bargeld +1.000 $** | Cash +$1K | ▶️ Aktion | 1.000 $ in die Geldbörse. Dort passen höchstens 20.000 $ hinein. |
-| **Bargeld +10.000 $** | Cash +$10K | ▶️ Aktion | 10.000 $ in die Geldbörse. Dort passen höchstens 20.000 $ hinein. |
-| **Bargeld +100.000 $** | Cash +$100K | ▶️ Aktion | Füllt die Geldbörse. Dort passen höchstens 20.000 $ hinein. |
-| **Bargeld +1 Mio. $** | Cash +$1M | ▶️ Aktion | Füllt die Geldbörse. Dort passen höchstens 20.000 $ hinein. |
-| **Bargeld +10 Mio. $** | Cash +$10M | ▶️ Aktion | Füllt die Geldbörse. Dort passen höchstens 20.000 $ hinein. |
-| **Bank +1.000 $** | Bank +$1K | ▶️ Aktion | 1.000 $ auf dein Bankkonto, bis zu seiner Grenze. |
-| **Bank +10.000 $** | Bank +$10K | ▶️ Aktion | 10.000 $ auf dein Bankkonto, bis zu seiner Grenze. |
-| **Bank +100.000 $** | Bank +$100K | ▶️ Aktion | 100.000 $ auf dein Bankkonto, bis zu seiner Grenze. |
-| **Bank +1 Mio. $** | Bank +$1M | ▶️ Aktion | 1 Million $ auf dein Bankkonto, bis zu seiner Grenze. |
-| **Bank +10 Mio. $** | Bank +$10M | ▶️ Aktion | Füllt dein Bankkonto bis zu seiner Grenze. |
+| Feature | Type | Description |
+|---|---|---|
+| **Cash +$1K** | ▶️ Action | Adds $1,000 to your wallet. It holds $20,000 at most. |
+| **Cash +$10K** | ▶️ Action | Adds $10,000 to your wallet. It holds $20,000 at most. |
+| **Cash +$100K** | ▶️ Action | Fills up your wallet. It holds $20,000 at most. |
+| **Cash +$1M** | ▶️ Action | Fills up your wallet. It holds $20,000 at most. |
+| **Cash +$10M** | ▶️ Action | Fills up your wallet. It holds $20,000 at most. |
+| **Bank +$1K** | ▶️ Action | Adds $1,000 to your bank account, up to its limit. |
+| **Bank +$10K** | ▶️ Action | Adds $10,000 to your bank account, up to its limit. |
+| **Bank +$100K** | ▶️ Action | Adds $100,000 to your bank account, up to its limit. |
+| **Bank +$1M** | ▶️ Action | Adds $1 million to your bank account, up to its limit. |
+| **Bank +$10M** | ▶️ Action | Fills up your bank account, up to its limit. |
 
 ## 🚗 Vehicles
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Fahrzeug-Spawner** | Vehicle Spawner | 📂 Aufklappbar | Jedes Fahrzeug des Spiels neben dich stellen. |
-| **Direkt einsteigen** | Warp Into Vehicle | 🔘 Schalter | Du sitzt sofort im neuen Fahrzeug. |
-| **Altes Fahrzeug entfernen** | Delete Previous Vehicle | 🔘 Schalter | Entfernt das zuletzt gespawnte Fahrzeug, wenn ein neues kommt. |
-| **Supersportwagen** | Supercars | 📂 Untermenü | Die schnellsten Autos. |
-| **Sport** | Sports | 📂 Untermenü | Sportgeräte, im Spawner Sportwagen. |
-| **Muscle-Cars** | Muscle | 📂 Untermenü | Amerikanische Muscle-Cars. |
-| **SUVs & Gelände** | SUVs & Offroad | 📂 Untermenü | Autos fürs Gelände. |
-| **Limousinen & Kleinwagen** | Sedans & Compacts | 📂 Untermenü | Alltagsautos. |
-| **Motorräder & Fahrräder** | Bikes & Cycles | 📂 Untermenü | Motorräder und Fahrräder. |
-| **Hubschrauber & Flugzeuge** | Helicopters & Planes | 📂 Untermenü | Alles, was fliegt. |
-| **Boote** | Boats | 📂 Untermenü | Boote und Jetskis. Am besten im Wasser spawnen. |
-| **Einsatz & Militär** | Emergency & Military | 📂 Untermenü | Polizei, Feuerwehr, Rettung und Armee. |
-| **Nutzfahrzeuge** | Commercial & Utility | 📂 Untermenü | Lkw, Transporter und Arbeitsfahrzeuge. |
-| **Fahrzeug reparieren** | Repair vehicle | ▶️ Aktion | Repariert alle Schäden. |
-| **Motor an** | Engine on | ▶️ Aktion | Startet den Motor. |
-| **Türen verriegeln** | Lock doors | ▶️ Aktion | Niemand sonst kann einsteigen. |
-| **Fahrzeug waschen** | Clean vehicle | ▶️ Aktion | Wäscht den Schmutz ab. |
-| **Höchsttempo erhöhen** | Boost top speed | ▶️ Aktion | Erhöht die Höchstgeschwindigkeit dieses Fahrzeugs. |
-| **Robustes Fahrzeug** | Strong vehicle | ▶️ Aktion | Das Fahrzeug hält mehr Schaden aus. |
-| **Nach vorn schießen** | Launch forward | ▶️ Aktion | Schießt das Fahrzeug mit hohem Tempo nach vorn. |
-| **Volle Fahrzeug-Gesundheit** | Max vehicle health | ▶️ Aktion | Setzt Karosserie und Motor auf volle Gesundheit. |
-| **Türen schließen** | Close doors | ▶️ Aktion | Schließt alle Türen. |
-| **Nicht mehr gestohlen** | Clear stolen flag | ▶️ Aktion | Die Polizei hält das Fahrzeug nicht mehr für gestohlen. |
-| **Kugelsichere Reifen** | Bulletproof tyres | 🔘 Schalter | Die Reifen können nicht platzen. |
-| **Licht an** | Lights on | ▶️ Aktion | Schaltet die Scheinwerfer ein. |
-| **Alarm auslösen** | Trigger alarm | ▶️ Aktion | Löst die Alarmanlage aus. |
-| **Keine sichtbaren Schäden** | No visual damage | 🔘 Schalter | Keine Dellen und Kratzer. |
-| **Unzerstörbare Räder** | Unbreakable wheels | 🔘 Schalter | Die Räder bleiben dran. |
-| **Unzerstörbare Lichter** | Unbreakable lights | 🔘 Schalter | Die Lichter gehen nicht kaputt. |
-| **Fahrzeug schwerelos** | Vehicle no gravity | 🔘 Schalter | Schaltet die Schwerkraft für das Fahrzeug ab. |
-| **Sirene stumm** | Mute sirens | 🔘 Schalter | Blaulicht ohne Ton. |
-| **Teile fallen nicht ab** | No part break | 🔘 Schalter | Türen, Motorhaube und Stoßstangen bleiben dran. |
-| **Motor läuft weiter** | Keep engine on | 🔘 Schalter | Der Motor läuft weiter, wenn du aussteigst. |
-| **Als Eigentum markieren** | Mark vehicle owned | ▶️ Aktion | Das Spiel behandelt das Fahrzeug als deins. Es kommt nicht in die Garage. |
-| **Aufkleber entfernen** | Remove decals | ▶️ Aktion | Entfernt Einschusslöcher und Spuren vom Lack. |
-| **Voller Tank** | Full fuel | ▶️ Aktion | Füllt den Tank auf. |
-| **Schmutz zurücksetzen** | Reset dirt | ▶️ Aktion | Entfernt jede Art von Schmutz auf einmal. |
-| **Fahrzeug lahmlegen** | Disable vehicle | 🔘 Schalter | Das Fahrzeug fährt nicht, solange das an ist. |
-| **Weitere Aktionen** | More actions | 📂 Untermenü | Nitro, Türen, Reifen, Sitze und Explosion. |
-| **Fahrverhalten** | Handling | 📂 Untermenü | Leistung, Bremsen, Haftung und Gewicht ändern. |
+| Feature | Type | Description |
+|---|---|---|
+| **Vehicle Spawner** | 📂 Unfolds | Put any vehicle of the game next to you. |
+| **Warp Into Vehicle** | 🔘 Toggle | You sit in the new vehicle right away. |
+| **Delete Previous Vehicle** | 🔘 Toggle | Removes the last spawned vehicle when a new one comes. |
+| **Supercars** | 📂 Submenu | The fastest cars. |
+| **Sports** | 📂 Submenu | Sports gear, and sports cars in the spawner. |
+| **Muscle** | 📂 Submenu | American muscle cars. |
+| **SUVs & Offroad** | 📂 Submenu | Cars for rough ground. |
+| **Sedans & Compacts** | 📂 Submenu | Everyday cars. |
+| **Bikes & Cycles** | 📂 Submenu | Motorbikes and bicycles. |
+| **Helicopters & Planes** | 📂 Submenu | Everything that flies. |
+| **Boats** | 📂 Submenu | Boats and jet skis. Spawn them in the water. |
+| **Emergency & Military** | 📂 Submenu | Police, fire brigade, ambulance and army. |
+| **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
+| **Repair vehicle** | ▶️ Action | Repairs all damage. |
+| **Engine on** | ▶️ Action | Starts the engine. |
+| **Lock doors** | ▶️ Action | Nobody else can get in. |
+| **Clean vehicle** | ▶️ Action | Washes off the dirt. |
+| **Boost top speed** | ▶️ Action | Raises the top speed of this vehicle. |
+| **Strong vehicle** | ▶️ Action | Makes the vehicle take more damage before it breaks. |
+| **Launch forward** | ▶️ Action | Shoots the vehicle forward at high speed. |
+| **Max vehicle health** | ▶️ Action | Sets body and engine to full health. |
+| **Close doors** | ▶️ Action | Closes all doors. |
+| **Clear stolen flag** | ▶️ Action | The police no longer sees the vehicle as stolen. |
+| **Bulletproof tyres** | 🔘 Toggle | The tyres cannot burst. |
+| **Lights on** | ▶️ Action | Switches the headlights on. |
+| **Trigger alarm** | ▶️ Action | Sets off the car alarm. |
+| **No visual damage** | 🔘 Toggle | No dents and scratches. |
+| **Unbreakable wheels** | 🔘 Toggle | The wheels stay on. |
+| **Unbreakable lights** | 🔘 Toggle | The lights do not break. |
+| **Vehicle no gravity** | 🔘 Toggle | Switches off gravity for the vehicle. |
+| **Mute sirens** | 🔘 Toggle | Blue lights without the sound. |
+| **No part break** | 🔘 Toggle | Doors, bonnet and bumpers stay on. |
+| **Keep engine on** | 🔘 Toggle | The engine keeps running when you get out. |
+| **Mark vehicle owned** | ▶️ Action | The game treats the vehicle as yours. It does not go to the garage. |
+| **Remove decals** | ▶️ Action | Removes bullet holes and marks from the paint. |
+| **Full fuel** | ▶️ Action | Fills up the tank. |
+| **Reset dirt** | ▶️ Action | Removes every kind of dirt at once. |
+| **Disable vehicle** | 🔘 Toggle | The vehicle cannot be driven while this is on. |
+| **More actions** | 📂 Submenu | Nitro, doors, tyres, seats and explosion. |
+| **Handling** | 📂 Submenu | Change power, brakes, grip and weight. |
 
 ### Vehicles / More actions
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Nitro-Schub** | Nitro boost | ▶️ Aktion | Ein kräftiger Schub nach vorn. |
-| **Nitro-Einbau (exp)** | Nitro mod (exp) | 🔘 Schalter | Baut die Nitro-Anlage des Spiels ein. Experimentell. |
-| **Alle Türen öffnen** | Open all doors | ▶️ Aktion | Öffnet Türen, Motorhaube und Kofferraum. |
-| **Tür Nr. öffnen** | Open door # | 🔢 Wert | Öffnet die Tür mit dieser Nummer. *(Bereich 0 bis 5)* |
-| **Alarm aus** | Stop alarm | ▶️ Aktion | Schaltet die Alarmanlage ab. |
-| **Reifen platzen (exp)** | Burst tyres (exp) | ▶️ Aktion | Lässt alle Reifen platzen. Experimentell. |
-| **Reifen reparieren** | Fix tyres | ▶️ Aktion | Repariert alle Reifen. |
-| **Motor aus** | Kill engine | ▶️ Aktion | Stellt den Motor ab. |
-| **Sofort anhalten** | Instant stop | ▶️ Aktion | Das Fahrzeug steht sofort still. |
-| **Aufrecht stellen** | Flip upright | ▶️ Aktion | Stellt ein umgekipptes Fahrzeug wieder auf die Räder. |
-| **Fahrzeug sprengen** | Explode vehicle | ▶️ Aktion | Sprengt das Fahrzeug. Zweimal drücken. |
-| **Ins letzte Fahrzeug (exp)** | Warp into last vehicle (exp) | ▶️ Aktion | Setzt dich in dein zuletzt benutztes Fahrzeug. Experimentell. |
-| **Nächster Sitz (exp)** | Next seat (exp) | ▶️ Aktion | Setzt dich auf den nächsten freien Platz. Experimentell. |
+| Feature | Type | Description |
+|---|---|---|
+| **Nitro boost** | ▶️ Action | A strong push forward. |
+| **Nitro mod (exp)** | 🔘 Toggle | Fits the nitro kit of the game. Experimental. |
+| **Open all doors** | ▶️ Action | Opens doors, bonnet and boot. |
+| **Open door #** | 🔢 Value | Opens the door with this number. *(range 0 to 5)* |
+| **Stop alarm** | ▶️ Action | Stops the car alarm. |
+| **Burst tyres (exp)** | ▶️ Action | Bursts all tyres. Experimental. |
+| **Fix tyres** | ▶️ Action | Repairs all tyres. |
+| **Kill engine** | ▶️ Action | Stops the engine. |
+| **Instant stop** | ▶️ Action | The vehicle stands still at once. |
+| **Flip upright** | ▶️ Action | Puts an overturned vehicle back on its wheels. |
+| **Explode vehicle** | ▶️ Action | Blows up the vehicle. Press twice. |
+| **Warp into last vehicle (exp)** | ▶️ Action | Puts you into the vehicle you used last. Experimental. |
+| **Next seat (exp)** | ▶️ Action | Moves you to the next free seat. Experimental. |
 
 ### Vehicles / Handling
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Motorleistung %** | Engine power % | 🔢 Wert | Leistung des Motors. 100 ist normal. *(Bereich 10 bis 500)* |
-| **Bremskraft %** | Brake force % | 🔢 Wert | Wie stark das Fahrzeug bremst. 100 ist normal. *(Bereich 10 bis 500)* |
-| **Handbremse %** | Handbrake % | 🔢 Wert | Stärke der Handbremse. 100 ist normal. *(Bereich 10 bis 500)* |
-| **Haftung %** | Grip % | 🔢 Wert | Wie gut die Reifen haften. 100 ist normal. *(Bereich 30 bis 300)* |
-| **Haftung beim Rutschen %** | Slide grip % | 🔢 Wert | Haftung im Rutschen: weniger hilft beim Driften. *(Bereich 30 bis 300)* |
-| **Gewicht %** | Mass % | 🔢 Wert | Gewicht des Fahrzeugs. 100 ist normal. *(Bereich 25 bis 500)* |
-| **Bodenfreiheit cm** | Ride height cm | 🔢 Wert | Hebt oder senkt die Karosserie. 0 ist normal. *(Bereich -10 bis 40)* |
-| **Lenkeinschlag %** | Steering lock % | 🔢 Wert | Wie weit die Räder einschlagen. 100 ist normal. *(Bereich 20 bis 150)* |
-| **Fahrverhalten zurücksetzen** | Reset handling | ▶️ Aktion | Setzt alles auf dieser Seite wieder auf normal. |
+| Feature | Type | Description |
+|---|---|---|
+| **Engine power %** | 🔢 Value | Power of the engine. 100 is normal. *(range 10 to 500)* |
+| **Brake force %** | 🔢 Value | How hard the vehicle brakes. 100 is normal. *(range 10 to 500)* |
+| **Handbrake %** | 🔢 Value | Strength of the handbrake. 100 is normal. *(range 10 to 500)* |
+| **Grip %** | 🔢 Value | How well the tyres hold the road. 100 is normal. *(range 30 to 300)* |
+| **Slide grip %** | 🔢 Value | Grip while sliding: less is better for drifting. *(range 30 to 300)* |
+| **Mass %** | 🔢 Value | Weight of the vehicle. 100 is normal. *(range 25 to 500)* |
+| **Ride height cm** | 🔢 Value | Raises or lowers the body. 0 is normal. *(range -10 to 40)* |
+| **Steering lock %** | 🔢 Value | How far the wheels turn. 100 is normal. *(range 20 to 150)* |
+| **Reset handling** | ▶️ Action | Sets everything on this page back to normal. |
 
 ## 🐾 Model Changer
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Modus** | Mode | 🔽 Auswahl | Sofort: direkt verwandeln. Story-Tausch: bleibt in der Story, danach Spielstand laden.<br>**Optionen:** Become now \| Soft swap (story) |
-| **Zurück zu meiner Figur** | Return to my character | ▶️ Aktion | Beendet die Verwandlung, du bist wieder du selbst. |
-| **Story-Tausch aus** | Soft swap off | ▶️ Aktion | Beendet den Story-Tausch. Danach einen Spielstand laden. |
-| **Tiersteuerung** | Animal control | 🔘 Schalter | Als Tier: angreifen, springen und fliegen. Steuerkreuz rechts zeigt die Tasten. |
-| **Laut-Taste** | Sound button | 🔽 Auswahl | Diese Taste macht die Laute deines Tiers oder deiner Person.<br>**Optionen:** Off \| D-pad left \| D-pad right \| D-pad down \| L3 |
-| **Hunde** | Dogs | 📂 Untermenü | Hunde aller Rassen. |
-| **Säugetiere** | Mammals | 📂 Untermenü | Wild- und Nutztiere, Katzen und mehr. |
-| **Vögel** | Birds | 📂 Untermenü | Vögel. Die meisten können fliegen. |
-| **Fische & Meer** | Fish & sea | 📂 Untermenü | Fische, Haie, Delfine und Wale. |
-| **Reptilien & Amphibien** | Reptiles & amphibians | 📂 Untermenü | Alligatoren, Schlangen, Echsen und Frösche. |
-| **Story-Figuren 1/3** | Story characters 1/3 | 📂 Untermenü | Personen aus der Story, Teil 1. |
-| **Story-Figuren 2/3** | Story characters 2/3 | 📂 Untermenü | Personen aus der Story, Teil 2. |
-| **Story-Figuren 3/3** | Story characters 3/3 | 📂 Untermenü | Personen aus der Story, Teil 3. |
-| **Passanten** | Street people | 📂 Untermenü | Leute, die dir auf der Straße begegnen. |
-| **Missions- & Event-Figuren 1/5** | Mission & event characters 1/5 | 📂 Untermenü | Personen aus Missionen und Events, Teil 1. |
-| **Missions- & Event-Figuren 2/5** | Mission & event characters 2/5 | 📂 Untermenü | Personen aus Missionen und Events, Teil 2. |
-| **Missions- & Event-Figuren 3/5** | Mission & event characters 3/5 | 📂 Untermenü | Personen aus Missionen und Events, Teil 3. |
-| **Missions- & Event-Figuren 4/5** | Mission & event characters 4/5 | 📂 Untermenü | Personen aus Missionen und Events, Teil 4. |
-| **Missions- & Event-Figuren 5/5** | Mission & event characters 5/5 | 📂 Untermenü | Personen aus Missionen und Events, Teil 5. |
+| Feature | Type | Description |
+|---|---|---|
+| **Mode** | 🔽 Choice | Become now: change at once. Soft swap: for the story, load a save afterwards.<br>**Options:** Become now \| Soft swap (story) |
+| **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
+| **Soft swap off** | ▶️ Action | Ends the soft swap. Load a save afterwards. |
+| **Animal control** | 🔘 Toggle | As an animal: attack, jump and fly. D-pad right shows the buttons. |
+| **Sound button** | 🔽 Choice | This button makes the sounds of your animal or person.<br>**Options:** Off \| D-pad left \| D-pad right \| D-pad down \| L3 |
+| **Dogs** | 📂 Submenu | Dogs of all breeds. |
+| **Mammals** | 📂 Submenu | Wild and farm animals, cats and more. |
+| **Birds** | 📂 Submenu | Birds. Most of them can fly. |
+| **Fish & sea** | 📂 Submenu | Fish, sharks, dolphins and whales. |
+| **Reptiles & amphibians** | 📂 Submenu | Alligators, snakes, lizards and frogs. |
+| **Story characters 1/3** | 📂 Submenu | People from the story, part 1. |
+| **Story characters 2/3** | 📂 Submenu | People from the story, part 2. |
+| **Story characters 3/3** | 📂 Submenu | People from the story, part 3. |
+| **Street people** | 📂 Submenu | People you meet on the street. |
+| **Mission & event characters 1/5** | 📂 Submenu | People from missions and events, part 1. |
+| **Mission & event characters 2/5** | 📂 Submenu | People from missions and events, part 2. |
+| **Mission & event characters 3/5** | 📂 Submenu | People from missions and events, part 3. |
+| **Mission & event characters 4/5** | 📂 Submenu | People from missions and events, part 4. |
+| **Mission & event characters 5/5** | 📂 Submenu | People from missions and events, part 5. |
 
 ## 🛡️ Bodyguards
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Anzahl** | Count | 🔢 Wert | Wie viele Leibwächter kommen, höchstens 7. *(Bereich 1 bis 7)* |
-| **Aussehen** | Model | 🔽 Auswahl | Wer deine Leibwächter sind. *(Vorschau angebunden)*<br>**Optionen:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
-| **Waffe** | Weapon | 🔽 Auswahl | Die Waffe deiner Leibwächter. *(Vorschau angebunden)*<br>**Optionen:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
-| **Unverwundbar** | Invincible | 🔘 Schalter | Deine Leibwächter können nicht verletzt werden. |
-| **Leibwächter rufen (exp)** | Spawn bodyguards (exp) | ▶️ Aktion | Holt die oben gewählten Leibwächter. Experimentell. |
-| **Folgt mir** | Follow me | ▶️ Aktion | Deine Leibwächter folgen dir wieder. |
-| **In mein Fahrzeug** | Enter my vehicle | ▶️ Aktion | Setzt deine Leibwächter in dein Fahrzeug. |
-| **Alle entfernen** | Delete all | ▶️ Aktion | Entfernt alle Leibwächter. |
-| **Alle töten** | Kill all | ▶️ Aktion | Tötet alle Leibwächter. |
+| Feature | Type | Description |
+|---|---|---|
+| **Count** | 🔢 Value | How many bodyguards come, 7 at most. *(range 1 to 7)* |
+| **Model** | 🔽 Choice | Who your bodyguards are. *(with preview)*<br>**Options:** Armored SWAT \| Coast guard \| Coast guard tac \| Coast guard F \| Security \| Security F \| LPL security \| Priv security \| Bodyguard \| Penthouse sec \| Dirty cop \| Dirty cop 2 \| Dirty cop F \| Guardia \| Guardia F \| Cartel |
+| **Weapon** | 🔽 Choice | The weapon your bodyguards carry. *(with preview)*<br>**Options:** None \| Girardi ES9 \| AdB PD-90 \| Moreland 850 \| Duke 556 \| Kozlov KZ-59 \| AdB M350 |
+| **Invincible** | 🔘 Toggle | Your bodyguards cannot be hurt. |
+| **Spawn bodyguards (exp)** | ▶️ Action | Brings the bodyguards chosen above. Experimental. |
+| **Follow me** | ▶️ Action | Your bodyguards follow you again. |
+| **Enter my vehicle** | ▶️ Action | Puts your bodyguards into your vehicle. |
+| **Delete all** | ▶️ Action | Removes all bodyguards. |
+| **Kill all** | ▶️ Action | Kills all bodyguards. |
 
 ## 🌴 World
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Fahndung löschen** | Clear wanted | ▶️ Aktion | Entfernt alle Fahndungssterne. |
-| **Fahndungslevel** | Wanted level | 🔢 Wert | Wie viele Sterne du gerade hast. *(Bereich 0 bis 5)* |
-| **Nie gesucht** | Never wanted | 🔘 Schalter | Du bekommst nie einen Fahndungsstern. |
-| **Polizei auf der Karte** | Show police on map | 🔽 Auswahl | Aus: wie GTA VI. Fahndung: solange du Sterne hast („Nie gesucht“ muss aus sein). Dauerhaft: immer.<br>**Optionen:** Off \| Wanted (GTA V) \| Permanent |
-| **Polizei-Reichweite (m)** | Police range (m) | 🔢 Wert | Bis zu welcher Entfernung Polizei auf Karte und Minimap erscheint. *(Bereich 50 bis 1000)* |
-| **Wetter** | Weather | 📂 Untermenü | Das Wetter ändern und behalten. |
-| **Uhrzeit** | Time | 📂 Untermenü | Die Tageszeit stellen oder anhalten. |
-| **Verkehr** | Traffic | 📂 Untermenü | Wie viele Autos unterwegs sind. |
-| **Bildeffekte** | Post effects | 📂 Untermenü | Farbfilter, Bildschirmeffekte und Nebel. |
-| **Spieltempo %** | Time scale % | 🔢 Wert | Zeitlupe: 100 ist normales Tempo. *(Bereich 10 bis 100)* |
-| **Keine Streifen** | No random cops | 🔘 Schalter | Es erscheinen keine Polizeistreifen von allein. |
-| **Fahndung abschalten** | Disable wanted | 🔘 Schalter | Schaltet das Fahndungssystem für dich ab. |
-| **Fahndung unterdrücken** | Suppress wanted | 🔘 Schalter | Straftaten geben keine Sterne, solange das an ist. |
-| **Alle fliehen** | Everyone flees | 🔘 Schalter | Die Leute laufen vor dir weg. |
-| **Panik beenden** | Clear panic | ▶️ Aktion | Beruhigt die Leute um dich herum. |
-| **Fahndungshärte zurücksetzen** | Reset wanted difficulty | ▶️ Aktion | Setzt die Härte der Polizei auf normal zurück. |
+| Feature | Type | Description |
+|---|---|---|
+| **Clear wanted** | ▶️ Action | Removes all wanted stars. |
+| **Wanted level** | 🔢 Value | How many stars you have right now. *(range 0 to 5)* |
+| **Never wanted** | 🔘 Toggle | You never get a wanted star. |
+| **Show police on map** | 🔽 Choice | Off: like GTA VI. Wanted: while you have stars (Never wanted must be off). Permanent: always.<br>**Options:** Off \| Wanted (GTA V) \| Permanent |
+| **Police range (m)** | 🔢 Value | Up to which distance police is shown on map and minimap. *(range 50 to 1000)* |
+| **Weather** | 📂 Submenu | Change the weather and keep it. |
+| **Time** | 📂 Submenu | Set or stop the time of day. |
+| **Traffic** | 📂 Submenu | How many cars are on the road. |
+| **Post effects** | 📂 Submenu | Colour filters, screen effects and fog. |
+| **Time scale %** | 🔢 Value | Slow motion: 100 is normal speed. *(range 10 to 100)* |
+| **No random cops** | 🔘 Toggle | No police patrols appear by themselves. |
+| **Disable wanted** | 🔘 Toggle | Switches off the wanted system for you. |
+| **Suppress wanted** | 🔘 Toggle | Crimes do not lead to stars while this is on. |
+| **Everyone flees** | 🔘 Toggle | People run away from you. |
+| **Clear panic** | ▶️ Action | Makes people around you calm again. |
+| **Reset wanted difficulty** | ▶️ Action | Sets the difficulty of the police back to normal. |
 
 ### World / Weather
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Sonnig** | Sunny | ▶️ Aktion | Sonniges Wetter. |
-| **Klar** | Clear | ▶️ Aktion | Klarer Himmel. |
-| **Wolken** | Clouds | ▶️ Aktion | Einige Wolken. |
-| **Bedeckt** | Overcast | ▶️ Aktion | Grauer, geschlossener Himmel. |
-| **Dunkel bedeckt** | Dark overcast | ▶️ Aktion | Dunkle Wolken ohne Regen. |
-| **Diesig** | Misty | ▶️ Aktion | Leichter Dunst. |
-| **Nebel** | Fog | ▶️ Aktion | Dichter Nebel. |
-| **Nieselregen** | Drizzle | ▶️ Aktion | Leichter Regen. |
-| **Schauer** | Shower | ▶️ Aktion | Ein Regenschauer. |
-| **Regen** | Rain | ▶️ Aktion | Dauerregen. |
-| **Donner** | Thunder | ▶️ Aktion | Regen mit Donner. |
-| **Gewitter** | Thunderstorm | ▶️ Aktion | Schweres Gewitter mit Blitzen. |
-| **Hurrikan** | Hurricane | ▶️ Aktion | Sturm mit starkem Regen und Wind. |
-| **Sandsturm** | Sandstorm | ▶️ Aktion | Sand in der Luft, schlechte Sicht. |
-| **Wetter halten** | Hold weather | 🔘 Schalter | Das gewählte Wetter bleibt und wechselt nicht. |
-| **Wetter zurücksetzen** | Reset weather | ▶️ Aktion | Das Spiel bestimmt wieder über das Wetter. |
+| Feature | Type | Description |
+|---|---|---|
+| **Sunny** | ▶️ Action | Sunny weather. |
+| **Clear** | ▶️ Action | Clear sky. |
+| **Clouds** | ▶️ Action | Some clouds. |
+| **Overcast** | ▶️ Action | Grey, closed sky. |
+| **Dark overcast** | ▶️ Action | Dark clouds without rain. |
+| **Misty** | ▶️ Action | Light mist. |
+| **Fog** | ▶️ Action | Thick fog. |
+| **Drizzle** | ▶️ Action | Light rain. |
+| **Shower** | ▶️ Action | A shower of rain. |
+| **Rain** | ▶️ Action | Steady rain. |
+| **Thunder** | ▶️ Action | Rain with thunder. |
+| **Thunderstorm** | ▶️ Action | Heavy thunderstorm with lightning. |
+| **Hurricane** | ▶️ Action | Storm with heavy rain and wind. |
+| **Sandstorm** | ▶️ Action | Sand in the air, poor sight. |
+| **Hold weather** | 🔘 Toggle | The chosen weather stays and does not change. |
+| **Reset weather** | ▶️ Action | The game decides about the weather again. |
 
 ### World / Time
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Stunde** | Hour | 🔢 Wert | Stellt die Stunde. *(Bereich 0 bis 23)* |
-| **Minute** | Minute | 🔢 Wert | Stellt die Minute. *(Bereich 0 bis 55)* |
-| **Morgengrauen 05:00** | Dawn 05:00 | ▶️ Aktion | Stellt die Uhr auf 5 Uhr früh. |
-| **Morgen 07:00** | Morning 07:00 | ▶️ Aktion | Stellt die Uhr auf 7 Uhr morgens. |
-| **Mittag 12:00** | Noon 12:00 | ▶️ Aktion | Stellt die Uhr auf 12 Uhr mittags. |
-| **Nachmittag 16:00** | Afternoon 16:00 | ▶️ Aktion | Stellt die Uhr auf 16 Uhr. |
-| **Abend 19:00** | Evening 19:00 | ▶️ Aktion | Stellt die Uhr auf 19 Uhr. |
-| **Nacht 22:00** | Night 22:00 | ▶️ Aktion | Stellt die Uhr auf 22 Uhr. |
-| **Mitternacht 00:00** | Midnight 00:00 | ▶️ Aktion | Stellt die Uhr auf Mitternacht. |
-| **+1 Stunde** | +1 hour | ▶️ Aktion | Stellt die Uhr eine Stunde vor. |
-| **-1 Stunde** | -1 hour | ▶️ Aktion | Stellt die Uhr eine Stunde zurück. |
-| **Zeit anhalten** | Freeze time | 🔘 Schalter | Die Uhr bleibt stehen. |
+| Feature | Type | Description |
+|---|---|---|
+| **Hour** | 🔢 Value | Sets the hour of the day. *(range 0 to 23)* |
+| **Minute** | 🔢 Value | Sets the minute. *(range 0 to 55)* |
+| **Dawn 05:00** | ▶️ Action | Sets the clock to 5 in the morning. |
+| **Morning 07:00** | ▶️ Action | Sets the clock to 7 in the morning. |
+| **Noon 12:00** | ▶️ Action | Sets the clock to noon. |
+| **Afternoon 16:00** | ▶️ Action | Sets the clock to 4 in the afternoon. |
+| **Evening 19:00** | ▶️ Action | Sets the clock to 7 in the evening. |
+| **Night 22:00** | ▶️ Action | Sets the clock to 10 at night. |
+| **Midnight 00:00** | ▶️ Action | Sets the clock to midnight. |
+| **+1 hour** | ▶️ Action | Moves the clock one hour forward. |
+| **-1 hour** | ▶️ Action | Moves the clock one hour back. |
+| **Freeze time** | 🔘 Toggle | The clock stands still. |
 
 ### World / Traffic
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Verkehrsdichte %** | Traffic density % | 🔢 Wert | Wie viel Verkehr es gibt. Wirkt, solange die Zeile darunter an ist. *(Bereich 0 bis 300)* |
-| **Verkehrsdichte anwenden** | Apply traffic density | 🔘 Schalter | Benutzt die oben eingestellte Dichte. |
+| Feature | Type | Description |
+|---|---|---|
+| **Traffic density %** | 🔢 Value | How much traffic there is. Works while the row below is on. *(range 0 to 300)* |
+| **Apply traffic density** | 🔘 Toggle | Uses the density set above. |
 
 ### World / Post effects
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Bildschirmeffekte** | Screen effects | 📂 Untermenü | Effekte, die das Spiel für Drogen, Verletzungen, Missionen und mehr benutzt. |
-| **Kamera & Farben** | Camera & grading | 📂 Untermenü | Belichtung, Farben und Kamerafilter. |
-| **Nebel & Dunst** | Fog & haze | 📂 Untermenü | Verschiedene Arten von Nebel und Dunst. |
-| **Effektstärke %** | Effect strength % | 🔢 Wert | Wie stark der gewählte Effekt ist. *(Bereich 0 bis 100)* |
-| **Bildeffekt entfernen** | Clear post effect | ▶️ Aktion | Zurück zum normalen Bild. |
+| Feature | Type | Description |
+|---|---|---|
+| **Screen effects** | 📂 Submenu | Effects the game uses for drugs, injuries, missions and more. |
+| **Camera & grading** | 📂 Submenu | Exposure, colours and camera filters. |
+| **Fog & haze** | 📂 Submenu | Several kinds of fog and haze. |
+| **Effect strength %** | 🔢 Value | How strong the chosen effect is. *(range 0 to 100)* |
+| **Clear post effect** | ▶️ Action | Back to the normal picture. |
 
 ### World / Post effects / Screen effects
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Bildschirmeffekte 1/2** | Screen effects 1/2 | 📂 Untermenü | Erste Seite der Bildschirmeffekte. |
-| **Bildschirmeffekte 2/2** | Screen effects 2/2 | 📂 Untermenü | Zweite Seite der Bildschirmeffekte. |
+| Feature | Type | Description |
+|---|---|---|
+| **Screen effects 1/2** | 📂 Submenu | First page of screen effects. |
+| **Screen effects 2/2** | 📂 Submenu | Second page of screen effects. |
 
 ### World / Post effects / Camera & grading
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Kamera & Farben 1/2** | Camera & grading 1/2 | 📂 Untermenü | Erste Seite der Kamera- und Farbeffekte. |
-| **Kamera & Farben 2/2** | Camera & grading 2/2 | 📂 Untermenü | Zweite Seite der Kamera- und Farbeffekte. |
+| Feature | Type | Description |
+|---|---|---|
+| **Camera & grading 1/2** | 📂 Submenu | First page of camera and colour effects. |
+| **Camera & grading 2/2** | 📂 Submenu | Second page of camera and colour effects. |
 
 ## 🏁 Missions
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Status: bereit** | Status: idle | ▶️ Aktion | Zeigt, was die Missionswiederholung gerade macht. |
-| **Wiederholte Mission zurücksetzen** | Restore replayed mission | ▶️ Aktion | Stellt die Story so her, wie sie vor der Wiederholung war. |
-| **Kapitel 1** | Chapter 1 | 📂 Untermenü | Missionen aus Kapitel 1. |
-| **Kapitel 2** | Chapter 2 | 📂 Untermenü | Missionen aus Kapitel 2. |
-| **Kapitel 3** | Chapter 3 | 📂 Untermenü | Missionen aus Kapitel 3. |
-| **Kapitel 4** | Chapter 4 | 📂 Untermenü | Missionen aus Kapitel 4. |
-| **Kapitel 5** | Chapter 5 | 📂 Untermenü | Missionen aus Kapitel 5. |
-| **Weitere Missionen** | Other missions | 📂 Untermenü | Missionen, die zu keinem Kapitel gehören. |
-| **Mission zweimal wählen zum Wiederholen** | Select a mission twice to replay it | ▶️ Aktion | Fertige Mission aussuchen, zweimal X drücken und zur Markierung gehen. |
+| Feature | Type | Description |
+|---|---|---|
+| **Status: idle** | ▶️ Action | \| Shows what the mission replay is doing. |
+| **Restore replayed mission** | ▶️ Action | Puts the story back to how it was before the replay. |
+| **Chapter 1** | 📂 Submenu | Missions of chapter 1. |
+| **Chapter 2** | 📂 Submenu | Missions of chapter 2. |
+| **Chapter 3** | 📂 Submenu | Missions of chapter 3. |
+| **Chapter 4** | 📂 Submenu | Missions of chapter 4. |
+| **Chapter 5** | 📂 Submenu | Missions of chapter 5. |
+| **Other missions** | 📂 Submenu | Missions that belong to no chapter. |
+| **Select a mission twice to replay it** | ▶️ Action | Pick a finished mission, press X twice and go to its marker. |
 
 ## 🔧 Patches
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Ego-Perspektive** | First person | 🔘 Schalter | Durch die Augen deiner Figur sehen. Steuerkreuz rechts zeigt die Tasten. |
-| **Keine Tiefenunschärfe** | No depth of field | 🔘 Schalter | Der Hintergrund bleibt scharf. |
-| **Keine Linsenreflexe** | No lens flare | 🔘 Schalter | Keine Lichtreflexe der Kameralinse. |
-| **Kein Kamerawackeln** | No Camera Shake | 🔘 Schalter | Die Kamera bleibt ruhig. |
-| **Freie Kamera** | Freecam | 🔘 Schalter | Die Kamera frei fliegen. Steuerkreuz rechts zeigt die Tasten. |
-| **Zielen mit Bewegung** | Gyro aim | 🔘 Schalter | Zielen durch Neigen des Controllers. Steuerkreuz rechts zeigt die Tasten. |
-| **Intro-Logos überspringen** | Skip intro logos | 🔘 Schalter | Das Spiel startet ohne die Firmenlogos. |
-| **Ohne Kleidung** | No clothing | 🔘 Schalter | Jason und Lucia können sich ausziehen. Steuerkreuz rechts zeigt die Tasten. |
-| **Mandy statt Lucia** | Mandy replaces Lucia | 🔘 Schalter | Mandy nimmt Lucias Platz ein. |
-| **Vicky statt Lucia** | Vicky replaces Lucia | 🔘 Schalter | Vicky nimmt Lucias Platz ein. |
-| **Unzensiert** | Uncensored | 🔘 Schalter | Schaltet die Zensur des Spiels ab. |
-| **PS5-Profil auf PS5 Pro mit PSSR** | PS5 preset on PS5 Pro with PSSR | 🔘 Schalter | Nur PS5 Pro: PS5-Grafik mit PSSR. |
-| **PS5-Profil auf PS5 Pro mit TAA** | PS5 preset on PS5 Pro with TAA | 🔘 Schalter | Nur PS5 Pro: PS5-Grafik mit TAA. |
-| **Versteckte Einstellungen** | Unlock hidden settings | 🔘 Schalter | Bringt den Reiter PATCHES mit allen ViceTuner-Optionen in die Einstellungen des Spiels. |
-| **FPS, Auflösung, 120 Hz, Wetter, FOV** | FPS, resolution, 120 Hz, weather, FOV | ℹ️ Info | Im Spiel unter Einstellungen, Reiter PATCHES (versteckte Einstellungen an), oder im Browser. |
-| **Browser** | Browser | ℹ️ Info | Adresse von ViceTuner: die IP dieser PS5 und Port 6160. |
+| Feature | Type | Description |
+|---|---|---|
+| **First person** | 🔘 Toggle | See through the eyes of your character. D-pad right shows the buttons. |
+| **No depth of field** | 🔘 Toggle | The background stays sharp. |
+| **No lens flare** | 🔘 Toggle | No light reflections of the camera lens. |
+| **No Camera Shake** | 🔘 Toggle | The camera stays calm. |
+| **Freecam** | 🔘 Toggle | Fly the camera freely. D-pad right shows the buttons. |
+| **Gyro aim** | 🔘 Toggle | Aim by tilting the controller. D-pad right shows the buttons. |
+| **Skip intro logos** | 🔘 Toggle | The game starts without the company logos. |
+| **No clothing** | 🔘 Toggle | Jason and Lucia can take their clothes off. D-pad right shows the buttons. |
+| **Mandy replaces Lucia** | 🔘 Toggle | Mandy takes the place of Lucia. |
+| **Vicky replaces Lucia** | 🔘 Toggle | Vicky takes the place of Lucia. |
+| **Uncensored** | 🔘 Toggle | Switches off the censorship of the game. |
+| **PS5 preset on PS5 Pro with PSSR** | 🔘 Toggle | PS5 Pro only: PS5 graphics with PSSR. |
+| **PS5 preset on PS5 Pro with TAA** | 🔘 Toggle | PS5 Pro only: PS5 graphics with TAA. |
+| **Unlock hidden settings** | 🔘 Toggle | Adds the tab PATCHES with all ViceTuner options to the settings of the game. |
+| **FPS, resolution, 120 Hz, weather, FOV** | ℹ️ Info | Set them in the game: Settings, tab PATCHES (needs hidden settings on), or in a browser. |
+| **Browser** | ℹ️ Info | Address of ViceTuner: the IP of this PS5 and port 6160. |
 
 ## ⭐ Vice Extras
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Spieler** | Player | 📂 Untermenü | Leben, Fähigkeiten und Bewegung deiner Figur. |
-| **Fahndung / Polizei** | Wanted / Police | 📂 Untermenü | Sterne und Polizei. |
-| **Waffen** | Weapons | 📂 Untermenü | Waffen, Munition und besondere Geschosse. |
-| **Fahrzeug** | Vehicle | 📂 Untermenü | Dein Fahrzeug reparieren, schützen und beschleunigen. |
-| **Welt & Wetter** | World & Weather | 📂 Untermenü | Wetter und Tageszeit. |
+| Feature | Type | Description |
+|---|---|---|
+| **Player** | 📂 Submenu | Health, abilities and movement of your character. |
+| **Wanted / Police** | 📂 Submenu | Stars and police. |
+| **Weapons** | 📂 Submenu | Get weapons, ammo and special bullets. |
+| **Vehicle** | 📂 Submenu | Repair, protect and boost your vehicle. |
+| **World & Weather** | 📂 Submenu | Weather and time of day. |
 
 ### Vice Extras / Player
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Unsterblich (gespeichert)** | Godmode | 🔘 Schalter | Du nimmst keinen Schaden. Diese Einstellung wird gespeichert. |
-| **Unendlich Ausdauer (gespeichert)** | Unlimited Stamina | 🔘 Schalter | Du kannst rennen, ohne müde zu werden. Wird gespeichert. |
-| **Schnell laufen (gespeichert)** | Fast Run | 🔘 Schalter | Du läufst so schnell wie unten eingestellt. Wird gespeichert. |
-| **Lauftempo (%)** | Run Speed (%) | 🔢 Wert | Wie schnell du mit „Schnell laufen“ bist. 100 ist normal. *(Bereich 100 bis 250)* |
-| **Figur heilen** | Heal Player | ▶️ Aktion | Füllt dein Leben einmal auf. |
+| Feature | Type | Description |
+|---|---|---|
+| **Godmode** | 🔘 Toggle | The same as God mode on the Player page, but saved. |
+| **Unlimited Stamina** | 🔘 Toggle | You can sprint without getting tired. This setting is saved. |
+| **Fast Run** | 🔘 Toggle | You run as fast as set below. This setting is saved. |
+| **Run Speed (%)** | 🔢 Value | How fast you run with Fast Run. 100 is normal. *(range 100 to 250)* |
+| **Heal Player** | ▶️ Action | Fills up your health once. |
 
 ### Vice Extras / Wanted / Police
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Nie gesucht (gespeichert)** | Never Wanted | 🔘 Schalter | Du bekommst nie einen Fahndungsstern. Wird gespeichert. |
-| **Fahndungslevel (0-6)** | Wanted Level (0-6) | 🔢 Wert | Stellt ein, wie viele Sterne du hast. *(Bereich 0 bis 6)* |
-| **Fahndungslevel +1** | Wanted Level +1 | ▶️ Aktion | Ein Stern mehr. |
-| **Fahndungslevel -1** | Wanted Level -1 | ▶️ Aktion | Ein Stern weniger. |
-| **Polizei ignoriert dich** | Police Ignore Player | 🔘 Schalter | Die Polizei beachtet dich nicht. Wird gespeichert. |
+| Feature | Type | Description |
+|---|---|---|
+| **Never Wanted** | 🔘 Toggle | You never get a wanted star. This setting is saved. |
+| **Wanted Level (0-6)** | 🔢 Value | Sets how many stars you have. *(range 0 to 6)* |
+| **Wanted Level +1** | ▶️ Action | One star more. |
+| **Wanted Level -1** | ▶️ Action | One star less. |
+| **Police Ignore Player** | 🔘 Toggle | The police takes no notice of you. This setting is saved. |
 
 ### Vice Extras / Weapons
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Unendlich Munition (gespeichert)** | Infinite Ammo | 🔘 Schalter | Deine Munition geht nicht aus. Wird gespeichert. |
-| **Waffen gibt es unter „Waffen“** | Use the Weapon Loadout menu | ℹ️ Info | Waffen findest du in der Kategorie „Waffen“, mit L1 / R1 erreichbar. |
+| Feature | Type | Description |
+|---|---|---|
+| **Infinite Ammo** | 🔘 Toggle | Your ammo does not run out. This setting is saved. |
+| **Use the Weapon Loadout menu** | ℹ️ Info | Weapons are in the Weapons category, L1 / R1 switch to it. |
 
 ### Vice Extras / Vehicle
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Fahrzeug-Spawner** | Vehicle Spawner | 📂 Untermenü | Jedes Fahrzeug des Spiels neben dich stellen. |
-| **Fahrzeug reparieren** | Repair Vehicle | ▶️ Aktion | Repariert alle Schäden. |
-| **Unzerstörbares Fahrzeug** | Vehicle Godmode | 🔘 Schalter | Dein Fahrzeug nimmt keinen Schaden. Wird gespeichert. |
-| **Fahrzeug-Schub** | Vehicle Boost | ▶️ Aktion | Schiebt dein Fahrzeug nach vorn. |
+| Feature | Type | Description |
+|---|---|---|
+| **Vehicle Spawner** | 📂 Submenu | Put any vehicle of the game next to you. |
+| **Repair Vehicle** | ▶️ Action | Repairs all damage. |
+| **Vehicle Godmode** | 🔘 Toggle | Your vehicle takes no damage. This setting is saved. |
+| **Vehicle Boost** | ▶️ Action | Pushes your vehicle forward. |
 
 ### Vice Extras / Vehicle / Vehicle Spawner
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Direkt einsteigen** | Warp Into Vehicle | 🔘 Schalter | Du sitzt sofort im neuen Fahrzeug. |
-| **Altes Fahrzeug entfernen** | Delete Previous Vehicle | 🔘 Schalter | Entfernt das zuletzt gespawnte Fahrzeug, wenn ein neues kommt. |
-| **Supersportwagen** | Supercars | 📂 Untermenü | Die schnellsten Autos. |
-| **Sport** | Sports | 📂 Untermenü | Sportgeräte, im Spawner Sportwagen. |
-| **Muscle-Cars** | Muscle | 📂 Untermenü | Amerikanische Muscle-Cars. |
-| **SUVs & Gelände** | SUVs & Offroad | 📂 Untermenü | Autos fürs Gelände. |
-| **Limousinen & Kleinwagen** | Sedans & Compacts | 📂 Untermenü | Alltagsautos. |
-| **Motorräder & Fahrräder** | Bikes & Cycles | 📂 Untermenü | Motorräder und Fahrräder. |
-| **Hubschrauber & Flugzeuge** | Helicopters & Planes | 📂 Untermenü | Alles, was fliegt. |
-| **Boote** | Boats | 📂 Untermenü | Boote und Jetskis. Am besten im Wasser spawnen. |
-| **Einsatz & Militär** | Emergency & Military | 📂 Untermenü | Polizei, Feuerwehr, Rettung und Armee. |
-| **Nutzfahrzeuge** | Commercial & Utility | 📂 Untermenü | Lkw, Transporter und Arbeitsfahrzeuge. |
+| Feature | Type | Description |
+|---|---|---|
+| **Warp Into Vehicle** | 🔘 Toggle | You sit in the new vehicle right away. |
+| **Delete Previous Vehicle** | 🔘 Toggle | Removes the last spawned vehicle when a new one comes. |
+| **Supercars** | 📂 Submenu | The fastest cars. |
+| **Sports** | 📂 Submenu | Sports gear, and sports cars in the spawner. |
+| **Muscle** | 📂 Submenu | American muscle cars. |
+| **SUVs & Offroad** | 📂 Submenu | Cars for rough ground. |
+| **Sedans & Compacts** | 📂 Submenu | Everyday cars. |
+| **Bikes & Cycles** | 📂 Submenu | Motorbikes and bicycles. |
+| **Helicopters & Planes** | 📂 Submenu | Everything that flies. |
+| **Boats** | 📂 Submenu | Boats and jet skis. Spawn them in the water. |
+| **Emergency & Military** | 📂 Submenu | Police, fire brigade, ambulance and army. |
+| **Commercial & Utility** | 📂 Submenu | Trucks, vans and work vehicles. |
 
 ### Vice Extras / World & Weather
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Nächstes Wetter** | Next Weather (Engine Cycle) | ▶️ Aktion | Schaltet zum nächsten Wetter des Spiels. |
-| **Wetter einfrieren** | Freeze Weather | 🔘 Schalter | Das Wetter wechselt nicht mehr. Wird gespeichert. |
-| **Stunde einstellen (0-23)** | Set Clock Hour (0-23) | 🔢 Wert | Stellt die Stunde. *(Bereich 0 bis 23)* |
-| **Zeit einfrieren** | Freeze Time | 🔘 Schalter | Die Uhr bleibt stehen. Wird gespeichert. |
-| **Wetter** | Weather | ℹ️ Info | Das Wetter im Moment und die Uhrzeit. |
-| **Regen / Schnee** | Rain / Snow | ℹ️ Info | Wie stark Regen und Schnee gerade sind. |
+| Feature | Type | Description |
+|---|---|---|
+| **Next Weather (Engine Cycle)** | ▶️ Action | Goes on to the next weather of the game. |
+| **Freeze Weather** | 🔘 Toggle | The weather no longer changes. This setting is saved. |
+| **Set Clock Hour (0-23)** | 🔢 Value | Sets the hour of the day. *(range 0 to 23)* |
+| **Freeze Time** | 🔘 Toggle | The clock stands still. This setting is saved. |
+| **Weather** | ℹ️ Info | \| The weather right now and the time of day. |
+| **Rain / Snow** | ℹ️ Info | How strong rain and snow are right now. |
 
 ## 👁️ Info & Display
 
-| Funktion | English | Typ | Beschreibung |
-|---|---|---|---|
-| **Menü-Steuerung** | Menu controls | ℹ️ Info | Tasten für dieses Menü. Steuerkreuz rechts zeigt sie. |
-| **Sprache** | Language | 🔽 Auswahl | Sprache dieses Menüs. Links und rechts schalten um. |
-| **Sprachen neu einlesen** | Refresh languages | ▶️ Aktion | Sucht in /data/GTM/languages noch einmal nach Sprachdateien. |
-| **Anzeigemodus** | Display Mode | 🔽 Auswahl | Farben dieses Menüs. Auto folgt der HDR-Einstellung des Spiels. |
-| **FPS-Anzeige** | FPS Counter | 🔘 Schalter | Zeigt die Bilder pro Sekunde, solange das Menü zu ist. |
-| **FPS-Position X** | FPS Position X | 🔢 Wert | Schiebt die FPS-Anzeige nach links oder rechts. *(Bereich 0 bis 29)* |
-| **FPS-Position Y** | FPS Position Y | 🔢 Wert | Schiebt die FPS-Anzeige nach oben oder unten. *(Bereich 0 bis 15)* |
-| **FPS-Größe** | FPS Size | 🔽 Auswahl | Größe der FPS-Anzeige. |
-| **FPS-Aussehen** | FPS Style | 🔽 Auswahl | Kasten mit Hintergrund oder nur die Zahl. |
-| **Titel** | Title | ℹ️ Info | Spiel und Version, für die dieses Menü gemacht ist. |
-| **Figur** | Ped | ℹ️ Info | Speicheradresse deiner Figur, zur Fehlersuche. |
-| **Fahrzeug** | Veh | ℹ️ Info | Speicheradresse deines Fahrzeugs, zur Fehlersuche. |
-| **Fahndung** | Wanted | ℹ️ Info | Deine Sterne und die Uhrzeit. |
-| **Skript-Thread** | Script Thread | ℹ️ Info | Ob der Skript-Teil des Menüs läuft. |
+| Feature | Type | Description |
+|---|---|---|
+| **Menu controls** | ℹ️ Info | Buttons of this menu. D-pad right shows them. |
+| **Language** | 🔽 Choice | Language of this menu. Left and right switch it. |
+| **Refresh languages** | ▶️ Action | Looks for language files in /data/GTM/languages again. |
+| **Display Mode** | 🔽 Choice | Colours of this menu. Auto follows the HDR setting of the game. |
+| **FPS Counter** | 🔘 Toggle | Shows the frames per second while the menu is closed. |
+| **FPS Position X** | 🔢 Value | Moves the FPS counter left or right. *(range 0 to 29)* |
+| **FPS Position Y** | 🔢 Value | Moves the FPS counter up or down. *(range 0 to 15)* |
+| **FPS Size** | 🔽 Choice | Size of the FPS counter. |
+| **FPS Style** | 🔽 Choice | Box with background, or just the number. |
+| **Title** | ℹ️ Info | Game and version this menu is made for. |
+| **Ped** | ℹ️ Info | Memory address of your character, for troubleshooting. |
+| **Veh** | ℹ️ Info | Memory address of your vehicle, for troubleshooting. |
+| **Wanted** | ℹ️ Info | Your stars and the time of day. |
+| **Script Thread** | ℹ️ Info | Whether the script part of the menu is running. |
 
 ---
 
-## 📚 Kataloge
+## 📚 Catalogs
 
-Alles, was du im Menü direkt spawnen, ausrüsten oder einschalten kannst. Zum Aufklappen anklicken.
+Everything you can spawn, equip or switch on straight from the menu. Click to expand.
 
 <details>
 <summary><b>Weapons / Give weapon / Pistols</b> (8)</summary>
@@ -822,8 +824,8 @@ Other 1 · Other 2 · Other 3 · Other 4 · Other 5
 </details>
 
 
-> Missionsnamen zeigt das Menü im Spiel in der Sprache des Spiels an (sie werden aus dem Spiel gelesen).
+> In game, the menu shows mission names in the game's language (they are read from the game).
 
 
-> Der Fahrzeug-Spawner unter **Vice Extras** enthält dieselben 288 Fahrzeuge wie unter **Vehicles**.
+> The vehicle spawner under **Vice Extras** contains the same 288 vehicles as the one under **Vehicles**.
 

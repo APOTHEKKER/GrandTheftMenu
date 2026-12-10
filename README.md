@@ -64,8 +64,6 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 |---|---|
 | **`GTM_Loader.elf`** ⭐ | **Recommended.** Starts ViceTuner, then the menu on its own as soon as you are in story mode |
 | `GTM.elf` | The menu only, without ViceTuner. Send it once story mode has loaded |
-| `GTM_Classic_Loader.elf` | Like `GTM_Loader.elf`, with the classic design (one panel, preview on the left) |
-| `GTM_Classic.elf` | The menu only, classic design |
 
 ---
 

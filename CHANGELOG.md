@@ -32,7 +32,6 @@ Every change to **GrandTheftMenu**, newest version first.
 - ✨ New interface: the category sidebar and the feature panel are now one connected glass surface with a glowing edge and a shadow.
 - ✨ New logo that stands out of the glass, and a welcome picture at the bottom of the sidebar.
 - ✨ The preview card (vehicles, weapons, characters) is attached directly to the panel.
-- ✨ **Classic version**: `GTM_Classic_Loader.elf` / `GTM_Classic.elf` with the previous design (one panel, preview on the left). Same features.
 - 🐛 *Screen effects* (196) and *Camera & grading* (173) are now split over two pages each. 113 effects that were cut off before can be reached again.
 
 ## 🏷️ v0.5.0 — 2026-12-08

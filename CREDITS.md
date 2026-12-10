@@ -14,7 +14,7 @@ GrandTheftMenu gäbe es ohne diese Projekte und ihre Entwickler nicht. **Danke!*
 
 | Projekt | Von | Was GrandTheftMenu davon nutzt |
 |---|---|---|
-| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | Ist in `GTM_Loader.elf` **enthalten** (Version 2.1.1): FPS-Freischaltung, 120 Hz, Frame Generation, VRR, FOV, Ultrawide, Wetter-Fix. Das Menü spricht mit seiner Weboberfläche, die dafür leicht angepasst wurde. Lizenz: GPL-3.0 |
+| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | Ist in `GTM_Loader.elf` **enthalten** (Version 2.1.1): FPS-Freischaltung, 120 Hz, Frame Generation, VRR, FOV, Ultrawide, Wetter-Fix. Das Menü spricht mit seiner Weboberfläche, die dafür leicht angepasst wurde ([Änderung & Quelltext](vicetuner-patch/)). Lizenz: GPL-3.0 |
 | **[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)** | [Kuroosh](https://github.com/Kuroosh) | Die Basis des Menüs: Injector, Overlay, Fahrzeug-Spawner, Konfiguration |
 | **[Vice Suite](https://github.com/voidgrain/vice-suite)** | [voidgrain](https://github.com/voidgrain) | Vorbild für das Glas-Design der Oberfläche (Aufbau, Symbole, Animationen). Lizenz: CC BY-NC-SA |
 | **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch-Daten der Gruppen unter *Patches* (Ego-Perspektive, Freecam, Gyro-Zielen, versteckte Einstellungen u. a.) |

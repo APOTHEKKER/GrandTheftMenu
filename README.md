@@ -52,7 +52,7 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 | ⚡ **ViceTuner built in** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
 | 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English & German |
 
-➡️ **[Full list of all 2,596 menu entries](docs/FEATURES.md)**
+➡️ **[Full list of all 2,598 menu entries](docs/FEATURES.md)**
 
 ---
 
@@ -72,7 +72,7 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 1. Jailbreak your PS5 and start an **ELF loader** (port `9021`).
 2. Send **`GTM_Loader.elf`** to the PS5 **before** you start GTA VI.
 3. Start GTA VI and load a story save – the menu starts by itself.
-4. Open the menu with **R3 + touchpad click**.
+4. Open the menu with **L3 + R3 + L1 + R1** (press all four together).
 
 📖 Step-by-step guide: **[docs/INSTALLATION.md](docs/INSTALLATION.md)**
 
@@ -82,7 +82,7 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 
 | Button | Action |
 |---|---|
-| **R3 + touchpad click** | Open / close the menu |
+| **L3 + R3 + L1 + R1** | Open / close the menu (changeable under *Info & Display → Change menu buttons*) |
 | **L1 / R1** | Change category |
 | **D-pad ↑ / ↓** | Select a row |
 | **✕** | Confirm / toggle / open |

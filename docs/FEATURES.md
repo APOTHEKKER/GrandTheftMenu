@@ -2,9 +2,9 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.6.1**, 2026-12-10).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.6.2**, 2026-12-10).
 
-**11** categories · **87** pages · **2,596** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
+**11** categories · **87** pages · **2,598** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
@@ -460,6 +460,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.6.1**, 2026-12-10
 | Feature | Type | Description |
 |---|---|---|
 | **Menu controls** | ℹ️ Info | Buttons of this menu. D-pad right shows them. |
+| **Change menu buttons** | ▶️ Action | Press X, then hold the new buttons together (2 to 4) and let go. Circle alone cancels. |
+| **Default menu buttons** | ▶️ Action | Back to L3 + R3 + L1 + R1 for opening and closing the menu. |
 | **Language** | 🔽 Choice | Language of this menu. Left and right switch it. |
 | **Refresh languages** | ▶️ Action | Looks for language files in /data/GTM/languages again. |
 | **Display Mode** | 🔽 Choice | Colours of this menu. Auto follows the HDR setting of the game. |

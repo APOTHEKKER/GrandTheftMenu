@@ -78,7 +78,7 @@ $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
 1. Start **GTA VI**.
 2. Load a **story save**.
 3. About **2 seconds** after loading, the menu starts by itself.
-4. Open it with **R3 + touchpad click**.
+4. Open it with **L3 + R3 + L1 + R1** (press all four together).
 
 The menu also starts on its own every later time you start GTA VI, as long as the PS5 has not been restarted or put into rest mode. After that, just send `GTM_Loader.elf` again.
 
@@ -88,7 +88,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 
 | Button | Action |
 |---|---|
-| **R3 + touchpad click** | Open / close the menu |
+| **L3 + R3 + L1 + R1** | Open / close the menu (changeable under *Info & Display → Change menu buttons*) |
 | **L1 / R1** | Change category (Player, Weapons, Vehicles …) |
 | **D-pad ↑ / ↓** | Select a row |
 | **✕** | Confirm, toggle, open a submenu |
@@ -126,6 +126,7 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 ## ⚙️ Settings & language
 
 - **Language:** in the menu under *Info & Display → Language*: **English** or **German**. It changes at once, for every row, explanation and notification and for the PATCHES tab, and is remembered. The language files are on the PS5 in `/data/GTM/languages`; after adding one, choose *Refresh languages*.
+- **Menu buttons:** *Info & Display → Change menu buttons*: press ✕, hold the new buttons together (2 to 4 of L1, R1, L2, R2, L3, R3, △, ◻, touchpad) and let go. ◯ alone cancels. *Default menu buttons* goes back to L3 + R3 + L1 + R1.
 - **Colours, FPS counter:** also under *Info & Display*.
 - **Display mode:** if the menu's colours look wrong (e.g. red and blue swapped), set *Display Mode* to **Auto**.
 - The menu saves its settings on the PS5 in **`/data/GTM`**.

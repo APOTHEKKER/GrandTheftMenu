@@ -12,6 +12,17 @@ Every change to **GrandTheftMenu**, newest version first.
 
 ---
 
+## 🏷️ v0.6.2 — 2026-12-10
+
+**New menu buttons**
+
+- 🔧 The menu now opens and closes with **L3 + R3 + L1 + R1** (all four together) instead of R3 + touchpad.
+- ✨ **Change menu buttons** (*Info & Display*): pick your own combination – hold 2 to 4 of L1, R1, L2, R2, L3, R3, △, ◻ and the touchpad together, then let go. ◯ alone cancels, *Default menu buttons* goes back to L3 + R3 + L1 + R1. The choice is saved.
+- 🔧 Pressing the combination no longer switches the category by accident when L1 / R1 are part of it.
+- 🐛 The button symbols in the menu (L1, R1, L2, R2, L3, R3, touchpad) were plain white boxes; their labels are visible again.
+
+---
+
 ## 🏷️ v0.6.1 — 2026-12-10
 
 **ViceTuner 2.2.0**

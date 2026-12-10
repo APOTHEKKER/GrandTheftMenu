@@ -21,7 +21,6 @@ Every change to **GrandTheftMenu**, newest version first.
 - 🔧 The frame generation performance presets now pick the **Smooth** mode, like on the ViceTuner web page.
 - 🔧 ViceTuner's **L1 + R1 + D-pad down** shortcut (switch to 30 FPS) is **switched off**, so it cannot trigger by accident while you use the menu ([details](vicetuner-patch/)).
 - 🔧 The explanation of *Frame generation* now says to switch it on before GTA VI starts.
-- 🔧 More video diagnostics in `/data/GTM.log` for bug reports.
 
 ---
 

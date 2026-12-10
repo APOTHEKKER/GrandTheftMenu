@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.6.0**, 2026-12-09).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.6.1**, 2026-12-10).
 
 **11** categories · **87** pages · **2,596** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
 

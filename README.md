@@ -14,7 +14,7 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 [![Platform](https://img.shields.io/badge/PS5-Jailbreak-003791?style=for-the-badge&logo=playstation&logoColor=white)](docs/INSTALLATION.md)
 [![Game version](https://img.shields.io/badge/GTA%20VI-01.002.001%20·%20PPSA38500-8957e5?style=for-the-badge)](docs/INSTALLATION.md#-requirements)
 [![Mode](https://img.shields.io/badge/Story%20mode-only-f39c12?style=for-the-badge)](#%EF%B8%8F-important)
-[![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE-0aa?style=for-the-badge)](#-features)
+[![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE-0aa?style=for-the-badge)](#-languages)
 
 **[⬇️ Download now](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** &nbsp;·&nbsp;
 [Installation](docs/INSTALLATION.md) &nbsp;·&nbsp;
@@ -96,12 +96,20 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 
 ---
 
+## 🌍 Languages
+
+The whole menu is available in **English** and **German**: every row, explanation, notification and the PATCHES tab.
+Switch it in the menu under **Info & Display → Language**. It changes at once and is remembered.
+
+---
+
 ## 🌐 ViceTuner settings
 
 With `GTM_Loader.elf`, **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** runs alongside. You find its settings
 
 - in a browser at **`http://<your-PS5-IP>:6160`**
 - and in the game under **Settings → PATCHES**. To get this tab, switch on *Unlock hidden settings* in the menu's *Patches* category. Both always show the same values.
+- Frame generation has two modes, **Smooth** (cleanest picture) and **Low latency** (least input lag). Switch frame generation on **before** you start GTA VI.
 
 ---
 

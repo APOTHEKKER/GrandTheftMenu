@@ -14,7 +14,7 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 
 | Project | By | What GrandTheftMenu uses |
 |---|---|---|
-| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.1.1): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that ([change & source](vicetuner-patch/)). License: GPL-3.0 |
+| **[ViceTuner](https://github.com/HSgod/ps5-fpsunlocker-gta6)** (ps5-fpsunlocker-gta6) | [HSgod](https://github.com/HSgod) | **Included** in `GTM_Loader.elf` (version 2.2.0): FPS unlock, 120 Hz, frame generation, VRR, FOV, ultrawide, weather fix. The menu talks to its web interface, which was slightly adapted for that; its L1 + R1 + D-pad down 30 FPS shortcut is switched off ([changes & source](vicetuner-patch/)). License: GPL-3.0 |
 | **[Vice Mod Menu PS5](https://github.com/Kuroosh/vice-mod-menu-ps5)** | [Kuroosh](https://github.com/Kuroosh) | The base of the menu: injector, overlay, vehicle spawner, config |
 | **[Vice Suite](https://github.com/voidgrain/vice-suite)** | [voidgrain](https://github.com/voidgrain) | Model for the glass design of the interface (layout, icons, animations). License: CC BY-NC-SA |
 | **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more) |

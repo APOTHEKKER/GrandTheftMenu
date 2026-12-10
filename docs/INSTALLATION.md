@@ -126,7 +126,8 @@ The menu also starts on its own every later time you start GTA VI, as long as th
 
 ## ⚙️ Settings & language
 
-- **Language, colours, FPS counter:** in the menu under *Info & Display*. Languages: English and German.
+- **Language:** in the menu under *Info & Display → Language*: **English** or **German**. It changes at once, for every row, explanation and notification and for the PATCHES tab, and is remembered. The language files are on the PS5 in `/data/GTM/languages`; after adding one, choose *Refresh languages*.
+- **Colours, FPS counter:** also under *Info & Display*.
 - **Display mode:** if the menu's colours look wrong (e.g. red and blue swapped), set *Display Mode* to **Auto**.
 - The menu saves its settings on the PS5 in **`/data/GTM`**.
 
@@ -138,6 +139,9 @@ FPS, resolution, 120 Hz, frame generation, weather fix, FOV and ultrawide are se
 - in the game: menu → *Patches* → switch on **Unlock hidden settings**, then *Settings → PATCHES* in the game's menu
 
 Both always show the same values. ViceTuner saves to `/data/vicetuner/config.txt`.
+
+- **Frame generation** must be switched on **before** GTA VI starts. Its **mode** (Smooth / Low latency) can be changed at any time.
+- ViceTuner's own *L1 + R1 + D-pad down* shortcut (30 FPS "minigame mode") is **switched off** in GrandTheftMenu, so it cannot trigger by accident while you use the menu.
 
 ---
 

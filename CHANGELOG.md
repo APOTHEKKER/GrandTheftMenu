@@ -12,6 +12,19 @@ Every change to **GrandTheftMenu**, newest version first.
 
 ---
 
+## 🏷️ v0.6.1 — 2026-12-10
+
+**ViceTuner 2.2.0**
+
+- ✨ `GTM_Loader.elf` now starts **[ViceTuner 2.2.0](https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/tag/v2.2.0)**: two frame generation modes, automatic HDMI VRR detection, PS5 Pro detection fix, 120 FPS in the pause/map menu in every mode, works side by side with VI-Patch.
+- ✨ New row **Frame generation mode** (Smooth / Low latency) in the game's **PATCHES** settings tab, always in sync with the ViceTuner web page.
+- 🔧 The frame generation performance presets now pick the **Smooth** mode, like on the ViceTuner web page.
+- 🔧 ViceTuner's **L1 + R1 + D-pad down** shortcut (switch to 30 FPS) is **switched off**, so it cannot trigger by accident while you use the menu ([details](vicetuner-patch/)).
+- 🔧 The explanation of *Frame generation* now says to switch it on before GTA VI starts.
+- 🔧 More video diagnostics in `/data/GTM.log` for bug reports.
+
+---
+
 ## 🏷️ v0.6.0 — 2026-12-09
 
 **New design**

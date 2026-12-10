@@ -21,6 +21,7 @@ Every change to **GrandTheftMenu**, newest version first.
 - 🔧 The frame generation performance presets now pick the **Smooth** mode, like on the ViceTuner web page.
 - 🔧 ViceTuner's **L1 + R1 + D-pad down** shortcut (switch to 30 FPS) is **switched off**, so it cannot trigger by accident while you use the menu ([details](vicetuner-patch/)).
 - 🔧 The explanation of *Frame generation* now says to switch it on before GTA VI starts.
+- 🐛 After the PS5 had been in rest mode, an old ViceTuner could keep running without answering, and the PATCHES tab then showed none of its settings. `GTM_Loader.elf` now checks the running ViceTuner and replaces it when it is not ours or no longer answers (only while GTA VI is closed).
 
 ---
 

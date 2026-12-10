@@ -151,6 +151,7 @@ Both always show the same values. ViceTuner saves to `/data/vicetuner/config.txt
 |---|---|
 | The menu does not appear | Check the game version (**01.002.001**). Send the loader **before** starting the game. Wait until story mode has fully loaded |
 | *ALREADY RUNNING* / the menu does not come back after sending again | The menu is already running and cannot be loaded twice. Quit and restart GTA VI: the loader starts the menu again by itself |
+| The PATCHES tab shows no ViceTuner settings | ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM_Loader.elf` again: the loader restarts ViceTuner |
 | Wrong colours | *Info & Display → Display Mode* to **Auto** |
 | A feature gets in the way | Holding D-pad ← for 1 second turns all mods off |
 | Crash | Restart the game. The logs `/data/GTM.log`, `/data/GTM/loader.log` and `/data/vicetuner/vicetuner.log` help with a bug report |

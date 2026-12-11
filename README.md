@@ -99,6 +99,30 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 The whole menu is available in **English** and **German**: every row, explanation, notification and the PATCHES tab.
 Switch it in the menu under **Info & Display → Language**. It changes at once and is remembered.
 
+### Make your own language
+
+Each language is one text file on the PS5 in **`/data/GTM/languages`**. When the menu starts, it puts `en.lang` and `de.lang` there as templates.
+
+1. **Copy the template.** Download `/data/GTM/languages/en.lang` from the PS5 (FTP or PS5Upload) and save a copy under a short code, e.g. `fr.lang`, `es.lang` or `pl.lang`. The file name becomes the language's code: up to 31 characters, without `/`, `\` and `"`.
+2. **Set the name.** Change the first entry, `@name = English`, to the name shown in the menu, e.g. `@name = Français`.
+3. **Translate.** Every line is `English text = your text`. Change only the part **right of ` = `** and keep the spaces around the `=`.
+   ```ini
+   # Lines starting with # are comments
+   Player = Joueur
+   ?Player = Santé, capacités et déplacements de ton personnage.
+   GTM -> ACTIVE (%s) = GTM -> ACTIF (%s)
+   ```
+   - The left side must stay exactly the English text, otherwise the line is not found.
+   - Lines starting with `?` are the explanations shown at the bottom of the menu.
+   - Keep placeholders like `%s`, `%d`, `%.1f` in the same order, and the arrow `->`. If they don't match the English line, the menu uses the English text for that line.
+   - Leave a line out, or leave the right side empty, and it stays English. You can translate step by step.
+4. **Save as UTF-8** (max. 1 MB). The font covers Latin letters with accents (Western, Central and Eastern European, Turkish), Cyrillic and common symbols like `€ № – „ “`. Other scripts (Greek, Arabic, Chinese, Japanese, Korean …) show as `?`.
+5. **Copy it to the PS5** into `/data/GTM/languages`.
+6. **Load it.** In the menu open **Info & Display → Refresh languages** (the notification says how many languages were found), then pick yours under **Language** with D-pad ← / →. No restart needed. After you edit the file again, choose *Refresh languages* again.
+
+> [!TIP]
+> To change only a few words of English or German, edit `en.lang` or `de.lang` directly. An edited file is kept; untouched templates are updated with every menu version. Your own languages are never overwritten, so after an update compare them with the new `en.lang` for added lines (those show in English until you translate them).
+
 ---
 
 ## 🌐 ViceTuner settings

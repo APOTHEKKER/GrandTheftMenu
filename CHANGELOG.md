@@ -12,6 +12,22 @@ Every change to **GrandTheftMenu**, newest version first.
 
 ---
 
+## 🏷️ v0.7.0 — 2026-12-11
+
+**Menu size and position, animal and bird fixes**
+
+- ✨ **Menu Size** (*Info & Display*): *Auto*, *Large* or *Small* (half size). Saved with the other settings.
+- ✨ **Menu Position** (*Info & Display*): menu, side bar and preview card move together to the **left** or **right** edge.
+- ✨ The menu adapts to the size of the game's picture by itself: 4K as before, **1080p** and **1440p** picture buffers get the small menu at the right place, frame generation included. On a size it does not know, the menu draws nothing instead of a broken picture.
+- 🐛 With ViceTuner's *Output resolution* 1080 the menu came out squeezed and doubled. The menu now reads the real picture size from memory.
+- 🐛 **Launch up** only gave a small hop; it now throws you high into the air and you land without damage.
+- 🐛 **Bird** (Model Changer): flying into something no longer kills you at once – the bird crashes, tumbles to the ground, is stunned for a moment and walks on.
+- 🔧 **Animal attacks**: more different strike animations, never the same one twice in a row. The takedown animations stay.
+- ✨ **Show police on map**: police boats get a boat icon.
+- ⚠️ Police icons show on the minimap only, not on the big pause map (touchpad).
+
+---
+
 ## 🏷️ v0.6.2 — 2026-12-10
 
 **New menu buttons**

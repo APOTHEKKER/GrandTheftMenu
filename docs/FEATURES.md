@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.6.2**, 2026-12-10).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.7.0**, 2026-12-11).
 
 **11** categories · **87** pages · **2,598** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
 
@@ -465,6 +465,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.6.2**, 2026-12-10
 | **Language** | 🔽 Choice | Language of this menu. Left and right switch it. |
 | **Refresh languages** | ▶️ Action | Looks for language files in /data/GTM/languages again. |
 | **Display Mode** | 🔽 Choice | Colours of this menu. Auto follows the HDR setting of the game. |
+| **Menu Size** | 🔽 Choice | Auto follows the game's picture size, Large is the usual size, Small half of it. |
+| **Menu Position** | 🔽 Choice | Left or right edge of the screen. |
 | **FPS Counter** | 🔘 Toggle | Shows the frames per second while the menu is closed. |
 | **FPS Position X** | 🔢 Value | Moves the FPS counter left or right. *(range 0 to 29)* |
 | **FPS Position Y** | 🔢 Value | Moves the FPS counter up or down. *(range 0 to 15)* |

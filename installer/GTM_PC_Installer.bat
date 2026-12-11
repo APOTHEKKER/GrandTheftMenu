@@ -14,12 +14,12 @@ exit /b %RC%
 # GrandTheftMenu PC installer
 #
 # 1. asks for your LarpCity folder
-# 2. downloads the newest ScriptHook VI runner package from the official
+# 2. downloads the compatible ScriptHook VI v0.2.0 runner package from the official
 #    repository (github.com/modpapi/scripthook-vi), checks its SHA-256 and
 #    installs it into Larp\bin (with the full native table, without the
 #    sample plugins)
-# 3. downloads GTM_PC.asi of the newest GrandTheftMenu release from
-#    github.com/APOTHEKKER/GrandTheftMenu, checks its SHA-256 and installs it
+# 3. downloads GTM_PC.asi and the patched ScriptHook VI core from the latest
+#    compatible GrandTheftMenu release, verifies SHA-256 and installs them
 #
 # Usage: double-click, or  GTM_PC_Installer.bat "D:\Games\Larp"
 # ---------------------------------------------------------------------------
@@ -29,6 +29,7 @@ $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
 $ShviRepo = 'modpapi/scripthook-vi'
+$ShviTag = 'v0.2.0' # The patched host is built from this exact version.
 $GtmRepo  = 'APOTHEKKER/GrandTheftMenu'
 $Headers  = @{ 'User-Agent' = 'GTM-PC-Installer'; 'Accept' = 'application/vnd.github+json' }
 $Samples  = 'trainer.asi', 'trainer.pdb', 'menu_demo.asi', 'menu_demo.pdb', 'hello_engine.asi', 'hello_engine.pdb'
@@ -76,10 +77,10 @@ function Expand-Zip([string]$zip, [string]$dir) {
 function Test-Sum($release, [string]$file, [string]$dir) {
     $sums = $release.assets | Where-Object { $_.name -eq 'SHA256SUMS.txt' } | Select-Object -First 1
     $name = Split-Path $file -Leaf
-    if (-not $sums) { Say "   (no SHA256SUMS.txt in this release, checksum skipped)" 'Yellow'; return }
+    if (-not $sums) { Fail 'Release has no SHA256SUMS.txt.' }
     $list = Get-Content -LiteralPath (Save-Asset $sums $dir)
     $line = $list | Where-Object { $_ -match ('[\s\*]' + [regex]::Escape($name) + '\s*$') } | Select-Object -First 1
-    if (-not $line) { Say "   ($name not listed in SHA256SUMS.txt, checksum skipped)" 'Yellow'; return }
+    if (-not $line) { Fail "$name is not listed in SHA256SUMS.txt." }
     $want = ($line -split '\s+')[0].ToLower()
     $have = Get-Sha256 $file
     if ($want -ne $have) { Fail "Checksum of $name does not match (expected $want, got $have). Nothing was installed from it." }
@@ -132,9 +133,19 @@ $tmp = Join-Path $env:TEMP ('GTM-Installer-' + [guid]::NewGuid().ToString('N').S
 New-Item -ItemType Directory -Path $tmp -Force | Out-Null
 
 try {
-    # --- 2. ScriptHook VI ------------------------------------------------------
-    Step 'ScriptHook VI: looking for the newest release (github.com/modpapi/scripthook-vi)'
-    $shvi = Get-Json "https://api.github.com/repos/$ShviRepo/releases/latest"
+    # Resolve and verify every download before modifying the game folder.
+    Step 'Checking GrandTheftMenu release'
+    $releases = Get-Json "https://api.github.com/repos/$GtmRepo/releases?per_page=50"
+    $gtm = $releases | Where-Object { -not $_.draft -and -not $_.prerelease -and ($_.assets | Where-Object { $_.name -eq 'GTM_PC.asi' }) -and ($_.assets | Where-Object { $_.name -eq 'ScriptHookVI-fixed.dll' }) } |
+           Sort-Object { [datetime]$_.published_at } -Descending | Select-Object -First 1
+    if (-not $gtm) { Fail 'No compatible release with the fixed host was found.' }
+    $asi = Save-Asset ($gtm.assets | Where-Object { $_.name -eq 'GTM_PC.asi' } | Select-Object -First 1) $tmp
+    Test-Sum $gtm $asi $tmp
+    $fixedHost = Save-Asset ($gtm.assets | Where-Object { $_.name -eq 'ScriptHookVI-fixed.dll' } | Select-Object -First 1) $tmp
+    Test-Sum $gtm $fixedHost $tmp
+
+    Step 'Downloading compatible ScriptHook VI runner'
+    $shvi = Get-Json "https://api.github.com/repos/$ShviRepo/releases/tags/$ShviTag"
     $zipAsset = $shvi.assets | Where-Object { $_.name -like 'scripthook-vi-*-runner.zip' } | Select-Object -First 1
     if (-not $zipAsset) { Fail "Release $($shvi.tag_name) of ScriptHook VI has no runner package." }
     Say "   ScriptHook VI $($shvi.tag_name)" 'Green'
@@ -146,9 +157,14 @@ try {
     $runner = Join-Path $ex 'runner'
     if (-not (Test-Path -LiteralPath (Join-Path $runner 'xinput1_4.dll'))) { Fail 'The runner package does not have the expected layout (runner\xinput1_4.dll).' }
 
-    Step "ScriptHook VI: installing into $bin"
+    # Verify required files before making any changes to the installation.
+    $full = Join-Path $ex 'extras\native_table_full.json'
+    $table = Get-ChildItem -LiteralPath (Join-Path $runner 'shvi\natives') -Filter '*.json' -File | Select-Object -First 1
+    if (-not (Test-Path -LiteralPath $full) -or -not $table) { Fail 'The runner package has no full native table.' }
+    Step "Installing into $bin"
     Get-ChildItem -LiteralPath $runner -Recurse -File | ForEach-Object {
         $rel = $_.FullName.Substring($runner.Length + 1)
+        if ($rel -eq 'shvi\ScriptHookVI.pdb') { return } # PDB belongs to the unpatched core
         if ($rel -like 'shvi\plugins\*' -and $Samples -contains $_.Name) { return }   # sample plugins: not installed
         $dst = Join-Path $bin $rel
         New-Item -ItemType Directory -Path (Split-Path $dst -Parent) -Force | Out-Null
@@ -157,10 +173,7 @@ try {
     }
 
     # full native table over the default one (GrandTheftMenu needs it)
-    $full = Join-Path $ex 'extras\native_table_full.json'
     $natDir = Join-Path $bin 'shvi\natives'
-    $table = Get-ChildItem -LiteralPath (Join-Path $runner 'shvi\natives') -Filter '*.json' -File | Select-Object -First 1
-    if (-not (Test-Path -LiteralPath $full) -or -not $table) { Fail 'The runner package has no full native table (extras\native_table_full.json).' }
     Copy-Item -LiteralPath $full -Destination (Join-Path $natDir $table.Name) -Force
     Say "   shvi\natives\$($table.Name)  <- full native table" 'Green'
 
@@ -172,17 +185,10 @@ try {
         if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force; Say "   removed sample plugin $s" }
     }
 
-    # --- 3. GrandTheftMenu PC ---------------------------------------------------
-    Step 'GrandTheftMenu PC: looking for the newest release (github.com/APOTHEKKER/GrandTheftMenu)'
-    $releases = Get-Json "https://api.github.com/repos/$GtmRepo/releases?per_page=50"
-    # newest published release that carries GTM_PC.asi (every release since v0.7.1 does)
-    $gtm = $releases | Where-Object { -not $_.draft -and -not $_.prerelease -and ($_.assets | Where-Object { $_.name -eq 'GTM_PC.asi' }) } |
-           Sort-Object { [datetime]$_.published_at } -Descending | Select-Object -First 1
-    if (-not $gtm) { Fail 'No GrandTheftMenu PC release found.' }
-    Say "   GrandTheftMenu $($gtm.tag_name)" 'Green'
-    $asiAsset = $gtm.assets | Where-Object { $_.name -eq 'GTM_PC.asi' } | Select-Object -First 1
-    $asi = Save-Asset $asiAsset $tmp
-    Test-Sum $gtm $asi $tmp
+    # Install the patched core from the matching GTM release.
+    Copy-Item -LiteralPath $fixedHost -Destination (Join-Path $bin 'shvi\ScriptHookVI.dll') -Force
+    Say '   shvi\ScriptHookVI.dll  <- fixed overlay host' 'Green'
+
     Copy-Item -LiteralPath $asi -Destination (Join-Path $plugins 'GTM_PC.asi') -Force
     Say "   shvi\plugins\GTM_PC.asi" 'Green'
 }

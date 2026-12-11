@@ -25,7 +25,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 | ⌨️ **Input** | Keyboard |
 
 > [!NOTE]
-> GrandTheftMenu for PC is a **plugin for ScriptHook VI** (`GTM_PC.asi`). ScriptHook VI is a separate project and is **not included**. Download it from its own release page.
+> GrandTheftMenu for PC is a **plugin for ScriptHook VI** (`GTM_PC.asi`). ScriptHook VI is a separate GPL-licensed project. The installer downloads its official runner and installs a patched core from our PC release; the corresponding source is provided with that release.
 
 ---
 
@@ -39,11 +39,12 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 
 The installer then
 
-- downloads the **newest ScriptHook VI** runner package from the official repository ([modpapi/scripthook-vi](https://github.com/modpapi/scripthook-vi/releases)), checks its SHA-256 and installs it into `Larp\bin\`,
+- downloads the compatible **ScriptHook VI v0.2.0** runner package from the official repository ([modpapi/scripthook-vi](https://github.com/modpapi/scripthook-vi/releases)), checks its SHA-256 and installs it into `Larp\bin\`,
+- installs the release’s patched ScriptHook VI core, which keeps the swap-chain creation hooks active if allocation of the optional ExecuteCommandLists hook fails,
 - puts the **full native table** in place and leaves out / removes the ScriptHook VI sample plugins,
 - downloads the **newest `GTM_PC.asi`** from this repository, checks its SHA-256 and copies it into `Larp\bin\shvi\plugins\`.
 
-Run it again at any time to update ScriptHook VI and GrandTheftMenu. Then go on with **[4. Start the game](#-4-start-the-game)**.
+Run it again to install the latest compatible GrandTheftMenu PC release and its matched ScriptHook VI core. Then go on with **[4. Start the game](#-4-start-the-game)**.
 
 > [!NOTE]
 > Windows may show *"Windows protected your PC"* for a downloaded `.bat` file. Click **More info → Run anyway**. The installer is a plain text file: open it in Notepad to see everything it does.

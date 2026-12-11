@@ -10,7 +10,7 @@ Every change to **GrandTheftMenu**, newest version first.
 
 **Legend:** ✨ New · 🔧 Changed · 🐛 Fixed · ⚠️ Known
 
-PS5 versions are tagged `v…`, PC versions `pc-v…`.
+Every release contains the PS5 files (`GTM_Loader.elf`, `GTM.elf`) and the PC files (`GTM_PC_Installer.bat`, `GTM_PC.asi`). Entries marked 💻 PC are about the PC version.
 
 ---
 

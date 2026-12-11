@@ -31,9 +31,9 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 
 ## ⚡ Automatic install (recommended)
 
-**[`GTM_PC_Installer.bat`](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** does steps 1 – 3 below for you:
+**[`GTM_PC_Installer.bat`](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** does steps 1 – 3 below for you:
 
-1. Download **`GTM_PC_Installer.bat`** from the newest `pc-v…` release (or from [`installer/`](../installer/GTM_PC_Installer.bat)).
+1. Download **`GTM_PC_Installer.bat`** from the **latest release** (or from [`installer/`](../installer/GTM_PC_Installer.bat)).
 2. Close the game and double-click the file.
 3. Enter your **LarpCity folder** (the one with `series-x.cmd` and `bin`). You can drag the folder into the window, or press `Enter` to pick it in a dialog.
 
@@ -56,7 +56,7 @@ Prefer to do it by hand? Follow steps 1 – 3.
 
 | File | Where |
 |---|---|
-| **`GTM_PC.asi`** (and `GTM_PC_Installer.bat`) | **[GrandTheftMenu PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** – the newest `pc-v…` release |
+| **`GTM_PC.asi`** (and `GTM_PC_Installer.bat`) | **[Latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** – every release contains the PS5 and the PC files |
 | **`scripthook-vi-0.2.0-runner.zip`** | **[ScriptHook VI releases](https://github.com/modpapi/scripthook-vi/releases)** |
 
 ---

@@ -61,14 +61,14 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 
 ## ⬇️ Download
 
-Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)**:
+Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)**:
 
 | File | What for |
 |---|---|
 | **`GTM_Loader.elf`** ⭐ | **Recommended.** Starts ViceTuner, then the menu on its own as soon as you are in story mode |
 | `GTM.elf` | The menu only, without ViceTuner. Send it once story mode has loaded |
-
-💻 **PC:** `GTM_PC_Installer.bat` and `GTM_PC.asi` are in the **[PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** (tags `pc-v…`). See **[docs/PC.md](docs/PC.md)**.
+| 💻 **`GTM_PC_Installer.bat`** ⭐ | **PC, recommended.** Installs ScriptHook VI and the menu into your LarpCity folder – see [docs/PC.md](docs/PC.md) |
+| 💻 `GTM_PC.asi` | PC: the menu as a ScriptHook VI plugin, for installing by hand |
 
 ---
 

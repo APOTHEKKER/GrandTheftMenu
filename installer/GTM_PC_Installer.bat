@@ -18,7 +18,7 @@ exit /b %RC%
 #    repository (github.com/modpapi/scripthook-vi), checks its SHA-256 and
 #    installs it into Larp\bin (with the full native table, without the
 #    sample plugins)
-# 3. downloads the newest GrandTheftMenu PC release (GTM_PC.asi) from
+# 3. downloads GTM_PC.asi of the newest GrandTheftMenu release from
 #    github.com/APOTHEKKER/GrandTheftMenu, checks its SHA-256 and installs it
 #
 # Usage: double-click, or  GTM_PC_Installer.bat "D:\Games\Larp"
@@ -159,7 +159,8 @@ try {
     # --- 3. GrandTheftMenu PC ---------------------------------------------------
     Step 'GrandTheftMenu PC: looking for the newest release (github.com/APOTHEKKER/GrandTheftMenu)'
     $releases = Get-Json "https://api.github.com/repos/$GtmRepo/releases?per_page=50"
-    $gtm = $releases | Where-Object { -not $_.draft -and $_.tag_name -like 'pc-v*' -and ($_.assets | Where-Object { $_.name -eq 'GTM_PC.asi' }) } |
+    # newest published release that carries GTM_PC.asi (every release since v0.7.1 does)
+    $gtm = $releases | Where-Object { -not $_.draft -and -not $_.prerelease -and ($_.assets | Where-Object { $_.name -eq 'GTM_PC.asi' }) } |
            Sort-Object { [datetime]$_.published_at } -Descending | Select-Object -First 1
     if (-not $gtm) { Fail 'No GrandTheftMenu PC release found.' }
     Say "   GrandTheftMenu $($gtm.tag_name)" 'Green'

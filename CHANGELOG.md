@@ -12,6 +12,15 @@ Every change to **GrandTheftMenu**, newest version first.
 
 ---
 
+## 🏷️ v0.7.1 — 2026-12-11
+
+**Bird and animal fights**
+
+- 🐛 **Bird** (Model Changer): the game killed a flying bird the moment it touched a wall, even with God mode. The crash now starts just before the wall, so the bird tumbles down and lives.
+- 🐛 **Animal attacks**: people who fight back only stared at you when God mode was on. As an animal you can now be attacked; God mode still keeps your health full.
+
+---
+
 ## 🏷️ v0.7.0 — 2026-12-11
 
 **Menu size and position, animal and bird fixes**

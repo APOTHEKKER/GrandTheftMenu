@@ -4,7 +4,7 @@ setlocal
 title GrandTheftMenu PC Installer
 set "GTM_SELF=%~f0"
 set "GTM_ARG=%~1"
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$s=[IO.File]::ReadAllText($env:GTM_SELF); Invoke-Expression $s"
+powershell -NoLogo -NoProfile -STA -ExecutionPolicy Bypass -Command "$s=[IO.File]::ReadAllText($env:GTM_SELF); Invoke-Expression $s"
 set "RC=%ERRORLEVEL%"
 if not defined GTM_NO_PAUSE pause
 exit /b %RC%
@@ -34,7 +34,17 @@ $Headers  = @{ 'User-Agent' = 'GTM-PC-Installer'; 'Accept' = 'application/vnd.gi
 $Samples  = 'trainer.asi', 'trainer.pdb', 'menu_demo.asi', 'menu_demo.pdb', 'hello_engine.asi', 'hello_engine.pdb'
 
 function Say([string]$text, [string]$color = 'Gray') { Write-Host $text -ForegroundColor $color }
-function Step([string]$text) { Write-Host ''; Write-Host ">> $text" -ForegroundColor Cyan }
+$script:stage = 0
+function Step([string]$text) {
+    $script:stage++
+    $filled = [Math]::Min($script:stage * 5, 15)
+    Write-Host ''
+    for ($i = [Math]::Max(0, $filled - 5); $i -le $filled; $i++) {
+        Write-Host ("`r  [" + ('#' * $i) + ('.' * (20 - $i)) + '] ' + $text + '   ') -NoNewline -ForegroundColor Cyan
+        Start-Sleep -Milliseconds 20
+    }
+    Write-Host ''
+}
 function Fail([string]$text) { Write-Host ''; Write-Host "ERROR: $text" -ForegroundColor Red; exit 1 }
 
 function Get-Json([string]$url) {
@@ -77,28 +87,34 @@ function Test-Sum($release, [string]$file, [string]$dir) {
 }
 
 Write-Host ''
-Write-Host '  ============================================' -ForegroundColor Magenta
-Write-Host '     GrandTheftMenu PC - Installer'             -ForegroundColor Magenta
-Write-Host '     ScriptHook VI + GTM_PC.asi for LarpCity'   -ForegroundColor Magenta
-Write-Host '  ============================================' -ForegroundColor Magenta
-Say ''
+Write-Host '    ____ _____ __  __   ____   ____' -ForegroundColor Cyan
+Write-Host '   / ___|_   _|  \/  | |  _ \ / ___|' -ForegroundColor Cyan
+Write-Host '  | |  _  | | | |\/| | | |_) | |' -ForegroundColor Cyan
+Write-Host '  | |_| | | | | |  | | |  __/| |___' -ForegroundColor DarkCyan
+Write-Host '   \____| |_| |_|  |_| |_|    \____|' -ForegroundColor DarkCyan
+Write-Host '  GRAND THEFT MENU  /  PC INSTALLER' -ForegroundColor White
+Write-Host '  ---------------------------------------------' -ForegroundColor DarkGray
+Write-Host ''
 Say 'Story mode only. Stay offline. Use at your own risk.' 'Yellow'
 
 # --- 1. LarpCity folder ------------------------------------------------------
 $larp = $env:GTM_ARG
 if (-not $larp) {
     Say ''
-    Say 'Enter your LarpCity folder (the one with series-x.cmd and the bin folder).'
-    Say 'You can drag the folder into this window. Leave it empty to pick it in a dialog.'
-    $larp = Read-Host 'LarpCity folder'
-    if (-not $larp) {
+    Say 'Choose your LarpCity folder:' 'Cyan'
+    Say '  [1] Browse for a folder'
+    Say '  [2] Enter or drag in a path'
+    $choice = Read-Host 'Choice [1/2]'
+    if ($choice -eq '1' -or -not $choice) {
         try {
             Add-Type -AssemblyName System.Windows.Forms
             $dlg = New-Object System.Windows.Forms.FolderBrowserDialog
-            $dlg.Description = 'Select your LarpCity folder (with series-x.cmd and bin)'
-            if ($dlg.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $larp = $dlg.SelectedPath }
-        } catch { }
+            $dlg.Description = 'Select the LarpCity folder or its bin folder'
+            try { if ($dlg.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) { $larp = $dlg.SelectedPath } }
+            finally { $dlg.Dispose() }
+        } catch { Say "Folder dialog unavailable: $($_.Exception.Message)" 'Yellow' }
     }
+    if (-not $larp) { $larp = Read-Host 'LarpCity path' }
 }
 $larp = "$larp".Trim().Trim('"').Trim()
 if (-not $larp) { Fail 'No folder given.' }
@@ -175,7 +191,7 @@ finally {
 }
 
 Write-Host ''
-Write-Host '  Done!' -ForegroundColor Green
+Write-Host '  [####################] Installation complete' -ForegroundColor Green
 Say "  ScriptHook VI $($shvi.tag_name) and GrandTheftMenu $($gtm.tag_name) are installed in:"
 Say "  $bin"
 Say ''

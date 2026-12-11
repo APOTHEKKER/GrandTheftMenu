@@ -10,6 +10,23 @@ Every change to **GrandTheftMenu**, newest version first.
 
 **Legend:** ✨ New · 🔧 Changed · 🐛 Fixed · ⚠️ Known
 
+PS5 versions are tagged `v…`, PC versions `pc-v…`.
+
+---
+
+## 💻 PC v0.1.0 — 2026-12-11
+
+**First PC version**: GrandTheftMenu on Windows for the **Xbox Series build of GTA VI (1.0.2.1)** under **LarpCity**, as a plugin for **ScriptHook VI**. Tested with LarpCity v1.3.1-rc.4. Install guide: **[docs/PC.md](docs/PC.md)**
+
+- ✨ **`GTM_PC.asi`**: the menu of PS5 **v0.7.1** with the same look – glass design, picture preview card, an explanation for every row – drawn with DirectX 12.
+- ✨ **Categories**: Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions (experimental).
+- ✨ **Vehicle Spawner** with **287 vehicles** of the Xbox build, quick spawns (Zorrusso, Buzzard, Sanchez), puts you in the seat and removes the previous spawn.
+- ✨ **Keyboard**: `F5` menu, `Q` / `E` or `Page ↑` / `Page ↓` category, arrows, `Enter`, `Esc` / `Backspace` back.
+- ✨ While the menu is open, its keys no longer reach the game: no pause menu and no phone, also not when you close the menu with `Esc`.
+- ⚠️ Cash in hand is often refused by the game (bank money works). *Give all weapons* gets many weapons refused; single weapons work.
+- ⚠️ Mission replay and the handling editor are not tested on PC yet. Settings are not saved, English only.
+- ⚠️ Not on PC: Patches, ViceTuner, Info & Display, Vice Extras.
+
 ---
 
 ## 🏷️ v0.7.1 — 2026-12-11

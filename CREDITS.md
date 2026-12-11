@@ -20,11 +20,21 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 | **[VI-Patch](https://github.com/ZiZc3/VI-Patch)** | [ZiZc3](https://github.com/ZiZc3) | Patch data of the groups under *Patches* (first person, freecam, gyro aim, hidden settings and more) |
 | **LeonidaLoader / LeonidaMenu** (v0.4b – v0.6) | the Leonida developers | The main reference for reverse engineering: story detection, mission replay, Model Changer & story swap, animal attack, giving weapons, money, teleport |
 
+## 💻 PC version
+
+| Project | By | Role |
+|---|---|---|
+| **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)** | [modpapi](https://github.com/modpapi) and contributors | **Required, not included.** Loads `GTM_PC.asi` into the game and gives it natives, script calls, keyboard and the DirectX 12 overlay. GrandTheftMenu talks to it only through its plugin interface and contains none of its code. Its NativeDB names the game functions the menu calls. License: GPL-3.0-or-later (NativeDB data CC BY 4.0) |
+| **[LarpCity](https://github.com/larpcity/larp)** | the LarpCity developers | **Required, not included.** Runs the Xbox Series build of GTA VI on Windows. The PC version is tested with v1.3.1-rc.4 |
+| **Americas PC Menu** | the Americas developers | Reference for the Xbox build: memory layout of the inventory and money, entity and player addresses. Facts only, no code. License: GPL-3.0-or-later |
+| **[Kerosene](https://github.com/ACDevkit/Kerosene)** | ACDevkit and contributors | Reference for Xbox build addresses (entity lookup, map icons). License: MIT |
+| **gta6master** · **[vicehook](https://github.com/0x000NULL/vicehook)** · **[gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk)** | gta6master contributors · Ethan Aldrich · [KillianG](https://github.com/KillianG) | Further references for the Xbox build. License: MIT |
+
 ## 📚 Data & pictures
 
 | Source | What for |
 |---|---|
-| **[rage.tools](https://rage.tools)** · [ragetools/vi-data](https://github.com/ragetools/vi-data) | Pictures and data of vehicles, weapons and characters in the preview, vehicle names, police map icons |
+| **[rage.tools](https://rage.tools)** · [ragetools/vi-data](https://github.com/ragetools/vi-data), vi-natives, vi-scripting | Pictures and data of vehicles, weapons and characters in the preview, vehicle names, police map icons; on PC also the vehicle list of the Xbox build, native argument counts and handling field offsets |
 | **[scripthook-vi](https://github.com/modpapi/scripthook-vi)** by [modpapi](https://github.com/modpapi) | NativeDB: names and checks of the game's functions (natives). License: GPL-3.0 |
 | **[Nunito Sans](https://fonts.google.com/specimen/Nunito+Sans)** | Interface font. License: SIL Open Font License 1.1 |
 | **[Sofia Sans Extra Condensed](https://fonts.google.com/specimen/Sofia+Sans+Extra+Condensed)** | Font of the button bar. License: SIL Open Font License 1.1 |

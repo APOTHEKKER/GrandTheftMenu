@@ -6,9 +6,11 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.7.1**, 2026-12-11
 
 **11** categories · **87** pages · **2,598** menu entries · **288** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects
 
-[⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
+[⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [PC version](PC.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
+
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions are the same on PC. Patches, Vice Extras and Info & Display are PS5 only. On PC the Vehicle Spawner lists the 287 vehicles of the Xbox build. Details: **[PC.md](PC.md)**
 
 ---
 

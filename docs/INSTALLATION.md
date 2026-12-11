@@ -4,6 +4,8 @@
 
 How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
+💻 Playing on **PC** (Xbox Series build under LarpCity)? See **[PC.md](PC.md)**.
+
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>

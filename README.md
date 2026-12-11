@@ -4,20 +4,23 @@
 
 # GrandTheftMenu
 
-### The mod menu for GTA VI on PS5 – story mode only
+### The mod menu for GTA VI on PS5 and PC – story mode only
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 Hz and frame generation.
+**New:** the [PC version](docs/PC.md) for the Xbox Series build under LarpCity.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
 [![Platform](https://img.shields.io/badge/PS5-Jailbreak-003791?style=for-the-badge&logo=playstation&logoColor=white)](docs/INSTALLATION.md)
+[![PC](https://img.shields.io/badge/PC-LarpCity%20·%20ScriptHook%20VI-107c10?style=for-the-badge&logo=windows&logoColor=white)](docs/PC.md)
 [![Game version](https://img.shields.io/badge/GTA%20VI-01.002.001%20·%20PPSA38500-8957e5?style=for-the-badge)](docs/INSTALLATION.md#-requirements)
 [![Mode](https://img.shields.io/badge/Story%20mode-only-f39c12?style=for-the-badge)](#%EF%B8%8F-important)
 [![Languages](https://img.shields.io/badge/Languages-EN%20·%20DE-0aa?style=for-the-badge)](#-languages)
 
 **[⬇️ Download now](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** &nbsp;·&nbsp;
 [Installation](docs/INSTALLATION.md) &nbsp;·&nbsp;
+[PC version](docs/PC.md) &nbsp;·&nbsp;
 [All features](docs/FEATURES.md) &nbsp;·&nbsp;
 [Changelog](CHANGELOG.md) &nbsp;·&nbsp;
 [Credits](CREDITS.md)
@@ -31,7 +34,7 @@ Native 4K interface, picture previews and a built-in **ViceTuner** for FPS, 120 
 ## ⚠️ Important
 
 > **Single player / story mode only.** Never use it online.
-> The menu only works with **GTA VI 01.002.001 (`PPSA38500`)**. After a game update it needs a new menu version.
+> The menu only works with **GTA VI 01.002.001 (`PPSA38500`)** on PS5 and the **Xbox Series build 1.0.2.1** on PC. After a game update it needs a new menu version.
 > Use at your own risk. Back up your save games first.
 
 ---
@@ -65,6 +68,8 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 | **`GTM_Loader.elf`** ⭐ | **Recommended.** Starts ViceTuner, then the menu on its own as soon as you are in story mode |
 | `GTM.elf` | The menu only, without ViceTuner. Send it once story mode has loaded |
 
+💻 **PC:** `GTM_PC.asi` is in the **[PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** (tags `pc-v…`). See **[docs/PC.md](docs/PC.md)**.
+
 ---
 
 ## 🚀 Quick start
@@ -75,6 +80,23 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 4. Open the menu with **L3 + R3 + L1 + R1** (press all four together).
 
 📖 Step-by-step guide: **[docs/INSTALLATION.md](docs/INSTALLATION.md)**
+
+---
+
+## 💻 PC version
+
+GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)**, as a plugin for **[ScriptHook VI](https://github.com/modpapi/scripthook-vi)**. Same menu, same look, same preview card, played with the keyboard.
+
+| | |
+|---|---|
+| ✅ **Tested with** | LarpCity **v1.3.1-rc.4** (Windows, NVIDIA) · Xbox Series build **1.0.2.1** |
+| 🧩 **Needs** | **ScriptHook VI** runner package (not included) with its **full native table** |
+| 📂 **Install** | `GTM_PC.asi` → `Larp\bin\shvi\plugins\` |
+| ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
+| 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
+| ❌ **PS5 only** | Patches, ViceTuner, Info & Display, Vice Extras |
+
+📖 Requirements, step-by-step install, controls and known issues: **[docs/PC.md](docs/PC.md)**
 
 ---
 

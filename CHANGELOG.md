@@ -21,6 +21,7 @@ PS5 versions are tagged `v…`, PC versions `pc-v…`.
 - ✨ **`GTM_PC.asi`**: the menu of PS5 **v0.7.1** with the same look – glass design, picture preview card, an explanation for every row – drawn with DirectX 12.
 - ✨ **Categories**: Player, Weapons, Money, Vehicles, Model Changer, Bodyguards, World and Missions (experimental).
 - ✨ **Vehicle Spawner** with **287 vehicles** of the Xbox build, quick spawns (Zorrusso, Buzzard, Sanchez), puts you in the seat and removes the previous spawn.
+- ✨ **`GTM_PC_Installer.bat`**: asks for your LarpCity folder, downloads the newest ScriptHook VI from its official repository and the newest `GTM_PC.asi` from here, checks both with SHA-256 and installs them (full native table, without the sample plugins). Run it again to update.
 - ✨ **Keyboard**: `F5` menu, `Q` / `E` or `Page ↑` / `Page ↓` category, arrows, `Enter`, `Esc` / `Backspace` back.
 - ✨ While the menu is open, its keys no longer reach the game: no pause menu and no phone, also not when you close the menu with `Esc`.
 - ⚠️ Cash in hand is often refused by the game (bank money works). *Give all weapons* gets many weapons refused; single weapons work.

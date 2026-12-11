@@ -29,11 +29,34 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 
 ---
 
+## ⚡ Automatic install (recommended)
+
+**[`GTM_PC_Installer.bat`](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** does steps 1 – 3 below for you:
+
+1. Download **`GTM_PC_Installer.bat`** from the newest `pc-v…` release (or from [`installer/`](../installer/GTM_PC_Installer.bat)).
+2. Close the game and double-click the file.
+3. Enter your **LarpCity folder** (the one with `series-x.cmd` and `bin`). You can drag the folder into the window, or press `Enter` to pick it in a dialog.
+
+The installer then
+
+- downloads the **newest ScriptHook VI** runner package from the official repository ([modpapi/scripthook-vi](https://github.com/modpapi/scripthook-vi/releases)), checks its SHA-256 and installs it into `Larp\bin\`,
+- puts the **full native table** in place and leaves out / removes the ScriptHook VI sample plugins,
+- downloads the **newest `GTM_PC.asi`** from this repository, checks its SHA-256 and copies it into `Larp\bin\shvi\plugins\`.
+
+Run it again at any time to update ScriptHook VI and GrandTheftMenu. Then go on with **[4. Start the game](#-4-start-the-game)**.
+
+> [!NOTE]
+> Windows may show *"Windows protected your PC"* for a downloaded `.bat` file. Click **More info → Run anyway**. The installer is a plain text file: open it in Notepad to see everything it does.
+
+Prefer to do it by hand? Follow steps 1 – 3.
+
+---
+
 ## ⬇️ 1. Download
 
 | File | Where |
 |---|---|
-| **`GTM_PC.asi`** | **[GrandTheftMenu PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** – the newest `pc-v…` release |
+| **`GTM_PC.asi`** (and `GTM_PC_Installer.bat`) | **[GrandTheftMenu PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** – the newest `pc-v…` release |
 | **`scripthook-vi-0.2.0-runner.zip`** | **[ScriptHook VI releases](https://github.com/modpapi/scripthook-vi/releases)** |
 
 ---
@@ -112,7 +135,7 @@ The PC version uses the **same menu, the same look and the same features** as th
 | 🔫 **Weapons** | ✅ 111 weapons in 12 categories with picture preview, 31 loadouts |
 | 💰 **Money** | ✅ Bank money · ⚠️ cash in hand, see [known issues](#%EF%B8%8F-known-issues) |
 | 🚗 **Vehicles** | ✅ **Vehicle Spawner with 287 vehicles** (Xbox build list, with preview card), quick spawns, repair, actions · 🧪 handling editor |
-| 🐾 **Model Changer** | ✅ 1,071 characters and animals · 🧪 animal attacks and flying as a bird |
+| 🐾 **Model Changer** | ✅ 1,071 characters and animals, flying as a bird · 🧪 animal attacks |
 | 🛡️ **Bodyguards** | ✅ Up to 7 bodyguards with look and weapon of your choice |
 | 🌴 **World** | ✅ Weather, time, traffic, wanted level, police on the map, visual effects |
 | 🏁 **Missions** | 🧪 Mission replay – **experimental on PC**, back up your save first |

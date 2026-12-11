@@ -68,7 +68,7 @@ Get the file from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rele
 | **`GTM_Loader.elf`** ⭐ | **Recommended.** Starts ViceTuner, then the menu on its own as soon as you are in story mode |
 | `GTM.elf` | The menu only, without ViceTuner. Send it once story mode has loaded |
 
-💻 **PC:** `GTM_PC.asi` is in the **[PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** (tags `pc-v…`). See **[docs/PC.md](docs/PC.md)**.
+💻 **PC:** `GTM_PC_Installer.bat` and `GTM_PC.asi` are in the **[PC releases](https://github.com/APOTHEKKER/GrandTheftMenu/releases?q=pc-v&expanded=true)** (tags `pc-v…`). See **[docs/PC.md](docs/PC.md)**.
 
 ---
 
@@ -91,7 +91,7 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 |---|---|
 | ✅ **Tested with** | LarpCity **v1.3.1-rc.4** (Windows, NVIDIA) · Xbox Series build **1.0.2.1** |
 | 🧩 **Needs** | **ScriptHook VI** runner package (not included) with its **full native table** |
-| 📂 **Install** | `GTM_PC.asi` → `Larp\bin\shvi\plugins\` |
+| ⚡ **Install** | **`GTM_PC_Installer.bat`**: enter your LarpCity folder, it downloads and installs ScriptHook VI and the menu (or by hand: `GTM_PC.asi` → `Larp\bin\shvi\plugins\`) |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
 | ❌ **PS5 only** | Patches, ViceTuner, Info & Display, Vice Extras |

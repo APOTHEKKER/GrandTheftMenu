@@ -57,10 +57,9 @@ const PC_REQUIREMENTS = [
 
 const PS5_REQUIREMENTS = [
   { icon: 'playstation', title: 'PS5 or PS5 Pro', text: 'with a jailbreak' },
-  { icon: 'cpu', title: 'USB · Payload Manager', text: 'USB drive or network transfer' },
-  { icon: 'terminal', title: 'ELF loader', text: 'Network', suffix: ' · ' + ELF_PORT },
+  { icon: 'cpu', title: 'USB · Payload Manager', text: 'Start directly on the PS5 from a USB drive. No shared network needed.' },
+  { icon: 'terminal', title: 'Or via network', text: 'PS5 and sender on the same network · ELF loader on port', suffix: ' ' + ELF_PORT },
   { icon: 'tag', title: `GTA VI ${GAME.version}`, text: 'title ID', suffix: ' ' + GAME.titleId },
-  { icon: 'globe', title: 'Network', text: 'PS5 and PC (XBOX) on one network' },
 ]
 
 function matches(file, asset) {

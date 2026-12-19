@@ -126,7 +126,6 @@
   "with a jailbreak": "avec jailbreak",
   "USB drive or network transfer": "Clé USB ou transfert réseau",
   "Network": "Réseau",
-  "PS5 and PC (XBOX) on one network": "PS5 et PC (XBOX) sur un seul réseau",
   "★ Recommended": "★ Recommandé",
   "downloads": "téléchargements",
   "Download": "Télécharger",
@@ -478,5 +477,9 @@
   "Copy message": "Copier le message",
   "Contact": "Contact",
   "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Salut, moi c’est Maurice – 24 ans, d’Allemagne, et Grand Theft Menu est mon projet hobby : pas de studio, pas d’équipe, juste moi et beaucoup de soirées tardives.",
-  "total": "au total"
+  "total": "au total",
+  "Start directly on the PS5 from a USB drive. No shared network needed.": "Lance le fichier depuis la clé USB sur la PS5, sans réseau commun.",
+  "Or via network": "Ou par réseau",
+  "PS5 and sender on the same network · ELF loader on port": "PS5 et appareil émetteur sur le même réseau · Chargeur ELF sur le port",
+  "Select GTM_Loader.elf on the USB drive and launch it directly on the PS5. You can also import it into the internal library.": "Sélectionne GTM_Loader.elf sur la clé USB et lance-le sur la PS5. Tu peux aussi l’importer dans la bibliothèque interne."
 }

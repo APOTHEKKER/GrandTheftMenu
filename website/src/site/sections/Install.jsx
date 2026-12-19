@@ -86,10 +86,9 @@ const ps5Steps = (tx, usb) => [
         <ol className="in-list">
           <li>{tx("Copy GTM_Loader.elf to the root of the USB drive, outside any folder. Connect it to the PS5.")}</li>
           <li>{tx("Keep GTA VI closed. Open Payload Manager on the PS5 and enable")} <b>Settings → Scan USB Payloads</b>.</li>
-          <li>{tx("Import GTM_Loader.elf from the USB drive into the internal library.")}</li>
+          <li>{tx("Select GTM_Loader.elf on the USB drive and launch it directly on the PS5. You can also import it into the internal library.")}</li>
         </ol>
-        <p className="in-note">USB Storage → GTM_Loader.elf → Move to Internal → Copy to Internal</p>
-        <p>{tx("Launch GTM_Loader.elf once from the dashboard before starting the game.")}</p>
+        <p className="in-note">USB Storage → GTM_Loader.elf</p>
         <a className="site-link" href="https://github.com/itsPLK/ps5-payload-manager" target="_blank" rel="noreferrer noopener">PS5 Payload Manager ↗</a>
       </>
     ) : (

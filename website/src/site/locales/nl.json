@@ -123,7 +123,6 @@
   "with a jailbreak": "met jailbreak",
   "USB drive or network transfer": "USB-drive of netwerkoverdracht",
   "Network": "Netwerk",
-  "PS5 and PC (XBOX) on one network": "PS5 en PC (XBOX) op één netwerk",
   "★ Recommended": "★ Aanbevolen",
   "Alternative": "Alternatief",
   "Latest known release": "Laatste release bekend",
@@ -472,5 +471,9 @@
   "Copy message": "Bericht kopiëren",
   "Contact": "Contact",
   "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Hoi, ik ben Maurice – 24, uit Duitsland, en Grand Theft Menu is mijn hobbyproject: geen studio, geen team, alleen ik en veel late avonden.",
-  "total": "totaal"
+  "total": "totaal",
+  "Start directly on the PS5 from a USB drive. No shared network needed.": "Start rechtstreeks vanaf de USB-stick op de PS5. Geen gedeeld netwerk nodig.",
+  "Or via network": "Of via het netwerk",
+  "PS5 and sender on the same network · ELF loader on port": "PS5 en verzender op hetzelfde netwerk · ELF-loader op poort",
+  "Select GTM_Loader.elf on the USB drive and launch it directly on the PS5. You can also import it into the internal library.": "Selecteer GTM_Loader.elf op de USB-stick en start het op de PS5. Je kunt het ook importeren in de interne bibliotheek."
 }

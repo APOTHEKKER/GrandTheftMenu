@@ -1,4 +1,5 @@
 import { useLocale } from '../Locale.jsx'
+import Wildlife from './Wildlife.jsx'
 import { Patrol } from './Spotlights.jsx'
 import { trParts } from '../../menu/lang.js'
 import { useMemo } from 'react'
@@ -124,6 +125,7 @@ export default function Features() {
       )}
     >
       <Patrol />
+      <Wildlife />
       <div className="feat-grid">
         {cats.map((cat, i) => <CategoryCard key={cat.name} cat={cat} index={i} />)}
       </div>

@@ -63,8 +63,20 @@ const PS5_REQUIREMENTS = [
   { icon: 'globe', title: 'Network', text: 'PS5 and PC (XBOX) on one network' },
 ]
 
-function FileCard({ file, asset, release, index, transfer }) {
-  const { tx, formatBytes, formatNumber } = useLocale()
+function matches(file, asset) {
+  return file.pattern ? file.pattern.test(asset.name) : asset.name === file.name
+}
+
+function Counter({ file, asset, releases }) {
+  const { tx, formatNumber } = useLocale()
+  if (!asset) return null
+  const total = releases.flatMap(r => r.assets).filter(a => matches(file, a))
+    .reduce((sum, a) => sum + (a.downloads || 0), 0)
+  return <span>{formatNumber(asset.downloads)} {tx('downloads')} ({formatNumber(total)} {tx('total')})</span>
+}
+
+function FileCard({ file, asset, release, releases, index, transfer }) {
+  const { tx, formatBytes } = useLocale()
   const glow = usePointerGlow({ tilt: 3 })
   const url = asset?.url || release?.url || RELEASES_URL
   const name = asset?.name || file.name
@@ -90,7 +102,7 @@ function FileCard({ file, asset, release, index, transfer }) {
         </ul>
         <div className="dl-meta">
           {asset?.size > 0 && <span><SiteIcon name="download" size={14} />{formatBytes(asset.size)}</span>}
-          {asset?.downloads > 0 && <span>{formatNumber(asset.downloads)} {tx("downloads")}</span>}
+          <Counter file={file} asset={asset} releases={releases} />
         </div>
       </article>
     </Reveal>
@@ -98,13 +110,13 @@ function FileCard({ file, asset, release, index, transfer }) {
 }
 
 export default function Download() {
-  const { tx, formatBytes, formatDate } = useLocale()
-  const { latest, releases, live } = useReleases()
+  const { tx, formatBytes, formatDate, formatNumber } = useLocale()
+  const { latest, releases, live, totalDownloads } = useReleases()
   const [showOld, setShowOld] = useState(false)
   const { pc, label } = usePlatform()
   const files = pc ? PC_FILES : PS5_FILES
   const requirements = pc ? PC_REQUIREMENTS : PS5_REQUIREMENTS
-  const asset = (file) => latest?.assets.find(a => file.pattern ? file.pattern.test(a.name) : a.name === file.name)
+  const asset = (file) => latest?.assets.find(a => matches(file, a))
   const transfer = useDownload()
   const zip = asset(PS5_ZIP)
   const hashes = asset({ name: 'SHA256SUMS.txt' })
@@ -124,6 +136,7 @@ export default function Download() {
             {live ? tx("GitHub release") : tx("Latest known release")}
           </span>
           <b>{latest.tag}</b>
+          <span>({formatNumber(totalDownloads)} {tx('downloads')} · {tx('Across all releases')})</span>
           <span>{formatDate(latest.date)}</span>
           <a href={latest.url || RELEASES_URL} target="_blank" rel="noreferrer noopener" className="site-link">
             {tx("Release notes")} <SiteIcon name="external" size={13} />
@@ -131,13 +144,14 @@ export default function Download() {
         </div>
       )}
       <div className="dl-grid">
-        {files.map((f, i) => <FileCard key={f.name} file={f} asset={asset(f)} release={latest} index={i} transfer={transfer} />)}
+        {files.map((f, i) => <FileCard key={f.name} file={f} asset={asset(f)} release={latest} releases={releases} index={i} transfer={transfer} />)}
       </div>
 
       {!pc && (
         <article className="dl-bundle glass-card">
           <div>
             <h3>{zip?.name || 'PS5 ZIP'}</h3>
+            <p><Counter file={PS5_ZIP} asset={zip} releases={releases} /></p>
             <p>{tx("Both ELF files and the quick start guide")}{zip && ' · ' + formatBytes(zip.size)}</p>
           </div>
           <DownloadButton transfer={transfer} asset={zip} fallback={latest?.url || RELEASES_URL} label={tx("Download PS5 ZIP")} />

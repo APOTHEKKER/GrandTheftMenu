@@ -5,6 +5,17 @@
   "Be Powerful!": "Incarne-le !",
   "Choose your platform": "Choisis ta plateforme",
   "Replay intro animation": "Rejouer l’animation d’introduction",
+  "Crocodile": "Crocodile",
+  "Tiger": "Tigre",
+  "Ped a croc!": "Un croco en PNJ ?",
+  "Ped a tiger!": "Un tigre en PNJ ?",
+  "Or simply be": "Ou deviens",
+  "The croc!": "le croco !",
+  "The tiger!": "le tigre !",
+  "Find five crocodiles under Reptiles & amphibians, from American to Mutated.": "Dans Reptiles et amphibiens, découvre cinq crocodiles, de l’américain au mutant.",
+  "Pick the Bengal tiger under Mammals and turn Vice City into your hunting ground.": "Choisis le tigre du Bengale dans Mammifères et fais de Vice City ton terrain de chasse.",
+  "Pause animation": "Mettre en pause",
+  "Resume animation": "Reprendre l’animation",
   "Good cop.": "Bon flic.",
   "Bad cop.": "Mauvais flic.",
   "Play as a police officer.": "Joue un policier.",
@@ -466,5 +477,6 @@
   "The contact form is not connected to an inbox yet. Copy your message or open it as a GitHub issue for now.": "Le formulaire de contact n’est pas encore relié à une boîte mail. Copie ton message ou ouvre-le pour l’instant comme issue GitHub.",
   "Copy message": "Copier le message",
   "Contact": "Contact",
-  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Salut, moi c’est Maurice – 24 ans, d’Allemagne, et Grand Theft Menu est mon projet hobby : pas de studio, pas d’équipe, juste moi et beaucoup de soirées tardives."
+  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Salut, moi c’est Maurice – 24 ans, d’Allemagne, et Grand Theft Menu est mon projet hobby : pas de studio, pas d’équipe, juste moi et beaucoup de soirées tardives.",
+  "total": "au total"
 }

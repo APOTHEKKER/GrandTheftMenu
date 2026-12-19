@@ -32,7 +32,7 @@ function ArrestScene() {
 }
 
 // Tilts the photo toward the pointer, as on the platform cards, and only animates while visible.
-function usePatrolMotion() {
+export function useSpotlightMotion() {
   const card = useRef(null)
   useEffect(() => {
     const el = card.current
@@ -63,7 +63,7 @@ function usePatrolMotion() {
 
 export function Patrol() {
   const { tx } = useLocale()
-  const card = usePatrolMotion()
+  const card = useSpotlightMotion()
   return (
     <article className="patrol" id="police" ref={card}>
       <div className="patrol-art" aria-hidden="true" />

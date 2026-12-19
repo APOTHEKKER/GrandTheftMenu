@@ -5,6 +5,17 @@
   "Be Powerful!": "Будь силой!",
   "Choose your platform": "Выбери платформу",
   "Replay intro animation": "Повторить вступительную анимацию",
+  "Crocodile": "Крокодил",
+  "Tiger": "Тигр",
+  "Ped a croc!": "Крокодил как NPC?",
+  "Ped a tiger!": "Тигр как NPC?",
+  "Or simply be": "А лучше стань",
+  "The croc!": "крокодилом!",
+  "The tiger!": "тигром!",
+  "Find five crocodiles under Reptiles & amphibians, from American to Mutated.": "В разделе рептилий и амфибий есть пять крокодилов, от американского до мутанта.",
+  "Pick the Bengal tiger under Mammals and turn Vice City into your hunting ground.": "Выбери бенгальского тигра среди млекопитающих и преврати Вайс-Сити в свои охотничьи угодья.",
+  "Pause animation": "Приостановить анимацию",
+  "Resume animation": "Продолжить анимацию",
   "Good cop.": "Добрый коп.",
   "Bad cop.": "Злой коп.",
   "Play as a police officer.": "Играй за полицейского.",
@@ -479,5 +490,6 @@
   "The contact form is not connected to an inbox yet. Copy your message or open it as a GitHub issue for now.": "Форма обратной связи пока не подключена к почтовому ящику. Скопируйте сообщение или пока откройте его как задачу на GitHub.",
   "Copy message": "Копировать сообщение",
   "Contact": "Контакты",
-  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Привет, я Морис – мне 24 года, я из Германии, и Grand Theft Menu — мой хобби-проект: без студии и команды, только я и много поздних вечеров."
+  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Привет, я Морис – мне 24 года, я из Германии, и Grand Theft Menu — мой хобби-проект: без студии и команды, только я и много поздних вечеров.",
+  "total": "всего"
 }

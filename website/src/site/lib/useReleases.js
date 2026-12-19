@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react'
 import { RELEASES_FALLBACK } from '../content/generated.js'
 import { REPO } from '../content/links.js'
 
-const CACHE_KEY = 'gtm-site-releases-v2'
+const CACHE_KEY = 'gtm-site-releases-v3'
 const CACHE_MS = 10 * 60 * 1000
 
 function normalise(list) {
@@ -24,16 +24,24 @@ function normalise(list) {
   }))
 }
 
+async function allReleases() {
+  const releases = new Map()
+  for (let page = 1; ; page++) {
+    const res = await fetch(`https://api.github.com/repos/${REPO}/releases?per_page=100&page=${page}`, {
+      headers: { Accept: 'application/vnd.github+json' },
+    })
+    if (!res.ok) throw new Error(`GitHub ${res.status}`)
+    const batch = await res.json()
+    for (const release of batch) {
+      if (!release.draft) releases.set(release.id, release)
+    }
+    if (batch.length < 100) return normalise([...releases.values()])
+  }
+}
+
 let inflight = null
 function fetchReleases() {
-  if (!inflight) {
-    inflight = fetch(`https://api.github.com/repos/${REPO}/releases?per_page=30`, {
-      headers: { Accept: 'application/vnd.github+json' },
-    }).then((res) => {
-      if (!res.ok) throw new Error(`GitHub ${res.status}`)
-      return res.json()
-    }).then(normalise)
-  }
+  if (!inflight) inflight = allReleases().finally(() => { inflight = null })
   return inflight
 }
 

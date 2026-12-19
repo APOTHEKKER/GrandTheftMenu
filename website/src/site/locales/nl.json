@@ -5,6 +5,17 @@
   "Be Powerful!": "Wees machtig!",
   "Choose your platform": "Kies je platform",
   "Replay intro animation": "Introanimatie opnieuw afspelen",
+  "Crocodile": "Krokodil",
+  "Tiger": "Tijger",
+  "Ped a croc!": "Een krokodil als ped?",
+  "Ped a tiger!": "Een tijger als ped?",
+  "Or simply be": "Of word zelf",
+  "The croc!": "de krokodil!",
+  "The tiger!": "de tijger!",
+  "Find five crocodiles under Reptiles & amphibians, from American to Mutated.": "Onder Reptielen en amfibieën vind je vijf krokodillen, van de Amerikaanse tot de mutant.",
+  "Pick the Bengal tiger under Mammals and turn Vice City into your hunting ground.": "Kies de Bengaalse tijger onder Zoogdieren en maak van Vice City je jachtterrein.",
+  "Pause animation": "Animatie pauzeren",
+  "Resume animation": "Animatie hervatten",
   "Good cop.": "Goede agent.",
   "Bad cop.": "Foute agent.",
   "Play as a police officer.": "Speel als politieagent.",
@@ -460,5 +471,6 @@
   "The contact form is not connected to an inbox yet. Copy your message or open it as a GitHub issue for now.": "Het contactformulier is nog niet met een inbox verbonden. Kopieer je bericht of open het voorlopig als GitHub-issue.",
   "Copy message": "Bericht kopiëren",
   "Contact": "Contact",
-  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Hoi, ik ben Maurice – 24, uit Duitsland, en Grand Theft Menu is mijn hobbyproject: geen studio, geen team, alleen ik en veel late avonden."
+  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Hoi, ik ben Maurice – 24, uit Duitsland, en Grand Theft Menu is mijn hobbyproject: geen studio, geen team, alleen ik en veel late avonden.",
+  "total": "totaal"
 }

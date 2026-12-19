@@ -1,0 +1,340 @@
+/* One shot per model. The ring, poses and effects share the same clock. */
+.wild {
+  --shot: 9s;
+  --glow: #5affe0;
+  --shade: #0a101e;
+  --edge: #14c9cc;
+  --play: paused;
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  margin: clamp(60px, 8.6vw, 108px) 0 24px;
+  border: 1px solid color-mix(in srgb, var(--glow) 33%, transparent);
+  border-radius: 28px;
+  background: var(--shade);
+  transition: background .5s, border-color .5s;
+  scroll-margin-top: 70px;
+}
+.wild[data-animal=tiger] {
+  --glow: #ffbe64;
+  --shade: #180c1b;
+  --edge: #ff5165;
+}
+.wild.is-live[data-paused=false] { --play: running; }
+.wild-backdrop {
+  position: absolute;
+  isolation: isolate;
+  inset: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(60% 120% at 15% 50%, var(--edge), transparent 76%);
+}
+.wild-backdrop::before, .wild-backdrop::after, .wild-backdrop i {
+  content: "";
+  position: absolute;
+  inset: 0 35% 0 0;
+  mask-image: linear-gradient(90deg, black 53%, transparent 96%);
+  transition: transform .6s var(--ease-out-expo), opacity .65s;
+}
+.wild-backdrop::before, .wild-backdrop::after {
+  left: -4%;
+  background: url('/ui/wildlife/swamp.webp') center 32% / cover;
+  transform: translateX(var(--drift, 0%)) scale(1.05);
+  filter: saturate(1.3);
+}
+.wild-backdrop i {
+  z-index: 1;
+  background: radial-gradient(ellipse at 38% 46%, var(--glow), transparent 59%),
+    linear-gradient(155deg, transparent 40%, var(--edge) 80%);
+  mix-blend-mode: color-dodge;
+  opacity: .73;
+}
+.wild-backdrop::after {
+  opacity: 0;
+  background-size: auto 275%;
+  background-position: 42% top;
+  filter: sepia(1) saturate(3.2) hue-rotate(-34deg) brightness(1.45);
+  transform: translateX(var(--drift, 0%)) scale(1.13);
+}
+.wild[data-animal=tiger] .wild-backdrop::after { opacity: 1; transform: translateX(var(--drift, 0%)) scale(1.05); }
+.wild[data-animal=tiger] .wild-backdrop::before { opacity: 0; }
+.wild .sc-copy {
+  position: relative;
+  width: 44%;
+  margin-left: auto;
+  padding: 3.8cqw 3.5cqw 3.8cqw 0;
+  gap: clamp(12px, 1.5cqw, 18px);
+}
+.wild .sc-kicker { color: var(--glow); }
+.wild .sc-title {
+  color: white;
+  font-size: var(--headline, 5.3cqw);
+  width: fit-content;
+  line-height: .96;
+  transform: skewX(-5deg);
+  font-weight: 900;
+}
+.wild:not(:lang(en)) { --headline: 4.65cqw; }
+.wild .sc-title em {
+  display: flex;
+  align-items: center;
+  gap: .6em;
+  font: 850 .48em/1.35 var(--font-sans);
+  text-transform: none;
+  color: #ffe4ed;
+}
+.wild .sc-title em::after {
+  content: "";
+  flex: 1;
+  height: 3px;
+  background: linear-gradient(90deg, var(--edge), transparent);
+}
+.wild .sc-title strong {
+  display: block;
+  font-size: 1.66em;
+  line-height: .98;
+  letter-spacing: -.025em;
+  color: transparent;
+  background: linear-gradient(173deg, #fff 2%, var(--glow) 47%, var(--edge) 95%) text;
+  transform-origin: left center;
+}
+.wild .sc-text { display: grid; max-width: 39ch; line-height: 1.45; }
+.wild .sc-text span { grid-area: 1 / 1; }
+.wild .sc-text [aria-hidden=true] { visibility: hidden; }
+.wild-controls, .wild-controls button { display: flex; align-items: center; gap: 9px; }
+.wild-controls button {
+  position: relative;
+  cursor: pointer;
+  height: 44px;
+  padding: 4px 16px 4px 4px;
+  border-radius: 30px;
+  background: #ffffff09;
+  border: 1px solid #ffffff36;
+  font-size: 14px;
+  font-weight: 800;
+}
+.wild-controls button:hover { background: #ffffff1a; }
+.wild-controls button[aria-pressed=true] {
+  color: var(--glow);
+  border-color: currentColor;
+  background: color-mix(in srgb, var(--glow) 13%, transparent);
+}
+.wild-controls span {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #070712;
+  overflow: hidden;
+}
+.wild-controls img { width: 100%; transform: scale(2.65); transform-origin: 50% 42%; }
+.wild-controls button:nth-child(2) img { transform: scale(1.72); transform-origin: 50% 36%; }
+.wild-controls .wild-toggle { width: 44px; padding: 0; border: 0; flex: none; }
+.wild-toggle svg { width: 100%; fill: white; }
+.wild-toggle circle {
+  fill: none;
+  stroke: var(--glow);
+  stroke-width: 2;
+  stroke-dasharray: 100;
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+@keyframes wild-clock { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+
+/* The foreground can break the top rim. Anchor effects to the image, including on narrow screens. */
+.wild-stage {
+  pointer-events: none;
+  position: absolute;
+  inset: 0 44% 0 0;
+  clip-path: inset(-40% -9% 0 0 round 0 0 0 27px);
+  perspective: 1000px;
+}
+.wild-frame {
+  position: absolute;
+  width: 100%;
+  aspect-ratio: 4/3;
+  top: 50%;
+  container-type: inline-size;
+  transform: translateY(-50%) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform .6s var(--ease-out-expo);
+}
+.wild-frame img, .wild-frame > div, .wild-face, .wild-claws {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.wild-pair, .wild-fight, .wild-solo { filter: drop-shadow(0 3cqw 2.5cqw #030311aa); }
+.wild-pair, .wild-fight, .wild-run, .wild-claws { opacity: 0; }
+.wild-frame .wild-solo {
+  width: 76%;
+  height: auto;
+  aspect-ratio: 3/4;
+  inset: -26% auto auto 11%;
+}
+.wild[data-animal=tiger] .wild-solo { width: 68%; inset: -19% auto auto 16%; }
+.wild-face i {
+  position: absolute;
+  width: 4%;
+  aspect-ratio: 1;
+  background: radial-gradient(closest-side, #fff, #ffdb70a8 28%, transparent);
+  translate: -50% -50%;
+  mix-blend-mode: screen;
+  opacity: 0;
+}
+.wild-face i { top: 27.1%; }
+.wild-face i:first-of-type { left: 38.6%; }
+.wild-face i:last-of-type { left: 61.2%; }
+
+.wild-stage .wild-source { position: absolute; inset: 0; visibility: hidden; }
+.wild-source img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.wild-pond {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 27px 0 0 27px;
+  mask-image: linear-gradient(90deg, black 84%, transparent);
+}
+.wild-stage canvas {
+  display: none;
+  position: absolute;
+  width: 125%;
+  max-width: none;
+  height: auto;
+  left: -12.5%;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.wild-water {
+  mask-image: linear-gradient(90deg, transparent 4%, black 11% 78%, transparent 95%);
+}
+.wild-spray {
+  z-index: 1;
+  mask-image: linear-gradient(transparent, black 7%), linear-gradient(90deg, transparent 5%, black 10% 86%, transparent 90%);
+  mask-composite: intersect;
+}
+.wild-claws { color: #fff7da; filter: drop-shadow(0 0 5px #ff5b17) drop-shadow(0 0 16px #ff2454); }
+
+@media (max-width: 760px) {
+  .wild { margin-top: 14vw; }
+  .wild-backdrop { background: var(--shade); }
+  .wild .sc-copy { width: 100%; padding: 77cqw 6cqw 7cqw; align-items: center; text-align: center; }
+  .wild .sc-title { font-size: calc(2 * var(--headline, 5.3cqw)); }
+  .wild .sc-title strong { transform-origin: center; }
+  .wild-frame .wild-solo { width: 80%; left: 9%; }
+  .wild[data-animal=tiger] .wild-solo { width: 71%; left: 14.5%; }
+  .wild .sc-title em { justify-content: center; }
+  .wild .sc-title em::before { content: ""; flex: 1; height: 3px; background: linear-gradient(90deg, transparent, var(--edge)); }
+  .wild-pond { border-radius: 27px 27px 0 0; mask-image: none; }
+  .wild-water { mask-image: linear-gradient(black 68%, transparent 88%); }
+  .wild-stage { inset: 0 0 auto; height: 75cqw; clip-path: inset(-40% 0 0); }
+  .wild-backdrop::before, .wild-backdrop::after, .wild-backdrop i {
+    right: 0;
+    height: 80cqw;
+    mask-image: linear-gradient(black 55%, transparent);
+  }
+  .wild-controls { gap: 6px; }
+  .wild-controls button:not(.wild-toggle) { font-size: 13px; padding-right: 10px; gap: 5px; }
+  .wild .sc-text { font-size: 15px; }
+}
+@media (max-width: 380px) {
+  .wild-controls span { display: none; }
+  .wild-controls button:not(.wild-toggle) { padding-inline: 12px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wild[data-paused=true] .sc-title :is(em, strong) { opacity: 1 !important; }
+  .wild[data-still=false] .wild-toggle circle { animation: wild-clock var(--shot) linear both; }
+  .wild[data-still=false] .wild-pair { animation: wild-stalk var(--shot) both; }
+  .wild[data-still=false] .sc-title em { animation: wild-lead var(--shot) both; }
+  .wild[data-still=false] .sc-title strong { animation: wild-impact var(--shot) both; }
+  .wild[data-still=false] .wild-face i { animation: wild-glint var(--shot) both; }
+  .wild[data-still=false] .wild-stage canvas { display: block; }
+  .wild[data-still=false][data-animal=croc] .wild-backdrop { background: var(--shade); }
+  .wild[data-still=false][data-animal=croc] .wild-backdrop::before { opacity: 0; }
+  /* Hold frame zero while lazy images load. The static portrait remains
+     available for reduced motion, paused selection or a failed download. */
+  .wild[data-still=false]:has(.wild-spray:not(.is-painted, .is-unavailable)) { --play: paused; }
+  .wild[data-still=false] .wild-spray:not(.is-unavailable) + .wild-frame { visibility: hidden; }
+  .wild[data-still=false] .wild-spray {
+    transform: translateY(-50%) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+    transition: transform .6s var(--ease-out-expo);
+    animation: wild-exit var(--shot) both;
+  }
+  .wild[data-still=false][data-animal=croc] .sc-title strong { animation-name: wild-strike; }
+  .wild[data-still=false] .wild-fight { animation: wild-pounce var(--shot) both; }
+  .wild[data-still=false] .wild-claws { animation: wild-slash var(--shot) both; }
+  .wild[data-still=false][data-animal=tiger] .wild-solo { animation: wild-charge var(--shot) both; }
+  .wild[data-still=false] .wild-run { animation: wild-stride var(--shot) both; }
+  .wild[data-still=false][data-animal=tiger] .wild-face { animation: wild-roar var(--shot) both; }
+  .wild :is(.wild-stage canvas, .wild-frame *, .sc-title *, .wild-toggle circle) {
+    animation-play-state: var(--play) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wild .wild-toggle { display: none; }
+  .wild, .wild-backdrop::before, .wild-backdrop::after, .wild-frame { transition: none; }
+}
+@keyframes wild-stalk {
+  0% { opacity: .35; transform: translate(-8%, 4%) scale(.91); }
+  7% { opacity: 1; transform: scale(1); }
+  23% { opacity: 1; transform: translate(2%, -2%) scale(1.05); }
+  28%, 100% { opacity: 0; transform: translate(3%, 2%) scale(1.18); }
+}
+@keyframes wild-lead {
+  0%, 9% { opacity: 0; transform: translateX(-6%); }
+  15% { opacity: 1; transform: none; }
+}
+@keyframes wild-impact {
+  0%, 16% { opacity: 0; transform: translateX(7%); }
+  24%, 29% { opacity: 1; transform: none; }
+  35% { transform: scale(1.07) rotate(-2deg); }
+  40% { transform: none; }
+}
+@keyframes wild-strike {
+  0%, 28% { opacity: 0; transform: translateX(6%); }
+  41%, 70% { opacity: 1; transform: none; }
+  80% { transform: scale(1.07) rotate(-2deg); }
+  87% { transform: none; }
+}
+@keyframes wild-exit {
+  0%, 95% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes wild-pounce {
+  0%, 22% { opacity: 0; transform: translate(-5%, 10%) scale(.9); }
+  26% { opacity: 1; transform: translateY(-3%); }
+  33% { opacity: 1; transform: translateX(-1%) scale(1.01); }
+  36%, 100% { opacity: 0; transform: translate(-1%, 6%) scale(1.1); }
+}
+@keyframes wild-slash {
+  0%, 31% { opacity: 0; clip-path: inset(0 0 100%); }
+  34% { opacity: 1; clip-path: inset(0); }
+  39% { opacity: 0; clip-path: inset(100% 0 0); }
+  69% { opacity: 0; clip-path: inset(0 0 100%); }
+  72% { opacity: .88; clip-path: inset(0); }
+  77%, 100% { opacity: 0; clip-path: inset(100% 0 0); }
+}
+@keyframes wild-charge {
+  0%, 33% { opacity: 0; transform: translateY(8%) scale(.7); }
+  36% { opacity: 1; transform: translateY(1%) scale(.85); }
+  41% { transform: translateY(-1%) scale(1.06); }
+  45%, 78% { transform: none; }
+  68% { transform: translateY(3%) scale(.95); }
+  73% { transform: translateY(-1%) scale(1.05); }
+  60%, 94% { opacity: 1; transform: scale(1.025) rotate(-1.5deg); }
+  100% { opacity: 0; transform: translateY(3%) scale(1.12); }
+}
+@keyframes wild-stride {
+  0%, 38%, 66%, 69% { opacity: 1; }
+  40%, 64%, 71%, 100% { opacity: 0; }
+}
+@keyframes wild-roar {
+  0%, 38%, 66%, 69% { opacity: 0; }
+  40%, 64%, 71%, 100% { opacity: 1; }
+}
+@keyframes wild-glint {
+  0%, 43%, 51%, 79%, 86%, 100% { opacity: 0; transform: scale(.7); }
+  46%, 82% { opacity: .98; transform: scale(1.5); }
+}

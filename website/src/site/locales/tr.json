@@ -5,6 +5,17 @@
   "Be Powerful!": "Gücün kendisi ol!",
   "Choose your platform": "Platformunu seç",
   "Replay intro animation": "Giriş animasyonunu tekrar oynat",
+  "Crocodile": "Timsah",
+  "Tiger": "Kaplan",
+  "Ped a croc!": "Timsah mı çağırsan?",
+  "Ped a tiger!": "Kaplan mı çağırsan?",
+  "Or simply be": "Ya da sen ol",
+  "The croc!": "o timsah!",
+  "The tiger!": "o kaplan!",
+  "Find five crocodiles under Reptiles & amphibians, from American to Mutated.": "Sürüngenler ve amfibiler arasında Amerikan timsahından mutanta kadar beş timsah var.",
+  "Pick the Bengal tiger under Mammals and turn Vice City into your hunting ground.": "Memelilerden Bengal kaplanını seç ve Vice City’yi av sahana dönüştür.",
+  "Pause animation": "Animasyonu duraklat",
+  "Resume animation": "Animasyonu sürdür",
   "Good cop.": "İyi polis.",
   "Bad cop.": "Kötü polis.",
   "Play as a police officer.": "Polis olarak oyna.",
@@ -473,5 +484,6 @@
   "The contact form is not connected to an inbox yet. Copy your message or open it as a GitHub issue for now.": "İletişim formu henüz bir gelen kutusuna bağlı değil. Mesajını kopyala veya şimdilik GitHub konusu olarak aç.",
   "Copy message": "Mesajı kopyala",
   "Contact": "İletişim",
-  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Merhaba, ben Maurice – 24 yaşındayım, Almanya'danım ve Grand Theft Menu benim hobi projem: stüdyo yok, ekip yok; sadece ben ve çok sayıda geç saat."
+  "Hi, I'm Maurice – 24, from Germany, and Grand Theft Menu is my hobby project: no studio, no team, just me and a lot of late nights.": "Merhaba, ben Maurice – 24 yaşındayım, Almanya'danım ve Grand Theft Menu benim hobi projem: stüdyo yok, ekip yok; sadece ben ve çok sayıda geç saat.",
+  "total": "toplam"
 }

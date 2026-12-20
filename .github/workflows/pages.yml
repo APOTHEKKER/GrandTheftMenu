@@ -1,4 +1,5 @@
 name: Publish website
+# The site lives at https://grandtheftmenu.com/ (webspace, SFTP). GitHub Pages only forwards there.
 on:
   push:
     branches: [main]
@@ -6,46 +7,66 @@ on:
       - 'website/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Only list what would be uploaded
+        type: boolean
+        default: false
 
 permissions:
   contents: read
 
 concurrency:
-  group: github-pages
+  group: website
   cancel-in-progress: false
 
 jobs:
-  build:
+  upload:
     runs-on: ubuntu-latest
+    env:
+      SFTP_HOST: ${{ secrets.STRATO_SFTP_HOST }}
+      SFTP_USER: ${{ secrets.STRATO_SFTP_USER }}
+      LFTP_PASSWORD: ${{ secrets.STRATO_SFTP_PASSWORD }}
+      KNOWN_HOSTS: ${{ vars.STRATO_KNOWN_HOSTS }}
+      SFTP_DIR: ${{ vars.STRATO_DIR }}
+      DRY_RUN: ${{ inputs.dry_run }}
     steps:
+      - name: Check the access data
+        run: |
+          for name in SFTP_HOST SFTP_USER LFTP_PASSWORD KNOWN_HOSTS; do
+            [ -n "${!name}" ] || { echo "::error::$name is not set (repository secrets and variables)"; exit 1; }
+          done
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
           cache-dependency-path: website/package-lock.json
-      - uses: actions/configure-pages@v5
-        id: pages
       - run: npm ci
         working-directory: website
       - run: node --test scripts/platform.test.js
         working-directory: website
-      - run: npm run build -- --base "${PAGES_BASE}/"
+      - run: npm run build -- --base /
         working-directory: website
-        env:
-          PAGES_BASE: ${{ steps.pages.outputs.base_path }}
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: website/dist
-  deploy:
-    needs: build
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - run: bash website/deploy/sftp.sh website/dist
+
+  redirect:
+    needs: upload
+    if: ${{ inputs.dry_run != true }}
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: website/redirect
       - uses: actions/deploy-pages@v4
         id: deploy

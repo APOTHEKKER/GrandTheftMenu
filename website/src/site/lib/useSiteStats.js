@@ -12,7 +12,8 @@ const REPO_KEY = 'gtm-site-repo-v1'
 const VISITOR_KEY = 'gtm-site-visitors-v1'
 
 // Keep local development out of the public visitor count.
-const VISITOR_PATH = location.hostname === 'apothekker.github.io'
+// The key is the old GitHub address, so the counter goes on where it was.
+const VISITOR_PATH = ['grandtheftmenu.com', 'www.grandtheftmenu.com', 'apothekker.github.io'].includes(location.hostname)
   ? 'apothekker.github.io/GrandTheftMenu/'
   : 'localhost/'
 const VISITOR_URL = 'https://api.visitorbadge.io/api/visitors?path='

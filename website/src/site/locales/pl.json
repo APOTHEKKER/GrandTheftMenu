@@ -487,5 +487,15 @@
   "Start directly on the PS5 from a USB drive. No shared network needed.": "Uruchom z pamięci USB na PS5. Wspólna sieć nie jest wymagana.",
   "Or via network": "Lub przez sieć",
   "PS5 and sender on the same network · ELF loader on port": "PS5 i nadajnik w tej samej sieci · Loader ELF na porcie",
-  "Select GTM_Loader.elf on the USB drive and launch it directly on the PS5. You can also import it into the internal library.": "Wybierz GTM_Loader.elf na pamięci USB i uruchom na PS5. Możesz też zaimportować plik do biblioteki wewnętrznej."
+  "Select GTM_Loader.elf on the USB drive and launch it directly on the PS5. You can also import it into the internal library.": "Wybierz GTM_Loader.elf na pamięci USB i uruchom na PS5. Możesz też zaimportować plik do biblioteki wewnętrznej.",
+  "Loader + ViceTuner + menu": "Loader + ViceTuner + menu",
+  "Loader + menu": "Loader + menu",
+  "The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.": "Zwykły loader. Sam uruchamia menu po wczytaniu zapisu trybu fabularnego, bez ViceTunera. Menu samo wprowadza najważniejsze poprawki.",
+  "No ViceTuner needed": "ViceTuner nie jest potrzebny",
+  "Important patches built in": "Ważne poprawki wbudowane",
+  "The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.": "Ten sam loader z dołączonym ViceTunerem: generowanie klatek, 120 Hz i zakładka PATCHES. Do v0.8.6 był to GTM_Loader.elf. Wyślij tylko jeden z dwóch loaderów.",
+  "All three ELF files and the quick start guide": "Wszystkie trzy pliki ELF i skrócona instrukcja",
+  "Use GTM_Loader.elf for automatic startup, or GTM+VT_Loader.elf with ViceTuner.": "Użyj GTM_Loader.elf do automatycznego uruchamiania lub GTM+VT_Loader.elf z ViceTunerem.",
+  "Download GTM_Loader.elf (or GTM+VT_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.": "Pobierz GTM_Loader.elf (lub GTM+VT_Loader.elf z ViceTunerem) albo wyodrębnij je z ZIP-a PS5. Dla pliku z samym menu postępuj zgodnie z pełną instrukcją.",
+  "ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM+VT_Loader.elf` again: the loader restarts ViceTuner.": "ViceTuner nie odpowiada (może się zdarzyć po trybie uśpienia). Zamknij GTA VI i poczekaj chwilę albo wyślij ponownie `GTM+VT_Loader.elf`: loader uruchomi ViceTunera ponownie."
 }

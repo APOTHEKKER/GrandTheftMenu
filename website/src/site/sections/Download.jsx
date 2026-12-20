@@ -36,8 +36,14 @@ const PS5_FILES = [
   {
     name: 'GTM_Loader.elf',
     recommended: true,
+    title: 'Loader + menu',
+    text: 'The normal loader. Starts the menu on its own when you load a story save, without ViceTuner. The menu applies the most important patches itself.',
+    points: ['Automatic startup', 'No ViceTuner needed', 'Important patches built in'],
+  },
+  {
+    name: 'GTM+VT_Loader.elf',
     title: 'Loader + ViceTuner + menu',
-    text: 'Start the loader on the PS5 home screen before launching GTA VI. The menu starts automatically when you load a story save.',
+    text: 'The same loader with ViceTuner included: frame generation, 120 Hz and the PATCHES tab. This was GTM_Loader.elf up to v0.8.6. Send only one of the two loaders.',
     points: ['Automatic startup', 'ViceTuner included', 'FPS, 120 Hz and frame generation'],
   },
   {
@@ -151,7 +157,7 @@ export default function Download() {
           <div>
             <h3>{zip?.name || 'PS5 ZIP'}</h3>
             <p><Counter file={PS5_ZIP} asset={zip} releases={releases} /></p>
-            <p>{tx("Both ELF files and the quick start guide")}{zip && ' · ' + formatBytes(zip.size)}</p>
+            <p>{tx("All three ELF files and the quick start guide")}{zip && ' · ' + formatBytes(zip.size)}</p>
           </div>
           <DownloadButton transfer={transfer} asset={zip} fallback={latest?.url || RELEASES_URL} label={tx("Download PS5 ZIP")} />
         </article>

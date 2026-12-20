@@ -71,7 +71,7 @@ const ps5Steps = (tx, usb) => [
     title: 'Download',
     body: (
       <>
-        <p>{tx("Download GTM_Loader.elf or extract it from the PS5 ZIP. For the menu-only file, follow the full guide.")}</p>
+        <p>{tx("Download GTM_Loader.elf (or GTM+VT_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.")}</p>
         <a href="#download" className="btn btn-ghost btn-sm">
           <SiteIcon name="download" size={16} /> {tx("Latest release")}
         </a>
@@ -130,7 +130,7 @@ const FAQ = [
   },
   {
     q: 'The PATCHES tab shows no ViceTuner settings',
-    a: 'ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM_Loader.elf` again: the loader restarts ViceTuner.',
+    a: 'ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM+VT_Loader.elf` again: the loader restarts ViceTuner.',
   },
   {
     q: 'The colours look wrong (red and blue swapped)',
@@ -254,7 +254,7 @@ export default function Install() {
       id="install"
       eyebrow={tx("Installation")}
       title={pc ? tx("Install on Windows") : tx("Install on PS5")}
-      intro={pc ? tx("One installer for all listed PC ports.") : tx("Use the loader for automatic startup with ViceTuner.")}
+      intro={pc ? tx("One installer for all listed PC ports.") : tx("Use GTM_Loader.elf for automatic startup, or GTM+VT_Loader.elf with ViceTuner.")}
       aside={(
         <a href={pc ? DOCS.pc : DOCS.installation} target="_blank" rel="noreferrer noopener" className="btn btn-ghost btn-sm">
           {tx("Full guide")} <SiteIcon name="external" size={16} />

@@ -14,6 +14,48 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.5 — 2026-12-20
+
+**Superpowers with their own power wheel, Quit Game in the PC pause menu, fighting in your neighborhood, time skip and a safer super jump**
+
+### 🎮💻 PS5 and PC
+
+- ✨ **Superpowers (experimental)** (Player → *Superpowers (exp.)*). Close the menu and hold **L1 + R1** (PC keyboard: **Q + E**) for the **power wheel**.
+  - **Telekinesis**: grab (right click / L2), tap to throw or hold to crush (left click / R2).
+  - **Heat vision**: burns what you look at. A car catches fire in stages and explodes after about 3 seconds, a hit tyre bursts. PC: hold left click or R2 · PS5: hold R1 + R2.
+  - **Charge blast**: hold, aim and release; fully charged after two seconds. PC: left click or R2 · PS5: R1 + L2.
+  - **Fus Ro Dah**: a shout that knocks targets back. PC: left click · PS5: R1 + Circle.
+  - **Hero flight**: tap Space or Square twice to take off or land (on PC also left click / R2 when no other fire power is on); Square up, Circle down, Cross faster.
+  - **Super strength**: bare-handed punches and kicks throw people and cars.
+  - **Super speed** (up to 2000 %) and **Slow motion** (5–100 %, also in vehicles), with *Speed HUD*, *Water running*, *Electric trail* and knocking people and cars aside.
+  - **Hero jump** and **Hero protection** (no damage, NPCs and police ignore you).
+- ✨ **Fight & steal in your area** (Player): weapons, melee, getting into vehicles and picking things up work again on foot where the game blocks them.
+- ✨ **Wait in game** (Superpowers): skip the game clock forward by 1–24 hours.
+- 🐛 **Super jump** no longer ends under the map: it brakes before a bank or wall ahead, and puts you back if you still fall through.
+- 🔧 **Texts** for all new rows in English and Chinese (PS5 also German).
+
+### 💻 PC
+
+- ✨ **Quit Game** in the game's own pause menu, with a second press to confirm.
+- ✨ **Button help** as on PS5: press **→** (D-pad right) on a function to see its keys and controller buttons below the row.
+- ✨ Extra superpower settings: *Extreme mass*, *Mass multiplier* and *Power volume %* with sound effects for some of the powers.
+- ✨ **Gore with Super strength**: while it is on, limbs can come off. This also affects weapons during that time (idea from the mod GoreVI).
+- 🐛 The power wheel also works when mouse and keyboard come from an input tool (raw input, for example TrueKeys).
+- 🔧 Language files of your own can now cover all object and location names.
+- 🔧 While superpowers are on, **Q**, **E** and **Tab** belong to the power wheel.
+- 🔧 The PC menu shows its version as 0.9.5.
+
+### ⚠️ Known
+
+- **Superpowers are experimental.** Save before you use them.
+- **PS5: superpowers and the super jump fix have not been run on a console yet.** Please report problems with `/data/GTM.log`.
+- **PC: the newest superpower changes (fire stages, tyres, body throw, gore), *Quit Game* and the wheel input have not been confirmed in the game yet.**
+- **PC: keep `GoreVI.asi` out of the `mods` folder.** It changes the same places in the game as the gore of *Super strength*.
+- **PC crashes while superpowers were in use** have been seen; the cause is not proven and they may still happen. Copy `mods\GTM\GTM-pc.log` and `GTM_host.log` right after a crash, the next start overwrites them.
+- **Fast run** may still have no effect on PC.
+
+---
+
 ## 🏷️ v0.9.0 — 2026-12-18
 
 **PC hotkeys, ViceHook support, two PS5 loaders, super jump, first person, object previews and fixes for Invisible and the F5 crash**

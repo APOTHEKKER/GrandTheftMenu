@@ -104,7 +104,7 @@ The PC version uses the **same menu, the same look and the same features** as th
 
 | Category | On PC |
 |---|---|
-| 🧍 **Player** | ✅ God mode, invisible, super jump, no clip, teleport and more |
+| 🧍 **Player** | ✅ God mode, invisible, super jump, no clip, teleport and more · 🧪 [superpowers](#superpowers) |
 | 🔫 **Weapons** | ✅ 111 weapons in 12 categories with picture preview, 31 loadouts |
 | 💰 **Money** | ✅ Bank money · ⚠️ cash in hand, see [known issues](#%EF%B8%8F-known-issues) |
 | 🚗 **Vehicles** | ✅ **Vehicle Spawner with 287 vehicles** (Xbox build list, with preview card), quick spawns, repair, actions · 🧪 handling editor |
@@ -118,6 +118,26 @@ The PC version uses the **same menu, the same look and the same features** as th
 ➡️ Every entry with its explanation: **[docs/FEATURES.md](FEATURES.md)** (the PS5 list; on PC the categories above apply).
 
 **Legend:** ✅ works · 🧪 experimental, not tested on PC yet · ⚠️ limited · ❌ not on PC
+
+---
+
+## Superpowers
+
+Experimental. Save your game first.
+
+1. Open the menu, **Player → Superpowers (exp.)**, switch on the powers you want and close the menu.
+2. Hold **`Q` + `E`** (controller: **L1 + R1**) for the power wheel. Point with the mouse or right stick; left click / R2 switches a power on, right click / L2 off.
+3. Press **`→`** (D-pad right) on a row to see the buttons of that power.
+
+While superpowers are on, `Q`, `E` and `Tab` belong to the wheel.
+
+Do not run `GoreVI.asi` beside GTM: it changes the same places in the game as the gore of *Super strength*.
+
+---
+
+## Quit Game
+
+The pause menu of the game has a **Quit Game** row. Confirm it twice to close the game; unsaved progress is lost.
 
 ---
 

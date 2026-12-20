@@ -15,7 +15,7 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz and frame generation.
-**New in v0.9.0** · Custom [PC hotkeys](docs/PC.md#hotkeys), fixes for Invisible and the F5 crash, super jump, first person and object previews.
+**New in v0.9.5** · [Superpowers](docs/FEATURES.md#-player) with their own power wheel, *Quit Game* in the PC pause menu, time skip and a safer super jump.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
@@ -50,7 +50,7 @@ Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz
 
 | | |
 |---|---|
-| 🧍 **Player** | God mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots |
+| 🧍 **Player** | **Superpowers** (experimental): flight, telekinesis, heat vision, super speed, slow motion and more · god mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots |
 | 🔫 **Weapons** | **111 weapons** in 12 categories with picture preview, 31 loadouts, carry every gun, infinite ammo, bullet types incl. **railgun** |
 | 🚗 **Vehicles** | Spawner with **325 vehicles** (cars, bikes, planes, boats, trains and trailers) and a preview card with price and stats, repair, tuning, handling editor |
 | 🐾 **Model Changer** | Play as any of **1,071 characters or animals**. As police: arrest people and call backup. As an animal: attack, leap and **fly** as a bird. **Own camera distance** for every model |
@@ -63,7 +63,7 @@ Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz
 | ⚡ **Optional ViceTuner** | FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu |
 | 🎨 **Interface** | Native 4K, glass design, picture previews, an explanation for every row, button help, FPS counter, English, German & Chinese |
 
-➡️ **[Full list of all 18,825 menu entries](docs/FEATURES.md)**
+➡️ **[Full list of all 18,848 menu entries](docs/FEATURES.md)**
 
 ---
 
@@ -73,8 +73,8 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| 🎮 **`GTM_v0.9.0_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended), `GTM+VT_Loader.elf` (with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.9.0_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
+| 🎮 **`GTM_v0.9.5_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended), `GTM+VT_Loader.elf` (with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.9.5_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
 | 🎮 `GTM_Loader.elf` · `GTM+VT_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
 | `SHA256SUMS.txt` | Checksums of all files |
@@ -99,7 +99,7 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 | | |
 |---|---|
 | ✅ **Runs under** | Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.9.0_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
+| ⚡ **Install** | Unpack **`GTM_v0.9.5_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
 | ⌨️ **[PC hotkeys](docs/PC.md#hotkeys)** | Select an action or toggle and press `Insert`, then a key. Manage bindings under **Info & Display → Hotkeys** or edit `mods\GTM\hotkeys.ini`. |

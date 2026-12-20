@@ -6,7 +6,7 @@ export const OVERVIEW = [
  {
   "emoji": "🧍",
   "name": "Player",
-  "text": "God mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots"
+  "text": "**Superpowers** (experimental): flight, telekinesis, heat vision, super speed, slow motion and more · god mode, invisible, fast run up to 300 %, super jump, shoulder swap, no clip, explosive bullets, teleport to the waypoint, named places, coordinates and 9 saved slots"
  },
  {
   "emoji": "🔫",
@@ -55,7 +55,7 @@ export const OVERVIEW = [
  },
  {
   "emoji": "⚡",
-  "name": "ViceTuner built in",
+  "name": "Optional ViceTuner",
   "text": "FPS unlock, 120 Hz, frame generation, FOV, ultrawide – via web page and in the game menu"
  },
  {
@@ -67,8 +67,8 @@ export const OVERVIEW = [
 
 export const STATS = {
  "categories": 12,
- "pages": 541,
- "menu entries": 18825,
+ "pages": 542,
+ "menu entries": 18848,
  "vehicles": 325,
  "weapons": 111,
  "characters & animals": 1071,
@@ -79,11 +79,236 @@ export const STATS = {
 }
 
 export const FEATURES_VERSION = {
- "version": "v0.8.6",
- "date": "2026-12-14"
+ "version": "v0.9.5",
+ "date": "2026-12-20"
 }
 
 export const CHANGELOG = [
+ {
+  "version": "v0.9.5",
+  "date": "2026-12-20",
+  "title": "Superpowers with their own power wheel, Quit Game in the PC (XBOX) pause menu, fighting in your neighborhood, time skip and a safer super jump",
+  "groups": [
+   {
+    "title": "PS5 and PC (XBOX)",
+    "items": [
+     {
+      "kind": "new",
+      "text": "**Superpowers (experimental)** (Player → *Superpowers (exp.)*). Close the menu and hold **L1 + R1** (PC (XBOX) keyboard: **Q + E**) for the **power wheel**."
+     },
+     {
+      "kind": "new",
+      "text": "**Fight & steal in your area** (Player): weapons, melee, getting into vehicles and picking things up work again on foot where the game blocks them."
+     },
+     {
+      "kind": "new",
+      "text": "**Wait in game** (Superpowers): skip the game clock forward by 1–24 hours."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Super jump** no longer ends under the map: it brakes before a bank or wall ahead, and puts you back if you still fall through."
+     },
+     {
+      "kind": "changed",
+      "text": "**Texts** for all new rows in English and Chinese (PS5 also German)."
+     }
+    ]
+   },
+   {
+    "title": "PC (XBOX)",
+    "items": [
+     {
+      "kind": "new",
+      "text": "**Quit Game** in the game's own pause menu, with a second press to confirm."
+     },
+     {
+      "kind": "new",
+      "text": "**Button help** as on PS5: press **→** (D-pad right) on a function to see its keys and controller buttons below the row."
+     },
+     {
+      "kind": "new",
+      "text": "Extra superpower settings: *Extreme mass*, *Mass multiplier* and *Power volume %* with sound effects for some of the powers."
+     },
+     {
+      "kind": "new",
+      "text": "**Gore with Super strength**: while it is on, limbs can come off. This also affects weapons during that time (idea from the mod GoreVI)."
+     },
+     {
+      "kind": "fixed",
+      "text": "The power wheel also works when mouse and keyboard come from an input tool (raw input, for example TrueKeys)."
+     },
+     {
+      "kind": "changed",
+      "text": "Language files of your own can now cover all object and location names."
+     },
+     {
+      "kind": "changed",
+      "text": "While superpowers are on, **Q**, **E** and **Tab** belong to the power wheel."
+     },
+     {
+      "kind": "changed",
+      "text": "The PC (XBOX) menu shows its version as 0.9.5."
+     }
+    ]
+   },
+   {
+    "title": "Known",
+    "items": [
+     {
+      "kind": "changed",
+      "text": "**Superpowers are experimental.** Save before you use them."
+     },
+     {
+      "kind": "changed",
+      "text": "**PS5: superpowers and the super jump fix have not been run on a console yet.** Please report problems with `/data/GTM.log`."
+     },
+     {
+      "kind": "changed",
+      "text": "**PC (XBOX): the newest superpower changes (fire stages, tyres, body throw, gore), *Quit Game* and the wheel input have not been confirmed in the game yet.**"
+     },
+     {
+      "kind": "changed",
+      "text": "**PC (XBOX): keep `GoreVI.asi` out of the `mods` folder.** It changes the same places in the game as the gore of *Super strength*."
+     },
+     {
+      "kind": "changed",
+      "text": "**PC (XBOX) crashes while superpowers were in use** have been seen; the cause is not proven and they may still happen. Copy `mods\\GTM\\GTM-pc.log` and `GTM_host.log` right after a crash, the next start overwrites them."
+     },
+     {
+      "kind": "changed",
+      "text": "**Fast run** may still have no effect on PC (XBOX)."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "version": "v0.9.0",
+  "date": "2026-12-18",
+  "title": "PC (XBOX) hotkeys, ViceHook support, two PS5 loaders, super jump, first person, object previews and fixes for Invisible and the F5 crash",
+  "groups": [
+   {
+    "title": "PS5 and PC (XBOX)",
+    "items": [
+     {
+      "kind": "fixed",
+      "text": "**Invisible** (Player) now calls the correct visibility function and reapplies the setting after a model or vehicle change. Reported in [#9](https://github.com/APOTHEKKER/GrandTheftMenu/issues/9)."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Vehicle presets** on PC (XBOX) showed the vehicle with the same wrong call; fixed too."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Walking on the spot**: *Disable collision fully* was inverted and switched off collision and physics when you turned it off. Fixed."
+     },
+     {
+      "kind": "new",
+      "text": "**Super jump** like the Hulk: far and high, you always land on your feet, no ragdoll. New row *Jump distance* (0 = straight up, 8 = very far)."
+     },
+     {
+      "kind": "new",
+      "text": "**First person** (Player): the game's own first-person view, no game code patched. **R3 + D-pad right** switches the view (PC (XBOX) keyboard: **F9**); switching the row off always goes back to third person."
+     },
+     {
+      "kind": "new",
+      "text": "**Object previews**: the *Spawn objects* lists show a picture for more than 13,000 objects, built into the menu (no extra file)."
+     },
+     {
+      "kind": "new",
+      "text": "**Bodyguards**: *Use all models* lets any person or animal be a bodyguard (*Pick model (all)*). Animals carry no weapon."
+     },
+     {
+      "kind": "changed",
+      "text": "**Spawn Model** and the object lists hide models your game does not have."
+     },
+     {
+      "kind": "changed",
+      "text": "**Fast run** was rebuilt: it now pushes with a force every frame."
+     },
+     {
+      "kind": "fixed",
+      "text": "**Open all interiors**: the door check now reads the game in small steps, so it no longer freezes the menu or crashes the game when a door goes away while it is asked."
+     },
+     {
+      "kind": "changed",
+      "text": "**Texts** in English, German and Chinese for all new rows."
+     }
+    ]
+   },
+   {
+    "title": "PS5",
+    "items": [
+     {
+      "kind": "known",
+      "text": "**Loaders changed:** `GTM_Loader.elf` no longer contains ViceTuner. `GTM+VT_Loader.elf` is the loader with ViceTuner 2.3.1 (what `GTM_Loader.elf` was up to v0.8.6). Send only one of them."
+     },
+     {
+      "kind": "new",
+      "text": "**Without ViceTuner** the menu does the most important patches itself: 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide, no vignette, no motion blur, no bloom (Patches → *Instead of ViceTuner*). The 120 Hz picture and frame generation still need ViceTuner (`GTM+VT_Loader.elf`)."
+     },
+     {
+      "kind": "new",
+      "text": "**Close game fix** is always on in both loaders and in `GTM.elf`, so GTA VI can be closed again."
+     },
+     {
+      "kind": "changed",
+      "text": "The loader refuses to start twice (*Already running*) and skips dead payloads."
+     },
+     {
+      "kind": "changed",
+      "text": "**Bank**: the PS5 menu books money into the savings account too once the checking account is full, and the balance counts both."
+     }
+    ]
+   },
+   {
+    "title": "PC (XBOX)",
+    "items": [
+     {
+      "kind": "fixed",
+      "text": "**F5 no longer crashes the game.** Switching the menu on or off released the overlay's graphics resources while the GPU still used them, which lost the graphics device (with larp-amd and frame generation especially). Reported in [#7](https://github.com/APOTHEKKER/GrandTheftMenu/issues/7); confirmed fixed by the reporter with the `v0.8.6-f5fix` build."
+     },
+     {
+      "kind": "new",
+      "text": "**ViceHook** can sit in the same `mods` folder: GTM Host and the installer no longer count it as a conflicting loader ([#10](https://github.com/APOTHEKKER/GrandTheftMenu/issues/10)). ScriptHook VI and an old `GTM_PC.asi` in `mods` still stop the installer."
+     },
+     {
+      "kind": "new",
+      "text": "**[PC (XBOX) hotkeys](https://github.com/APOTHEKKER/GrandTheftMenu/blob/main/docs/PC.md#hotkeys)** ([#8](https://github.com/APOTHEKKER/GrandTheftMenu/issues/8)). Select an action or toggle, press **Insert**, then a key. Turn individual shortcuts or all of them on or off under **Info & Display → Hotkeys**. Edit `mods\\GTM\\hotkeys.ini` outside the game and use **Reload hotkey file** to apply changes."
+     },
+     {
+      "kind": "changed",
+      "text": "The PC (XBOX) menu shows its version as 0.9.0."
+     }
+    ]
+   },
+   {
+    "title": "Known",
+    "items": [
+     {
+      "kind": "changed",
+      "text": "**Not tested on a real PS5 yet:** the new loaders, *Instead of ViceTuner*, the close game fix, the interiors change, Invisible, first person, the new super jump and the bank/savings booking. Please report problems with `/data/GTM/loader.log` and `/data/GTM.log`."
+     },
+     {
+      "kind": "changed",
+      "text": "**PC (XBOX) testing** covered the menu, hotkeys, installer and host outside the game. Hotkeys, ViceHook compatibility, Invisible and vehicle presets still need in-game verification."
+     },
+     {
+      "kind": "changed",
+      "text": "**Fast run** may still have no effect on PC (XBOX)."
+     },
+     {
+      "kind": "changed",
+      "text": "Alligator bodyguards may still crash the game; the cause is not proven."
+     },
+     {
+      "kind": "changed",
+      "text": "[#11](https://github.com/APOTHEKKER/GrandTheftMenu/issues/11): a crash with God mode under Vodka 0.7.7 is still being looked at; the logs are missing."
+     }
+    ]
+   }
+  ]
+ },
  {
   "version": "v0.8.6",
   "date": "2026-12-14",
@@ -1137,6 +1362,11 @@ export const FEATURE_CATEGORIES = [
     "path": "Player",
     "rows": [
      {
+      "name": "Fight & steal in your area",
+      "type": "toggle",
+      "desc": "Re-enable weapon, melee, vehicle entry and pickup controls on foot."
+     },
+     {
       "name": "God mode",
       "type": "toggle",
       "desc": "Nothing can hurt you: no bullets, explosions, fire, crashes or falls."
@@ -1150,6 +1380,11 @@ export const FEATURE_CATEGORIES = [
       "name": "Invisible",
       "type": "toggle",
       "desc": "Your character is not shown any more."
+     },
+     {
+      "name": "First person",
+      "type": "toggle",
+      "desc": "See through your character's eyes. R3 + D-pad right switches the view (PC keyboard: F9), off always goes back."
      },
      {
       "name": "Low gravity",
@@ -1173,15 +1408,26 @@ export const FEATURE_CATEGORIES = [
       "range": "100 to 300"
      },
      {
+      "name": "Superpowers (exp.)",
+      "type": "submenu",
+      "desc": "Close the menu and hold L1 + R1 or Q + E to open the power wheel."
+     },
+     {
       "name": "Super jump",
       "type": "toggle",
-      "desc": "Jumps as high as set below, with a soft landing."
+      "desc": "Jump high and far like the Hulk, set below. You always land on your feet."
      },
      {
       "name": "Jump height",
       "type": "value",
       "desc": "How high the super jump goes, from 2 to 130 metres.",
       "range": "1 to 15"
+     },
+     {
+      "name": "Jump distance",
+      "type": "value",
+      "desc": "How far the super jump carries you forward: 0 = straight up, 8 = very far.",
+      "range": "0 to 8"
      },
      {
       "name": "No clip",
@@ -1359,6 +1605,119 @@ export const FEATURE_CATEGORIES = [
     ]
    },
    {
+    "path": "Player / Superpowers",
+    "rows": [
+     {
+      "name": "Enable superpowers",
+      "type": "toggle",
+      "desc": "Hold L1 + R1, point the right stick, then use R2 to enable or L2 to disable a power."
+     },
+     {
+      "name": "Telekinesis",
+      "type": "toggle",
+      "desc": "Right click / L2 grabs. Left click / R2 throws (tap) or crushes (hold)."
+     },
+     {
+      "name": "Heat vision",
+      "type": "toggle",
+      "desc": "Burns and blows up what you look at. PC: left click / R2. PS5: R1 + R2."
+     },
+     {
+      "name": "Charge blast",
+      "type": "toggle",
+      "desc": "Hold, aim and release; two seconds charge it fully. PC: left click or R2. PS5: R1 + L2."
+     },
+     {
+      "name": "Fus Ro Dah",
+      "type": "toggle",
+      "desc": "Knock targets back with a shout. Use R1 + Circle on PS5 or left click on PC."
+     },
+     {
+      "name": "Hero flight",
+      "type": "toggle",
+      "desc": "Tap Space or Square twice to fly or land. Hold Square to rise, Circle to descend, Cross to boost."
+     },
+     {
+      "name": "Super strength",
+      "type": "toggle",
+      "desc": "Unarmed punches and kicks throw people and cars. A blow on somebody lying down crushes them."
+     },
+     {
+      "name": "Hero jump",
+      "type": "toggle",
+      "desc": "Jump while running for a higher, longer leap."
+     },
+     {
+      "name": "Hero protection",
+      "type": "toggle",
+      "desc": "Prevent damage and have NPCs and police ignore you."
+     },
+     {
+      "name": "Super speed",
+      "type": "toggle",
+      "desc": "Run at super speed with the left stick. You are not slowed down."
+     },
+     {
+      "name": "Super speed %",
+      "type": "value",
+      "desc": "Running speed in real time: 100 is normal, up to 2000. Each step adds 50.",
+      "range": "100 to 2000"
+     },
+     {
+      "name": "Slow motion",
+      "type": "toggle",
+      "desc": "Slows the world down. Also works in a vehicle."
+     },
+     {
+      "name": "Slow motion %",
+      "type": "value",
+      "desc": "World speed while slow motion is on: 5 is very slow, 100 is normal.",
+      "range": "5 to 100"
+     },
+     {
+      "name": "Speed HUD",
+      "type": "toggle",
+      "desc": "Show your speed in km/h during super speed or slow motion."
+     },
+     {
+      "name": "Water running",
+      "type": "toggle",
+      "desc": "Run across the surface with super speed or slow motion enabled."
+     },
+     {
+      "name": "Wait hours",
+      "type": "value",
+      "desc": "Select how many hours to advance.",
+      "range": "1 to 24"
+     },
+     {
+      "name": "Wait in game",
+      "type": "action",
+      "desc": "Advance the game clock by the selected hours."
+     },
+     {
+      "name": "Electric trail",
+      "type": "toggle",
+      "desc": "Leave a light trail in slow motion."
+     },
+     {
+      "name": "Contact knockback",
+      "type": "toggle",
+      "desc": "Push people aside while moving in slow motion."
+     },
+     {
+      "name": "Punch vehicles",
+      "type": "toggle",
+      "desc": "Strike vehicles in slow motion."
+     },
+     {
+      "name": "Punch pedestrians",
+      "type": "toggle",
+      "desc": "Strike pedestrians in slow motion."
+     }
+    ]
+   },
+   {
     "path": "Player / Teleport",
     "rows": [
      {
@@ -1513,7 +1872,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 63
+  "count": 88
  },
  {
   "emoji": "🔫",
@@ -2394,6 +2753,16 @@ export const FEATURE_CATEGORIES = [
       ]
      },
      {
+      "name": "Use all models",
+      "type": "toggle",
+      "desc": "Any person or animal can be a bodyguard (Pick model). Animals carry no weapon."
+     },
+     {
+      "name": "Pick model (all)",
+      "type": "submenu",
+      "desc": "Every person and animal, sorted like the Model Changer."
+     },
+     {
       "name": "Weapon",
       "type": "choice",
       "desc": "The weapon your bodyguards carry.",
@@ -2450,7 +2819,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 11
+  "count": 13
  },
  {
   "emoji": "🌴",
@@ -2881,11 +3250,6 @@ export const FEATURE_CATEGORIES = [
     "path": "Patches",
     "rows": [
      {
-      "name": "First person",
-      "type": "toggle",
-      "desc": "See through the eyes of your character. D-pad right shows the buttons."
-     },
-     {
       "name": "No depth of field",
       "type": "toggle",
       "desc": "The background stays sharp."
@@ -2948,7 +3312,7 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Unlock hidden settings",
       "type": "toggle",
-      "desc": "Adds the tab PATCHES with all ViceTuner options to the settings of the game."
+      "desc": "Adds the tab PATCHES with all ViceTuner options to the settings of the game. Needs ViceTuner (`GTM+VT_Loader.elf`)."
      },
      {
       "name": "FPS, resolution, 120 Hz, weather, FOV",
@@ -2959,6 +3323,11 @@ export const FEATURE_CATEGORIES = [
       "name": "Browser",
       "type": "info",
       "desc": "Address of ViceTuner: the IP of this PS5 and port 6160."
+     },
+     {
+      "name": "Instead of ViceTuner",
+      "type": "submenu",
+      "desc": "Without ViceTuner (`GTM_Loader.elf`, `GTM.elf`): 60 FPS, 40 FPS, 1080p, 720p, weather fix, FOV, ultrawide 21:9 / 32:9, no vignette, no dark edges, no motion blur, no bloom."
      }
     ]
    }
@@ -3260,7 +3629,12 @@ export const FEATURE_CATEGORIES = [
      {
       "name": "Refresh languages",
       "type": "action",
-      "desc": "Looks for language files in /data/GTM/languages again."
+      "desc": "Scans `/data/GTM/languages` on PS5 or `mods\\GTM\\languages` on PC."
+     },
+     {
+      "name": "[Hotkeys](PC.md#hotkeys)** (PC only)",
+      "type": "submenu",
+      "desc": "Turn shortcuts on or off individually or all at once. Reload changes from `mods\\GTM\\hotkeys.ini` or remove all bindings."
      },
      {
       "name": "Display Mode",
@@ -3356,7 +3730,7 @@ export const FEATURE_CATEGORIES = [
     ]
    }
   ],
-  "count": 18
+  "count": 19
  }
 ]
 
@@ -6677,56 +7051,56 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:e6c2cf469c6905a990431bede2cc990d4593c153176787622280877425d8788f",
-    "downloads": 83,
+    "downloads": 98,
     "name": "GTM+VT_Loader.elf",
     "size": 43882880,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM%2BVT_Loader.elf"
    },
    {
     "digest": "sha256:a2a79e368acd31378f15f1d1a272750cb6a713b61d73e75f1e490bef0ec78503",
-    "downloads": 58,
+    "downloads": 69,
     "name": "GTM.elf",
     "size": 43248200,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM.elf"
    },
    {
     "digest": "sha256:ebef47e80f4861ebb0b1aa918d870c47f4dc93992f12a4213811c90c95eebbdb",
-    "downloads": 82,
+    "downloads": 93,
     "name": "GTM_Loader.elf",
     "size": 43374512,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_Loader.elf"
    },
    {
     "digest": "sha256:7a2317634adf620b4d722d8474831e1c96ec0ae2e480c7e84ea3a3228946ce10",
-    "downloads": 182,
+    "downloads": 218,
     "name": "GTM_PC_Installer.bat",
     "size": 30127,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:ac16afbbe27014c533717a880bba69be3a95baa8cf3e51930f9407f0a8209711",
-    "downloads": 1026,
+    "downloads": 1205,
     "name": "GTM_v0.9.0_PC-XBOX.zip",
     "size": 34101478,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_v0.9.0_PC-XBOX.zip"
    },
    {
     "digest": "sha256:ff353d01756a16d48188d108cb9608d04f7bd043699b74899572e3cb209067d6",
-    "downloads": 76,
+    "downloads": 87,
     "name": "GTM_v0.9.0_PS5.zip",
     "size": 101036131,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_v0.9.0_PS5.zip"
    },
    {
     "digest": "sha256:64636ac4a0df1a21d6711a78b694ce58eacd8831212fb7a5d32f1e8e8a757e82",
-    "downloads": 411,
+    "downloads": 480,
     "name": "SHA256SUMS.txt",
     "size": 500,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/SHA256SUMS.txt"
    }
   ],
   "date": "2026-12-18T13:14:33Z",
-  "name": "GTM [v0.9.0] – PS5 & PC (XBOX)",
+  "name": "GTM [v0.9.0] – PS5 & PC (XBOX) (XBOX)",
   "prerelease": false,
   "tag": "v0.9.0",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.0"
@@ -6749,7 +7123,7 @@ export const RELEASES_FALLBACK = [
    }
   ],
   "date": "2026-12-16T23:55:44Z",
-  "name": "GTM [v0.8.6] – F5 crash quickfix (PC test build)",
+  "name": "GTM [v0.8.6] – F5 crash quickfix (PC (XBOX) test build)",
   "prerelease": true,
   "tag": "v0.8.6-f5fix",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.6-f5fix"
@@ -6758,49 +7132,49 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:2634bbd2b9aad345bb0d29eb60c9055bb91d2e46e00a3e3f09a8a362fee7d2b6",
-    "downloads": 327,
+    "downloads": 338,
     "name": "GTM.elf",
     "size": 28522280,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM.elf"
    },
    {
     "digest": "sha256:94c59ed7c562acf9b0fcb337ff00677ed5ba90200eb0346d7b8273cfa67c0f33",
-    "downloads": 352,
+    "downloads": 356,
     "name": "GTM_Loader.elf",
     "size": 29153528,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_Loader.elf"
    },
    {
     "digest": "sha256:fd844b804fe7ee28e745d3b2912afd16f7802634cc6795baf743259b888caef8",
-    "downloads": 1046,
+    "downloads": 1077,
     "name": "GTM_PC_Installer.bat",
     "size": 30058,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:b15e9d8f4da4e4841f5695d96a362da9e2f033dfc9754eaeb533001e0e8800fb",
-    "downloads": 3356,
+    "downloads": 3427,
     "name": "GTM_v0.8.6_PC-XBOX.zip",
     "size": 20042321,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_v0.8.6_PC-XBOX.zip"
    },
    {
     "digest": "sha256:20534634cadc1eb08f4cc3c7be9ddbaa24655abd898a75d229a6b5c41f798aa3",
-    "downloads": 287,
+    "downloads": 296,
     "name": "GTM_v0.8.6_PS5.zip",
     "size": 39540785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_v0.8.6_PS5.zip"
    },
    {
     "digest": "sha256:f3271b27ae3eb6935ac81e557615cf10a8794e6b94496eba75938112828edfea",
-    "downloads": 973,
+    "downloads": 976,
     "name": "SHA256SUMS.txt",
     "size": 416,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/SHA256SUMS.txt"
    }
   ],
   "date": "2026-12-14T17:03:30Z",
-  "name": "GTM [v0.8.6] – PS5 & PC (XBOX)",
+  "name": "GTM [v0.8.6] – PS5 & PC (XBOX) (XBOX)",
   "prerelease": false,
   "tag": "v0.8.6",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.6"
@@ -6830,7 +7204,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:7cc356975c2dbe08b63157ad5146f9435eaf6d2e4df0d59fbad04bb10f7033fa",
-    "downloads": 202,
+    "downloads": 203,
     "name": "GTM_v0.8.5_PC-XBOX.zip",
     "size": 20755032,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.5/GTM_v0.8.5_PC-XBOX.zip"
@@ -6851,7 +7225,7 @@ export const RELEASES_FALLBACK = [
    }
   ],
   "date": "2026-12-14T12:13:46Z",
-  "name": "GTM [v0.8.5] – PS5 & PC (XBOX)",
+  "name": "GTM [v0.8.5] – PS5 & PC (XBOX) (XBOX)",
   "prerelease": false,
   "tag": "v0.8.5",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.5"
@@ -6888,7 +7262,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:e815036c5691583459a21135cdb01a47fb65345f18bfa4f72c002b73ca2a8a73",
-    "downloads": 1212,
+    "downloads": 1213,
     "name": "GTM_v0.8.2_PC-XBOX.zip",
     "size": 19644682,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/GTM_v0.8.2_PC-XBOX.zip"
@@ -6902,14 +7276,14 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:f0f48c278a2670d76fa210981ae702ea1eb3468eb7fddc4f05131a46d6af068c",
-    "downloads": 197,
+    "downloads": 198,
     "name": "SHA256SUMS.txt",
     "size": 517,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.2/SHA256SUMS.txt"
    }
   ],
   "date": "2026-12-13T13:03:08Z",
-  "name": "GrandTheftMenu v0.8.2 – PS5 & PC",
+  "name": "GrandTheftMenu v0.8.2 – PS5 & PC (XBOX)",
   "prerelease": false,
   "tag": "v0.8.2",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.2"
@@ -6932,7 +7306,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:3a0542e1b9d58f8c5530aebdb2e29bf54e3cba4037b68e0008c361d7b494a595",
-    "downloads": 167,
+    "downloads": 168,
     "name": "GTM_PC_Installer.bat",
     "size": 12745,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_PC_Installer.bat"
@@ -6946,7 +7320,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:ceb69dbb7129cc21da080f338922b4d4da518f760864c04dc46c17eab7ae056a",
-    "downloads": 2371,
+    "downloads": 2372,
     "name": "GTM_v0.8.0_PC-XBOX.zip",
     "size": 19158692,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.0/GTM_v0.8.0_PC-XBOX.zip"
@@ -6967,7 +7341,7 @@ export const RELEASES_FALLBACK = [
    }
   ],
   "date": "2026-12-12T16:45:23Z",
-  "name": "GrandTheftMenu v0.8.0 – PS5 & PC",
+  "name": "GrandTheftMenu v0.8.0 – PS5 & PC (XBOX)",
   "prerelease": false,
   "tag": "v0.8.0",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.8.0"
@@ -6983,7 +7357,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:bfe7e7f740b496ad9fe2f6fec7f2381d6484f402e4895a79ce9a75f9beaabd2a",
-    "downloads": 244,
+    "downloads": 246,
     "name": "GTM_Loader.elf",
     "size": 25237752,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.1/GTM_Loader.elf"
@@ -7034,7 +7408,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b5213761eeef63a264842f751e748600672846a7426a243dd45b9f741d1f4470",
-    "downloads": 2732,
+    "downloads": 2738,
     "name": "GTM.elf",
     "size": 24608872,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.7.0/GTM.elf"
@@ -7092,7 +7466,7 @@ export const RELEASES_FALLBACK = [
    }
   ],
   "date": "2026-12-11T17:50:54Z",
-  "name": "GrandTheftMenu PC v0.1.1",
+  "name": "GrandTheftMenu PC (XBOX) v0.1.1",
   "prerelease": false,
   "tag": "pc-v0.1.1",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/pc-v0.1.1"
@@ -7101,7 +7475,7 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:b203186f0010b428a154d1871154a25c043ecfef1b2e7e38b576c9a64d01b61b",
-    "downloads": 46,
+    "downloads": 47,
     "name": "GTM_PC.asi",
     "size": 23508480,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.0/GTM_PC.asi"
@@ -7115,14 +7489,14 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:8656a71cf17cd886c8b0d9b29670723d3091f3add00c66d45e879a9245ef6a42",
-    "downloads": 43,
+    "downloads": 44,
     "name": "SHA256SUMS.txt",
     "size": 164,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/pc-v0.1.0/SHA256SUMS.txt"
    }
   ],
   "date": "2026-12-11T17:02:35Z",
-  "name": "GrandTheftMenu PC v0.1.0",
+  "name": "GrandTheftMenu PC (XBOX) v0.1.0",
   "prerelease": false,
   "tag": "pc-v0.1.0",
   "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/pc-v0.1.0"

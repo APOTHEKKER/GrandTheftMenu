@@ -2,15 +2,15 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.9.0**, 2026-12-18).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-20).
 
-**12** categories · **541** pages · **18,825** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
+**12** categories · **542** pages · **18,848** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [PC version](PC.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md)
 
 </div>
 
-> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Spawn Model, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; on PC, Info & Display includes language selection (English and Chinese built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and the Model Changer also has *Animal jump* and *Underwater vision*. Details: **[PC.md](PC.md)**
+> 💻 **PC version:** Player, Weapons, Money, Vehicles, Model Changer, Spawn Model, Bodyguards, World and Missions are the same on PC. Patches and Vice Extras are PS5 only; on PC, Info & Display includes language selection (English and Chinese built in) and [hotkeys](PC.md#hotkeys). On PC the Vehicle Spawner lists the vehicles of the Xbox build (no Annihilator or Jetmax, plus Voyager) and is a submenu instead of unfolding, and the Model Changer also has *Animal jump* and *Underwater vision*. PC also has *Extreme mass*, *Mass multiplier* and *Power volume %* under Superpowers, and *Quit Game* in the pause menu of the game. Details: **[PC.md](PC.md)**
 
 ---
 
@@ -38,6 +38,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.0**, 2026-12-18
 
 | Feature | Type | Description |
 |---|---|---|
+| **Fight & steal in your area** | 🔘 Toggle | Re-enable weapon, melee, vehicle entry and pickup controls on foot. |
 | **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
 | **Armor** | 🔘 Toggle | Keeps your armor full all the time. |
 | **Invisible** | 🔘 Toggle | Your character is not shown any more. |
@@ -46,6 +47,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.0**, 2026-12-18
 | **No ragdoll** | 🔘 Toggle | Hits and crashes no longer knock you over. |
 | **Fast run** | 🔘 Toggle | You run as fast as set below. |
 | **Run speed %** | 🔢 Value | How fast you run with Fast run, 100 is normal. *(range 100 to 300)* |
+| **Superpowers (exp.)** | 📂 Submenu | Close the menu and hold L1 + R1 or Q + E to open the power wheel. |
 | **Super jump** | 🔘 Toggle | Jump high and far like the Hulk, set below. You always land on your feet. |
 | **Jump height** | 🔢 Value | How high the super jump goes, from 2 to 130 metres. *(range 1 to 15)* |
 | **Jump distance** | 🔢 Value | How far the super jump carries you forward: 0 = straight up, 8 = very far. *(range 0 to 8)* |
@@ -76,6 +78,32 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.0**, 2026-12-18
 | **Shoulder swap** | 🔘 Toggle | With a firearm drawn: D-pad left puts the camera over the other shoulder. Aiming keeps that side. |
 | **Launch up** | ▶️ Action | Throws your character into the air. |
 | **Teleport** | 📂 Submenu | To the waypoint, forward, up or to exact coordinates. |
+
+### Player / Superpowers
+
+| Feature | Type | Description |
+|---|---|---|
+| **Enable superpowers** | 🔘 Toggle | Hold L1 + R1, point the right stick, then use R2 to enable or L2 to disable a power. |
+| **Telekinesis** | 🔘 Toggle | Right click / L2 grabs. Left click / R2 throws (tap) or crushes (hold). |
+| **Heat vision** | 🔘 Toggle | Burns and blows up what you look at. PC: left click / R2. PS5: R1 + R2. |
+| **Charge blast** | 🔘 Toggle | Hold, aim and release; two seconds charge it fully. PC: left click or R2. PS5: R1 + L2. |
+| **Fus Ro Dah** | 🔘 Toggle | Knock targets back with a shout. Use R1 + Circle on PS5 or left click on PC. |
+| **Hero flight** | 🔘 Toggle | Tap Space or Square twice to fly or land. Hold Square to rise, Circle to descend, Cross to boost. |
+| **Super strength** | 🔘 Toggle | Unarmed punches and kicks throw people and cars. A blow on somebody lying down crushes them. |
+| **Hero jump** | 🔘 Toggle | Jump while running for a higher, longer leap. |
+| **Hero protection** | 🔘 Toggle | Prevent damage and have NPCs and police ignore you. |
+| **Super speed** | 🔘 Toggle | Run at super speed with the left stick. You are not slowed down. |
+| **Super speed %** | 🔢 Value | Running speed in real time: 100 is normal, up to 2000. Each step adds 50. *(range 100 to 2000)* |
+| **Slow motion** | 🔘 Toggle | Slows the world down. Also works in a vehicle. |
+| **Slow motion %** | 🔢 Value | World speed while slow motion is on: 5 is very slow, 100 is normal. *(range 5 to 100)* |
+| **Speed HUD** | 🔘 Toggle | Show your speed in km/h during super speed or slow motion. |
+| **Water running** | 🔘 Toggle | Run across the surface with super speed or slow motion enabled. |
+| **Wait hours** | 🔢 Value | Select how many hours to advance. *(range 1 to 24)* |
+| **Wait in game** | ▶️ Action | Advance the game clock by the selected hours. |
+| **Electric trail** | 🔘 Toggle | Leave a light trail in slow motion. |
+| **Contact knockback** | 🔘 Toggle | Push people aside while moving in slow motion. |
+| **Punch vehicles** | 🔘 Toggle | Strike vehicles in slow motion. |
+| **Punch pedestrians** | 🔘 Toggle | Strike pedestrians in slow motion. |
 
 ### Player / Teleport
 

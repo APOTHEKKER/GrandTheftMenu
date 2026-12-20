@@ -29,6 +29,9 @@ GrandTheftMenu would not exist without these projects and their developers. **Th
 | **[Kerosene](https://github.com/ACDevkit/Kerosene)** | ACDevkit and contributors | Reference for Xbox build addresses (entity lookup, map icons). License: MIT |
 | **gta6master** · **[vicehook](https://github.com/0x000NULL/vicehook)** · **[gta6-mod-sdk](https://github.com/KillianG/gta6-mod-sdk)** | gta6master contributors · Ethan Aldrich · [KillianG](https://github.com/KillianG) | Further references for the Xbox build. License: MIT |
 
+| **Quicksilver** and **Superhero** (0.2) | their authors | Ideas for the superpowers. The mods and their files are not included |
+| **GoreVI** (0.6) | its author | The idea and the places in the game behind the gore of *Super strength*. The code is our own, the mod is not included |
+
 ## 📚 Data & pictures
 
 | Source | What for |

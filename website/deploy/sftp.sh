@@ -13,7 +13,7 @@ connect=${SFTP_CONNECT:-"ssh -a -x -o UserKnownHostsFile=$tmp/known_hosts -o Str
 run() {   # one lftp session; the commands come from stdin
   { printf 'set cmd:fail-exit yes\nset net:max-retries 3\nset net:timeout 30\n'
     printf 'set sftp:connect-program "%s"\n' "$connect"
-    printf 'open --env-password -u "%s," "sftp://%s"\n' "$SFTP_USER" "$SFTP_HOST"
+    printf 'open -u "%s" --env-password "sftp://%s"\n' "$SFTP_USER" "$SFTP_HOST"
     printf 'cd "%s"\n' "${SFTP_DIR:-.}"
     cat; } > "$tmp/cmds"
   lftp -f "$tmp/cmds"

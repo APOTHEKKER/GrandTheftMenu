@@ -497,5 +497,7 @@
   "All three ELF files and the quick start guide": "Wszystkie trzy pliki ELF i skrócona instrukcja",
   "Use GTM_Loader.elf for automatic startup, or GTM+VT_Loader.elf with ViceTuner.": "Użyj GTM_Loader.elf do automatycznego uruchamiania lub GTM+VT_Loader.elf z ViceTunerem.",
   "Download GTM_Loader.elf (or GTM+VT_Loader.elf with ViceTuner) or extract them from the PS5 ZIP. For the menu-only file, follow the full guide.": "Pobierz GTM_Loader.elf (lub GTM+VT_Loader.elf z ViceTunerem) albo wyodrębnij je z ZIP-a PS5. Dla pliku z samym menu postępuj zgodnie z pełną instrukcją.",
-  "ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM+VT_Loader.elf` again: the loader restarts ViceTuner.": "ViceTuner nie odpowiada (może się zdarzyć po trybie uśpienia). Zamknij GTA VI i poczekaj chwilę albo wyślij ponownie `GTM+VT_Loader.elf`: loader uruchomi ViceTunera ponownie."
+  "ViceTuner does not answer (this can happen after rest mode). Close GTA VI and wait a moment, or send `GTM+VT_Loader.elf` again: the loader restarts ViceTuner.": "ViceTuner nie odpowiada (może się zdarzyć po trybie uśpienia). Zamknij GTA VI i poczekaj chwilę albo wyślij ponownie `GTM+VT_Loader.elf`: loader uruchomi ViceTunera ponownie.",
+  "Windows app: sends the files to your PS5, or installs, updates and removes the PC (XBOX) menu.": "Aplikacja dla Windows: wysyła pliki na PS5 albo instaluje, aktualizuje i usuwa menu na PC (XBOX).",
+  "Download Remote Loader": "Pobierz Remote Loader"
 }

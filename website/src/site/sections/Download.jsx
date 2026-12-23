@@ -32,6 +32,7 @@ const PC_FILES = [
 ]
 
 const PS5_ZIP = { name: 'PS5 package', pattern: /^GTM_v[\d.]+_PS5\.zip$/i }
+const LOADER = { name: 'GTM Remote Loader', pattern: /^GTM-Remote-Loader_v[\d.]+\.exe$/i }
 const PS5_FILES = [
   {
     name: 'GTM_Loader.elf',
@@ -124,6 +125,7 @@ export default function Download() {
   const asset = (file) => latest?.assets.find(a => matches(file, a))
   const transfer = useDownload()
   const zip = asset(PS5_ZIP)
+  const loader = asset(LOADER)
   const hashes = asset({ name: 'SHA256SUMS.txt' })
   const older = releases.filter((r) => r !== latest)
 
@@ -160,6 +162,16 @@ export default function Download() {
             <p>{tx("All three ELF files and the quick start guide")}{zip && ' · ' + formatBytes(zip.size)}</p>
           </div>
           <DownloadButton transfer={transfer} asset={zip} fallback={latest?.url || RELEASES_URL} label={tx("Download PS5 ZIP")} />
+        </article>
+      )}
+      {loader && (
+        <article className="dl-bundle glass-card">
+          <div>
+            <h3>{loader.name}</h3>
+            <p><Counter file={LOADER} asset={loader} releases={releases} /></p>
+            <p>{tx("Windows app: sends the files to your PS5, or installs, updates and removes the PC (XBOX) menu.")}{' · ' + formatBytes(loader.size)}</p>
+          </div>
+          <DownloadButton transfer={transfer} asset={loader} fallback={latest.url || RELEASES_URL} label={tx("Download Remote Loader")} />
         </article>
       )}
       {createPortal(<DownloadProgress transfer={transfer} />, document.body)}

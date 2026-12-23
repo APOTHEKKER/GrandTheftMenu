@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-20).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-23).
 
 **12** categories · **542** pages · **18,848** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
@@ -39,6 +39,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-20
 | Feature | Type | Description |
 |---|---|---|
 | **Fight & steal in your area** | 🔘 Toggle | Re-enable weapon, melee, vehicle entry and pickup controls on foot. |
+| **Gore mode** | 🔘 Toggle | Hits can tear limbs off. Works with and without superpowers. |
 | **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
 | **Armor** | 🔘 Toggle | Keeps your armor full all the time. |
 | **Invisible** | 🔘 Toggle | Your character is not shown any more. |
@@ -97,7 +98,10 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-20
 | **Slow motion** | 🔘 Toggle | Slows the world down. Also works in a vehicle. |
 | **Slow motion %** | 🔢 Value | World speed while slow motion is on: 5 is very slow, 100 is normal. *(range 5 to 100)* |
 | **Speed HUD** | 🔘 Toggle | Show your speed in km/h during super speed or slow motion. |
-| **Water running** | 🔘 Toggle | Run across the surface with super speed or slow motion enabled. |
+| **Extreme mass** (PC only) | 🔘 Toggle | More mass in slow motion. Your normal mass comes back when you switch it off. |
+| **Mass multiplier** (PC only) | 🔢 Value | How many times your normal mass. *(range 1 to 1000)* |
+| **Power volume %** (PC only) | 🔢 Value | Loudness of the sounds of the powers. *(range 0 to 100)* |
+| **Water running** | 🔘 Toggle | Stay on the water surface. PS5: while running, with Super speed or Slow motion. PC: with Slow motion. |
 | **Wait hours** | 🔢 Value | Select how many hours to advance. *(range 1 to 24)* |
 | **Wait in game** | ▶️ Action | Advance the game clock by the selected hours. |
 | **Electric trail** | 🔘 Toggle | Leave a light trail in slow motion. |
@@ -283,6 +287,8 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-20
 | **Return to my character** | ▶️ Action | Ends the change, you are yourself again. |
 | **Animal control** | 🔘 Toggle | As an animal: attack, jump and fly. D-pad right shows the buttons. |
 | **Sound button** | 🔽 Choice | This button makes the sounds of your animal or person.<br>**Options:** Off \| D-pad left \| D-pad right \| D-pad down \| L3 |
+| **Animal jump** | 🔽 Choice | How high an animal leaps.<br>**Options:** Normal \| Over fences \| Very high |
+| **Underwater vision** | 🔽 Choice | View while an animal is fully under water. Dive with L1, rise with R1.<br>**Options:** Off \| Scuba mask \| Night vision \| Bright |
 | **Police work** | 📂 Submenu | As a police model: duty, immunity and arresting people. |
 | **Dogs** | 📂 Submenu | Dogs of all breeds. |
 | **Mammals** | 📂 Submenu | Wild and farm animals, cats and more. |

@@ -97,6 +97,16 @@ $s.Write($b, 0, $b.Length); $s.Close(); $c.Close()
 
 </details>
 
+### Option C: GTM Remote Loader (Windows)
+
+Download **`GTM-Remote-Loader_v1.0.0.exe`** from the [latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest) and start it on a Windows PC in the same network as the PS5.
+
+1. Choose **PS5** and connect to your console.
+2. Pick the ELF files from a folder, or let the app download them from the release.
+3. Send `GTM_Loader.elf` to the ELF loader (port `9021`) with GTA VI **closed**, or store it in **Payload Manager** and launch it on the PS5.
+
+Before it sends a file, the app checks on the console whether it fits the state of the game. It is new and has not been confirmed on a real console yet; options A and B work without it.
+
 ---
 
 ## 🎮 3. Start the game

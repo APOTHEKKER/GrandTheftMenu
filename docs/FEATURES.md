@@ -98,9 +98,9 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-23
 | **Slow motion** | 🔘 Toggle | Slows the world down. Also works in a vehicle. |
 | **Slow motion %** | 🔢 Value | World speed while slow motion is on: 5 is very slow, 100 is normal. *(range 5 to 100)* |
 | **Speed HUD** | 🔘 Toggle | Show your speed in km/h during super speed or slow motion. |
-| **Extreme mass** (PC only) | 🔘 Toggle | More mass in slow motion. Your normal mass comes back when you switch it off. |
-| **Mass multiplier** (PC only) | 🔢 Value | How many times your normal mass. *(range 1 to 1000)* |
-| **Power volume %** (PC only) | 🔢 Value | Loudness of the sounds of the powers. *(range 0 to 100)* |
+| **Extreme mass (PC only)** | 🔘 Toggle | More mass in slow motion. Your normal mass comes back when you switch it off. |
+| **Mass multiplier (PC only)** | 🔢 Value | How many times your normal mass. *(range 1 to 1000)* |
+| **Power volume % (PC only)** | 🔢 Value | Loudness of the sounds of the powers. *(range 0 to 100)* |
 | **Water running** | 🔘 Toggle | Stay on the water surface. PS5: while running, with Super speed or Slow motion. PC: with Slow motion. |
 | **Wait hours** | 🔢 Value | Select how many hours to advance. *(range 1 to 24)* |
 | **Wait in game** | ▶️ Action | Advance the game clock by the selected hours. |

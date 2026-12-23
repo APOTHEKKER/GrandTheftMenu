@@ -55,7 +55,7 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ### ⚠️ Known
 
-- **GTM Remote Loader is new** and has not been confirmed on a real console or a real game folder yet. Every file also works without it.
+- **GTM Remote Loader is new:** tested on a PS5; installing on PC (XBOX) has not been confirmed in a real game folder yet.
 - **Superpowers are experimental.** Save before you use them.
 - **PS5: the new things in this version have had one first test on a console.** Most of it worked, not every function has been tried. Please report problems with `/data/GTM.log`.
 - **PC: not every superpower has been tried with this build**, and *Quit Game* has not been confirmed in the game yet.

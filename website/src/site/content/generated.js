@@ -181,7 +181,7 @@ export const CHANGELOG = [
     "items": [
      {
       "kind": "changed",
-      "text": "**GTM Remote Loader is new** and has not been confirmed on a real console or a real game folder yet. Every file also works without it."
+      "text": "**GTM Remote Loader is new:** tested on a PS5; installing on PC (XBOX) (XBOX) has not been confirmed in a real game folder yet."
      },
      {
       "kind": "changed",
@@ -7216,7 +7216,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:ac16afbbe27014c533717a880bba69be3a95baa8cf3e51930f9407f0a8209711",
-    "downloads": 3130,
+    "downloads": 3136,
     "name": "GTM_v0.9.0_PC-XBOX.zip",
     "size": 34101478,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/GTM_v0.9.0_PC-XBOX.zip"
@@ -7230,7 +7230,7 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:64636ac4a0df1a21d6711a78b694ce58eacd8831212fb7a5d32f1e8e8a757e82",
-    "downloads": 1274,
+    "downloads": 1277,
     "name": "SHA256SUMS.txt",
     "size": 500,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.0/SHA256SUMS.txt"
@@ -7269,35 +7269,35 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:2634bbd2b9aad345bb0d29eb60c9055bb91d2e46e00a3e3f09a8a362fee7d2b6",
-    "downloads": 399,
+    "downloads": 400,
     "name": "GTM.elf",
     "size": 28522280,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM.elf"
    },
    {
     "digest": "sha256:94c59ed7c562acf9b0fcb337ff00677ed5ba90200eb0346d7b8273cfa67c0f33",
-    "downloads": 406,
+    "downloads": 408,
     "name": "GTM_Loader.elf",
     "size": 29153528,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_Loader.elf"
    },
    {
     "digest": "sha256:fd844b804fe7ee28e745d3b2912afd16f7802634cc6795baf743259b888caef8",
-    "downloads": 1329,
+    "downloads": 1333,
     "name": "GTM_PC_Installer.bat",
     "size": 30058,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_PC_Installer.bat"
    },
    {
     "digest": "sha256:b15e9d8f4da4e4841f5695d96a362da9e2f033dfc9754eaeb533001e0e8800fb",
-    "downloads": 3935,
+    "downloads": 3938,
     "name": "GTM_v0.8.6_PC-XBOX.zip",
     "size": 20042321,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_v0.8.6_PC-XBOX.zip"
    },
    {
     "digest": "sha256:20534634cadc1eb08f4cc3c7be9ddbaa24655abd898a75d229a6b5c41f798aa3",
-    "downloads": 343,
+    "downloads": 344,
     "name": "GTM_v0.8.6_PS5.zip",
     "size": 39540785,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.8.6/GTM_v0.8.6_PS5.zip"

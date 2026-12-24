@@ -14,6 +14,28 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.9 — 2026-12-24
+
+**New logo, Korean text on PC and the Items tab on PS5**
+
+### 🎮💻 PS5 and PC
+
+- ✨ **New logo**: white lettering with the purple G, T and M.
+
+### 💻 PC
+
+- ✨ **Korean and other scripts** in your own `.lang` files: letters the built-in fonts do not have come from the Windows fonts instead of showing as `??`.
+
+### 🎮 PS5
+
+- 🐛 With **Superpowers** switched on, the game's Items tab is reachable again: hold **L1** first, then press **R1**. The power wheel needs **L1 + R1 pressed together**.
+
+### ⚠️ Known
+
+- The Korean text and the Items tab fix have not been confirmed by the people who reported them.
+
+---
+
 ## 🏷️ v0.9.8 — 2026-12-24 (pre-release, PC)
 
 ### 💻 PC

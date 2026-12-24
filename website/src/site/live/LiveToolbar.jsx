@@ -23,7 +23,8 @@ function ToolButton({ icon, label, onClick, disabled }) {
 
 export default function LiveToolbar({ band, left, width }) {
   const { tx } = useLocale()
-  const { mode, active, undock, dock, minimize, setScale, scale, minScale, maxScale } = useLiveMenu()
+  const { mode, active, undock, dock, minimize, setScale, scale, minScale, maxScale, state, dispatch, setActive } = useLiveMenu()
+  const wheel = state.lang === 'de' ? 'Kräfterad' : state.lang === 'zh' ? '超能力轮盘' : 'Power wheel'
   const floating = mode === 'floating'
   const narrow = width < 245
   const H = 34
@@ -40,11 +41,19 @@ export default function LiveToolbar({ band, left, width }) {
           <SiteIcon name="grip" size={16} stroke={3} />
         </span>
       )}
-      {!(floating && narrow) && <span className={`gtm-live-chip ${active ? 'is-on' : ''}`} title={status}>
+      {!narrow && width > (floating ? 390 : 314) && <span className={`gtm-live-chip ${active ? 'is-on' : ''}`} title={status}>
         <i />
         <span className="gtm-live-chip-text">{active && !narrow ? status : 'LIVE'}</span>
       </span>}
       <span className="flex-1" />
+      <button type="button" className="gtm-tool-pill" title={wheel} aria-label={wheel} aria-pressed={!!state.wheel}
+        onPointerDown={e => e.stopPropagation()}
+        onClick={() => { setActive(true); dispatch({ type: 'wheel' }) }}>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" strokeDasharray="5 1.28" /><path d="M14 5 7 13h5l-2 6 7-8h-5z" />
+        </svg>
+        {width > (floating ? 298 : 197) && <span>{wheel}</span>}
+      </button>
       {floating && (
         <>
           <ToolButton icon="minus" label={tx("Smaller")} disabled={scale <= minScale + 0.001}
@@ -65,7 +74,7 @@ export default function LiveToolbar({ band, left, width }) {
           title={tx("Undock the menu and move it freely over the page")}
         >
           <SiteIcon name="undock" size={15} stroke={2.1} />
-          {width >= 188 && <span>{tx("Undock")}</span>}
+          {width >= 262 && <span>{tx("Undock")}</span>}
         </button>
       )}
     </div>

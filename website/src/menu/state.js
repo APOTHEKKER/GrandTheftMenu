@@ -4,6 +4,7 @@
 import { PAGES, PREVIEWS, ROOTS, PC_ROOTS, PC_PAGES, MODEL_PICTURES, GUARD_PICTURES, ITEM_PICTURES } from './menuData.js'
 import { KEY_ROWS, DEFAULT_COMBO, PAD_INDEX, comboText } from './keyRows.js'
 import { LANGUAGES, describe, tr, trParts } from './lang.js'
+import { PC_DESC } from './langData.js'
 import { iconFor } from './iconRules.js'
 import { ICON } from './iconEnum.js'
 
@@ -20,6 +21,7 @@ export function menuPage(pc, id) {
 }
 
 export function menuDescription(pc, lang, page, label) {
+  if (pc && PC_DESC[lang]?.[label]) return PC_DESC[lang][label]
   if (label === 'Change menu buttons') return lang === 'de'
     ? 'Wähle zwei bis vier Tasten und speichere die Kombination für diese Vorschau.'
     : 'Choose two to four buttons and save the combination for this preview.'
@@ -177,6 +179,26 @@ const setVal = (state, id, patch) => ({
   vals: { ...state.vals, [id]: { ...(state.vals[id] || {}), ...patch } },
 })
 
+export const powerSlots = ['Heat vision', 'Charge blast', 'Fus Ro Dah', 'Super strength',
+  'Super speed', 'Slow motion', 'Hero jump', 'Hero flight', 'Hero protection', 'Telekinesis']
+
+// Mirror power_row in our_menu.c. The master switch suspends the current selection.
+function setPower(state, label, on) {
+  const rows = visibleRows(state, 'power_items')
+  const set = (key, enabled) => {
+    const row = rows.find(r => r.label === key)
+    if (row) state = setVal(state, row.id, { on: enabled })
+  }
+  set(label, on)
+  if (on && powerSlots.includes(label)) {
+    set('Enable superpowers', true)
+    const ranged = powerSlots.slice(0, 3)
+    if (label === 'Telekinesis') ranged.forEach(k => set(k, false))
+    if (ranged.includes(label)) set('Telekinesis', false)
+  }
+  return state
+}
+
 function note(state, title, sub, now) {
   return { ...state, surge: state.surge + 1, note: { title, sub, until: (now || Date.now()) + NOTE_MS } }
 }
@@ -193,7 +215,24 @@ function openCategory(state, cat) {
 
 export function reducer(state, action) {
   if (action.type === 'language') return { ...state, lang: action.lang }
-  if (action.type === 'platform') return initialState(action.lang, action.pc)
+  if (action.type === 'platform') return { ...initialState(action.lang, action.pc), ...action.saved }
+  if (action.type === 'wheel' && !state.editCombo)
+    return { ...state, open: true, wheel: !state.wheel, slot: state.slot ?? 0, note: null }
+  if (state.wheel) {
+    if (action.type === 'master')
+      return setPower(state, 'Enable superpowers', !visibleRows(state, 'power_items')[0].on)
+    if (action.type === 'back' || action.type === 'toggleOpen') return { ...state, wheel: false }
+    if (action.type === 'selectCategory') state = { ...state, wheel: false }
+    else if (action.type === 'slot') return { ...state, slot: action.index }
+    else if (['move', 'adjust', 'more'].includes(action.type))
+      return { ...state, slot: (state.slot + (action.dir ?? 1) + powerSlots.length) % powerSlots.length }
+    else if (action.type === 'activate' || action.type === 'letter') {
+      const slot = action.index ?? state.slot
+      const label = powerSlots[slot]
+      const current = visibleRows(state, 'power_items').find(r => r.label === label)
+      return setPower({ ...state, slot }, label, action.type === 'letter' ? action.dir > 0 : !current.on)
+    } else return state
+  }
   if (state.editCombo) {
     if (action.type === 'back' || action.type === 'cancelCombo') return { ...state, editCombo: false }
     if (action.type === 'setCombo') {
@@ -249,7 +288,8 @@ export function reducer(state, action) {
       switch (row.k) {
         case 'toggle': {
           const on = !row.on
-          return note(setVal(state, row.id, { on }), row.text,
+          const next = row.page === 'power_items' ? setPower(state, row.label, on) : setVal(state, row.id, { on })
+          return note(next, row.text,
             tr(state.lang, on ? 'Enabled' : 'Disabled'), action.now)
         }
         case 'action':
@@ -259,7 +299,7 @@ export function reducer(state, action) {
         case 'spawn':
           return note(state, row.text, tr(state.lang, 'Done'), action.now)
         case 'submenu':
-          return row.raw.p && PAGES[row.raw.p] ? openPage(state, row.raw.p, state.stack) : state
+          return row.raw.p && menuPage(state.pc, row.raw.p) ? openPage(state, row.raw.p, state.stack) : state
         case 'fold':
           return setVal(state, row.id, { on: !row.on })
         case 'int':
@@ -337,14 +377,14 @@ function actionPrompt(row, lang) {
 export function buildModel(state) {
   const { lang } = state
   const level = top(state)
-  const page = PAGES[level.page]
+  const page = menuPage(state.pc, level.page)
   const depth = state.stack.length - 1
   const rows = visibleRows(state, level.page)
   const selected = Math.min(level.selected, Math.max(0, rows.length - 1))
   const row = rows[selected]
 
   // The path in the header: "GTM" on a category page, "GTM > parent" below it.
-  const parent = depth >= 1 ? PAGES[state.stack[state.stack.length - 2].page] : null
+  const parent = depth >= 1 ? menuPage(state.pc, state.stack[state.stack.length - 2].page) : null
   const subtitle = parent ? `GTM  >  ${trParts(lang, parent.t)}` : 'GTM'
 
   let selPos = 0
@@ -384,7 +424,8 @@ export function buildModel(state) {
       icon: iconFor(root.t),
       active: i === state.cat,
       // the amber dot: something in that category is switched on
-      dot: Object.entries(state.vals).some(([id, v]) => v.on && id.startsWith(`${root.p}/`)),
+      dot: Object.entries(state.vals).some(([id, v]) => v.on && (id.startsWith(`${root.p}/`) ||
+        (root.p === 'player_items' && id === 'power_items/0'))),
     })),
     empty: tr(lang, 'Nothing here'),
     jump: tr(lang, 'Jump'),

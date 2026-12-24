@@ -54,9 +54,24 @@ export function useMenuFonts() {
  * state, dispatch and the model of the menu. `lang` is the language it starts in.
  * `fpsEnabled` turns the page's frame counter on (only the replica shows the FPS box).
  */
+const storageKey = pc => 'gtm-preview-settings-v1-' + (pc ? 'pc' : 'ps5')
+function savedSettings(pc) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey(pc)))
+    if (saved && saved.vals && typeof saved.vals === 'object' && Array.isArray(saved.combo))
+      return { vals: saved.vals, combo: saved.combo }
+  } catch { /* private browsing */ }
+  return {}
+}
+
 export function useMenuCore({ lang = 'de', fpsEnabled = true, pc = false } = {}) {
-  const [state, dispatch] = useReducer(reducer, null, () => initialState(lang, pc))
-  if (state.pc !== pc) dispatch({ type: 'platform', lang, pc })
+  const [state, dispatch] = useReducer(reducer, null, () => ({ ...initialState(lang, pc), ...savedSettings(pc) }))
+  if (state.pc !== pc) dispatch({ type: 'platform', lang, pc, saved: savedSettings(pc) })
+  useEffect(() => {
+    try {
+      localStorage.setItem(storageKey(state.pc), JSON.stringify({ vals: state.vals, combo: state.combo }))
+    } catch { /* The preview also works without storage. */ }
+  }, [state.pc, state.vals, state.combo])
   const model = useMemo(() => buildModel(state), [state])
   const fps = useFps(fpsEnabled)
   const fontsReady = useMenuFonts()

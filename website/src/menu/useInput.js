@@ -22,6 +22,7 @@ const KEYS = {
   BracketLeft: ['letter', { dir: -1 }],
   BracketRight: ['letter', { dir: 1 }],
   KeyM: ['toggleOpen'],
+  KeyW: ['wheel'],
 }
 
 // 0 cross, 1 circle, 4 L1, 5 R1, 6 L2, 7 R2, 9 options, 12-15 d-pad.
@@ -66,10 +67,25 @@ export function useMenuInput(dispatch, options) {
     const padOn = () => !opts.current || !opts.current.pad || opts.current.pad()
     const wheelOn = () => !opts.current || !opts.current.wheelOn || opts.current.wheelOn()
 
+    const shoulders = new Set()
+    let chordUsed = false
+    const release = event => {
+      if (!shoulders.delete(event.code)) return
+      if (!chordUsed && keysOn()) send(KEYS[event.code])
+      if (!shoulders.size) chordUsed = false
+    }
+    const blur = () => { shoulders.clear(); chordUsed = false }
     const onKey = (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey) return
       if (!keysOn() || typing(event.target)) return
       if (opts.current?.editCombo && event.code !== 'Escape') return
+      if (event.code === 'KeyQ' || event.code === 'KeyE') {
+        event.preventDefault()
+        if (event.repeat) return
+        shoulders.add(event.code)
+        if (shoulders.size === 2 && !chordUsed) { chordUsed = true; send(['wheel']) }
+        return
+      }
       const hit = KEYS[event.code]
       if (!hit) return
       event.preventDefault()
@@ -89,7 +105,7 @@ export function useMenuInput(dispatch, options) {
     let frame = 0
     const was = {}
     const until = {}
-    let comboHeld = false
+    let comboHeld = false, wheelHeld = false
     const poll = () => {
       const pads = navigator.getGamepads ? navigator.getGamepads() : []
       const pad = padOn() ? Array.from(pads).find((p) => p && p.connected) : null
@@ -99,10 +115,13 @@ export function useMenuInput(dispatch, options) {
         const held = combo?.every(key => pad.buttons[PAD_INDEX[key]]?.pressed)
         if (held && !comboHeld) send(['toggleOpen'])
         comboHeld = held
+        const chord = !!(pad.buttons[4]?.pressed && pad.buttons[5]?.pressed)
+        if (chord && !held && !wheelHeld) send(['wheel'])
+        wheelHeld = chord
         for (const [index, action] of Object.entries(PAD)) {
           const i = Number(index)
           const down = !!pad.buttons[i]?.pressed
-          if (held) { was[i] = down; until[i] = Infinity; continue }
+          if (held || (chord && (i === 4 || i === 5))) { was[i] = down; until[i] = Infinity; continue }
           if (down && !was[i]) {
             send(action)
             until[i] = now + FIRST_REPEAT_MS
@@ -120,10 +139,14 @@ export function useMenuInput(dispatch, options) {
     // can be kept from scrolling), otherwise on the whole window.
     const wheelTarget = wheelEl ? wheelEl.current : window
     window.addEventListener('keydown', onKey)
+    window.addEventListener('keyup', release)
+    window.addEventListener('blur', blur)
     wheelTarget?.addEventListener('wheel', onWheel, { passive: !wheelEl })
     frame = requestAnimationFrame(poll)
     return () => {
       window.removeEventListener('keydown', onKey)
+      window.removeEventListener('keyup', release)
+      window.removeEventListener('blur', blur)
       wheelTarget?.removeEventListener('wheel', onWheel)
       cancelAnimationFrame(frame)
     }

@@ -4,6 +4,47 @@ import { buildModel, initialState, reducer, visibleRows } from '../src/menu/stat
 import { PAGES, PC_PAGES, ROOTS, PC_ROOTS } from '../src/menu/menuData.js'
 import { CATALOGS, CHANGELOG } from '../src/site/content/generated.js'
 
+test('power wheel and menu share state, independent Gore and platform settings', () => {
+  for (const pc of [false, true]) {
+    let s = initialState('de', pc)
+    const send = (type, options = {}) => { s = reducer(s, { type, ...options }) }
+    const rows = id => visibleRows(s, id)
+    const power = name => rows('power_items').find(r => r.label === name)
+    const choose = name => {
+      const index = buildModel(s).rows.findIndex(r => r.label === name)
+      assert.ok(index >= 0, name)
+      send('select', { index })
+      send('activate')
+    }
+    assert.equal(rows('power_items').length, pc ? 24 : 21)
+    assert.equal(!!power('Extreme mass'), pc)
+    if (pc) {
+      assert.equal(power('Mass multiplier').val, 1000)
+      assert.equal(power('Power volume %').val, 75)
+    }
+    choose('Gore mode')
+    assert.equal(power('Enable superpowers').on, false)
+    choose('Superpowers (exp.)')
+    choose('Telekinesis')
+    assert.equal(power('Enable superpowers').on, true)
+    send('wheel')
+    send('activate', { index: 0 })
+    assert.equal(power('Telekinesis').on, false)
+    assert.equal(power('Heat vision').on, true)
+    send('activate', { index: 3 })
+    send('back')
+    assert.equal(power('Super strength').on, true)
+    assert.equal(rows('player_items').find(r => r.label === 'Gore mode').on, true)
+    send('category', { dir: -1 })
+    if (pc) {
+      choose('Hotkeys')
+      assert.equal(buildModel(s).title, 'Tastenkürzel')
+      choose('Hotkeys enabled')
+      assert.equal(buildModel(s).rows[0].on, false)
+    }
+  }
+})
+
 test('the preview wraps within the selected platform and resets on switch', () => {
   let state = initialState('de')
   state = reducer(state, { type: 'category', dir: -1 })

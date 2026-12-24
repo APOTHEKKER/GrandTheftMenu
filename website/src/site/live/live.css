@@ -70,6 +70,12 @@
 .gtm-toolbar > * {
   pointer-events: auto;
 }
+.gtm-toolbar .gtm-tool-pill[aria-pressed=true] {
+  box-shadow: inset 0 0 0 2px #73ffe2;
+}
+.gtm-toolbar:has(.gtm-tool-grip) .gtm-tool-pill {
+  padding-inline: 8px;
+}
 .gtm-live-chip {
   display: inline-flex;
   align-items: center;

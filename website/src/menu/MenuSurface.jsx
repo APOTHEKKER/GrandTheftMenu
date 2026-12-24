@@ -8,6 +8,7 @@ import { PAD_INDEX } from './keyRows.js'
 import { KeyCap } from './Glyphs.jsx'
 import Sidebar from './Sidebar.jsx'
 import Panel from './Panel.jsx'
+import PowerWheel from './PowerWheel.jsx'
 import PreviewCard from './PreviewCard.jsx'
 import { PANEL, PANEL_CANVAS } from './theme.js'
 
@@ -63,7 +64,7 @@ export default function MenuSurface({ core, onReset, gripTitle, closedHint, hide
 
   return (
     <>
-      <Panel
+      {state.wheel ? <PowerWheel state={state} dispatch={dispatch} /> : <Panel
         m={model}
         dispatch={dispatch}
         lang={state.lang}
@@ -71,10 +72,10 @@ export default function MenuSurface({ core, onReset, gripTitle, closedHint, hide
         gripTitle={gripTitle ?? (de
           ? 'Ziehen verschiebt das Menü · Doppelklick setzt es zurück'
           : 'Drag to move the menu, double-click to put it back')}
-      />
+      />}
       {state.editCombo && <ComboPicker state={state} dispatch={dispatch} />}
       <Sidebar m={model} dispatch={dispatch} />
-      {!hidePreview && <PreviewCard preview={model.preview} bars={model.bars} />}
+      {!state.wheel && !hidePreview && <PreviewCard preview={model.preview} bars={model.bars} />}
     </>
   )
 }

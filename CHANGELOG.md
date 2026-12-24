@@ -14,6 +14,14 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.8 — 2026-12-24 (pre-release, PC)
+
+### 💻 PC
+
+- ✨ **Korean and other scripts** in your own `.lang` files: letters the built-in fonts do not have come from the Windows fonts instead of showing as `??`.
+
+---
+
 ## 🏷️ v0.9.7 — 2026-12-24 (pre-release, PS5)
 
 ### 🎮 PS5

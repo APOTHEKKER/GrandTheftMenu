@@ -15,7 +15,7 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz and frame generation.
-**New in v0.9.5** · [Superpowers](docs/FEATURES.md#-player) with their own power wheel, Gore mode, saved settings, *Quit Game* in the PC pause menu, time skip and a safer super jump.
+**New in v0.9.6** · Cars in your own area can be taken, support for the TEQUILA runner and fixes for reported problems.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/APOTHEKKER/GrandTheftMenu/total?style=for-the-badge&label=Downloads&color=2ea44f)](https://github.com/APOTHEKKER/GrandTheftMenu/releases)
@@ -73,11 +73,11 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 | File | What for |
 |---|---|
-| 🎮 **`GTM_v0.9.5_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended), `GTM+VT_Loader.elf` (with ViceTuner), `GTM.elf` (menu only) and a short guide |
-| 💻 **`GTM_v0.9.5_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for six Windows runners – see [docs/PC.md](docs/PC.md) |
+| 🎮 **`GTM_v0.9.6_PS5.zip`** ⭐ | **PS5.** `GTM_Loader.elf` (recommended), `GTM+VT_Loader.elf` (with ViceTuner), `GTM.elf` (menu only) and a short guide |
+| 💻 **`GTM_v0.9.6_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for seven Windows runners – see [docs/PC.md](docs/PC.md) |
 | 🎮 `GTM_Loader.elf` · `GTM+VT_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
-| 🖥️ `GTM-Remote-Loader_v1.0.0.exe` | **Windows app for both:** sends the PS5 files to your console, or installs, updates and removes the PC menu (new) |
+| 🖥️ `GTM-Remote-Loader_v1.0.1.exe` | **Windows app for both:** sends the PS5 files to your console, or installs, updates and removes the PC menu (new) |
 | `SHA256SUMS.txt` | Checksums of all files |
 
 ---
@@ -95,19 +95,19 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 
 ## 💻 PC version
 
-GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** and **Vodka**. The installer also recognizes **larp-amd**, **Gimzzy**, **MiniXS** and **vodka-rdna**. Same menu, same look, same preview card, with keyboard or controller. **ScriptHook VI is no longer needed.**
+GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)** under **[LarpCity](https://github.com/larpcity/larp/releases)** and **Vodka**. The installer also recognizes **larp-amd**, **Gimzzy**, **MiniXS**, **vodka-rdna** and **TEQUILA**. Same menu, same look, same preview card, with keyboard or controller. **ScriptHook VI is no longer needed.**
 
 | | |
 |---|---|
 | ✅ **Runs under** | Xbox Series build **1.0.2.1** |
-| ⚡ **Install** | Unpack **`GTM_v0.9.5_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
+| ⚡ **Install** | Unpack **`GTM_v0.9.6_PC-XBOX.zip`**, double-click **`GTM_PC_Installer.bat`** and select your runner folder or executable |
 | ⌨️ **Open the menu** | **`F5`** · `Q` / `E` category · arrows · `Enter` · `Esc` back |
 | 🎮 **Controller** | **L3 + R3 + L1 + R1** (Xbox: LS + RS + LB + RB) |
 | ⌨️ **[PC hotkeys](docs/PC.md#hotkeys)** | Select an action or toggle and press `Insert`, then a key. Manage bindings under **Info & Display → Hotkeys** or edit `mods\GTM\hotkeys.ini`. |
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
 | ❌ **PS5 only** | Patches, ViceTuner, Vice Extras |
 
-Instead of the batch file you can also use the **GTM Remote Loader** app (`GTM-Remote-Loader_v1.0.0.exe` on the release).
+Instead of the batch file you can also use the **GTM Remote Loader** app (`GTM-Remote-Loader_v1.0.1.exe` on the release).
 
 📖 Requirements, step-by-step install, controls and known issues: **[docs/PC.md](docs/PC.md)**
 

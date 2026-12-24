@@ -2,7 +2,7 @@
 
 # 💻 GrandTheftMenu for PC
 
-The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity**, **VODKA**, **larp-amd**, **MiniXS**, **vodka-rdna** or **Gimzzy LARP**. Earlier builds were tested in-game with LarpCity and VODKA. For v0.8.5 the installer has been checked against the six runner layouts. Gameplay on the four additional ports still needs verification.
+The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1.0.2.1)** running under **LarpCity**, **VODKA**, **larp-amd**, **MiniXS**, **vodka-rdna**, **TEQUILA** or **Gimzzy LARP**. Earlier builds were tested in-game with LarpCity and VODKA. For v0.8.5 the installer has been checked against the six runner layouts. Gameplay on the four additional ports still needs verification.
 
 [⬅️ Back to overview](../README.md) &nbsp;·&nbsp; [All features](FEATURES.md) &nbsp;·&nbsp; [Changelog](../CHANGELOG.md) &nbsp;·&nbsp; [Credits](../CREDITS.md)
 
@@ -19,7 +19,7 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 | | |
 |---|---|
 | 💿 **Game** | GTA VI **Xbox Series build 1.0.2.1** (`game_scarlett_master.exe`, build stamp `1794606036`) |
-| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4), **[larp-amd](https://github.com/iceboerg00/larp-amd)**, **[VODKA](https://github.com/skuza-oss/vodka)** (tested), **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)**, **[MiniXS](https://github.com/Androtim/MiniXS)** or **Gimzzy LARP** |
+| 🧩 **Runner** | **[LarpCity](https://github.com/larpcity/larp/releases)** (tested with v1.3.1-rc.4), **[larp-amd](https://github.com/iceboerg00/larp-amd)**, **[VODKA](https://github.com/skuza-oss/vodka)** (tested), **[vodka-rdna](https://github.com/VGLALALA/vodka-rdna)**, **[MiniXS](https://github.com/Androtim/MiniXS)**, **[TEQUILA](https://github.com/neon-agi/tequila)** or **Gimzzy LARP** |
 | 🖥️ **System** | Windows 10 or 11, 64-bit, DirectX 12 |
 | 🕹️ **Input** | Keyboard, Xbox controller, DualSense or DualShock 4 |
 
@@ -32,9 +32,9 @@ The GrandTheftMenu mod menu on Windows, for the **Xbox Series build of GTA VI (1
 
 1. Download **`GTM_v…_PC-XBOX.zip`** from the **[latest release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)** and unpack **all** of it into a folder.
 2. Close the game and double-click **`GTM_PC_Installer.bat`**.
-3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`) or the MiniXS folder (`MiniXS.exe`). You can also drag the folder or executable onto the installer.
+3. Select your **runner folder**, its `bin` folder or its executable – for example the LarpCity folder (with `series-x.cmd` and `bin`), the larp-amd or Gimzzy folder (`bin\larp.exe`), the VODKA or vodka-rdna folder (`vodka.exe`) the MiniXS folder (`MiniXS.exe`) or the TEQUILA folder (`runner\bin\tequila.exe`). You can also drag the folder or executable onto the installer.
 
-The installer finds the layout itself: LarpCity, larp-amd and Gimzzy keep `mods` next to `bin`; VODKA, vodka-rdna and MiniXS keep it next to the executable. A fork with a different executable name works too when exactly one executable is in the folder (or in `bin`).
+The installer finds the layout itself: LarpCity, larp-amd and Gimzzy keep `mods` next to `bin`; VODKA, vodka-rdna and MiniXS keep it next to the executable; TEQUILA uses `runner\mods`. A fork with a different executable name works too when exactly one executable is in the folder (or in `bin`).
 
 The installer then
 
@@ -45,7 +45,7 @@ The installer then
 
 Run it again for every update. **Only the installer file?** `GTM_PC_Installer.bat` also works without the ZIP: it downloads the newest package from this repository by itself.
 
-**Prefer an app?** `GTM-Remote-Loader_v1.0.0.exe` from the same release does the same with a window: it finds your runner and installs, repairs, updates or removes GTM. It keeps your menu settings unless you tick *Discard existing settings*. It is new and has not been confirmed on a real game folder yet.
+**Prefer an app?** `GTM-Remote-Loader_v1.0.1.exe` from the same release does the same with a window: it finds your runner and installs, repairs, updates or removes GTM. It keeps your menu settings unless you tick *Discard existing settings*. 
 
 > [!NOTE]
 > Windows may show *"Windows protected your PC"* for a downloaded `.bat` file. Click **More info → Run anyway**. The installer is a plain text file: open it in Notepad to see everything it does.
@@ -65,7 +65,7 @@ LarpCity/larp-amd/Gimzzy\         VODKA/vodka-rdna/MiniXS\
          └─ GTM_PC.asi                    └─ GTM_PC.asi
 ```
 
-The `mods` folder always sits next to `bin` or next to the executable.
+The `mods` folder always sits next to `bin` or next to the executable (TEQUILA: `runner\mods`).
 
 If ScriptHook VI is still installed, remove it first: `bin\xinput1_4.dll` and the folder `bin\shvi`. Two loaders at once do not work.
 

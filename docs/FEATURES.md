@@ -2,7 +2,7 @@
 
 # 📋 All Menu Features
 
-Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-23).
+Complete list of every entry in **GrandTheftMenu** (as of **v0.9.6**, 2026-12-24).
 
 **12** categories · **542** pages · **18,848** menu entries · **325** vehicles · **111** weapons · **1,071** characters & animals · **111** missions · **377** visual effects · **15,105** objects · **565** interiors
 
@@ -38,7 +38,7 @@ Complete list of every entry in **GrandTheftMenu** (as of **v0.9.5**, 2026-12-23
 
 | Feature | Type | Description |
 |---|---|---|
-| **Fight & steal in your area** | 🔘 Toggle | Re-enable weapon, melee, vehicle entry and pickup controls on foot. |
+| **Fight & steal in your area** | 🔘 Toggle | Re-enable weapon, melee, vehicle entry and pickup controls on foot, and unlock the cars around you. |
 | **Gore mode** | 🔘 Toggle | Hits can tear limbs off. Works with and without superpowers. |
 | **God mode** | 🔘 Toggle | Nothing can hurt you: no bullets, explosions, fire, crashes or falls. |
 | **Armor** | 🔘 Toggle | Keeps your armor full all the time. |

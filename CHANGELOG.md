@@ -14,6 +14,32 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.6 — 2026-12-24
+
+**Cars in your own area can be taken, TEQUILA runner support and fixes for reported problems**
+
+### 🎮💻 PS5 and PC
+
+- 🐛 **Fight & steal in your area** now also unlocks cars ("Vehicles in your neighborhood can't be stolen"). While the switch is on, this includes cars a mission keeps locked.
+- ✨ **GTM Remote Loader v1.0.1**: finds TEQUILA.
+
+### 💻 PC
+
+- ✨ **[TEQUILA](https://github.com/neon-agi/tequila)** runner: GTM Host, the installer and the Remote Loader recognize it (`runner\mods`).
+- ✨ The key which opens the menu can be changed: `menu = F4` in `hotkeys.ini`.
+
+### 🎮 PS5
+
+- 🐛 **L1 + R1** switches to the game's Items tab again.
+- 🐛 The loader picks another place when something else already uses the one it needs to start the menu.
+
+### ⚠️ Known
+
+- **TEQUILA support is new.** Please report problems with `GTM-pc.log` and `GTM_host.log`.
+- The two PS5 fixes (L1 + R1, loader) have not been confirmed by the people who reported them.
+
+---
+
 ## 🏷️ v0.9.5 — 2026-12-23
 
 **Superpowers with their own power wheel, Gore mode, saved settings, Quit Game in the PC pause menu and a safer super jump**

@@ -46,7 +46,7 @@ const pcSteps = tx => [
     title: 'Choose your runner',
     body: <>
       <p>{tx("Run the installer and select the folder for your runner.")} <code className="site-code">{PC.installer}</code></p>
-      <p>LarpCity, larp-amd, Gimzzy → <b>bin/</b><br />Vodka, vodka-rdna, MiniXS → <b>.exe</b></p>
+      <p>LarpCity, larp-amd, Gimzzy, TEQUILA → <b>bin/</b><br />Vodka, vodka-rdna, MiniXS → <b>.exe</b></p>
       <p className="in-note">{tx("The installer checks file hashes and saves replaced files under GTM-backups. Run it again to update.")}</p>
     </>,
   },

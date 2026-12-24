@@ -65,6 +65,9 @@ export default function Hero() {
           <div className="hero-ctas">
             <a href="#download" className="btn btn-primary">
               <SiteIcon name="download" size={19} stroke={2.3} />
+              {tx("Download Remote Loader")}
+            </a>
+            <a href="#download" className="btn btn-ghost">
               {tx("Download for")} {label}
             </a>
             <a href="#features" className="btn btn-ghost">

@@ -1,6 +1,7 @@
 import { useLocale } from '../Locale.jsx'
 import Wildlife from './Wildlife.jsx'
 import { Patrol } from './Spotlights.jsx'
+import HeroPowers from './HeroPowers.jsx'
 import { trParts } from '../../menu/lang.js'
 import { useMemo } from 'react'
 import { usePlatform } from '../Platform.jsx'
@@ -124,6 +125,7 @@ export default function Features() {
         </a>
       )}
     >
+      <HeroPowers />
       <Patrol />
       <Wildlife />
       <div className="feat-grid">

@@ -8,7 +8,7 @@
   position: relative;
   isolation: isolate;
   container-type: inline-size;
-  margin: clamp(60px, 8.6vw, 108px) 0 24px;
+  margin: clamp(20px, 2.4vw, 32px) 0 24px;
   border: 1px solid color-mix(in srgb, var(--glow) 33%, transparent);
   border-radius: 28px;
   background: var(--shade);
@@ -217,7 +217,7 @@
 .wild-claws { color: #fff7da; filter: drop-shadow(0 0 5px #ff5b17) drop-shadow(0 0 16px #ff2454); }
 
 @media (max-width: 760px) {
-  .wild { margin-top: 14vw; }
+  .wild { margin-top: 9vw; }
   .wild-backdrop { background: var(--shade); }
   .wild .sc-copy { width: 100%; padding: 77cqw 6cqw 7cqw; align-items: center; text-align: center; }
   .wild .sc-title { font-size: calc(2 * var(--headline, 5.3cqw)); }

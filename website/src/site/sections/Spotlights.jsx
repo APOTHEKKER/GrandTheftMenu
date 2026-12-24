@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
 import { useLocale } from '../Locale.jsx'
 import './spotlights.css'
 
@@ -73,30 +73,6 @@ export function Patrol() {
         <h3 className="sc-title">{tx('Good cop.')} <span>{tx('Bad cop.')}</span></h3>
         <h4>{tx('Play as a police officer.')}</h4>
         <p className="sc-text">{tx('Pick a police model to go on duty. Make arrests, call in backup or see what you can get away with when the wanted stars stay off.')}</p>
-      </div>
-    </article>
-  )
-}
-
-const presets = [['Sunny', '12:00'], ['Sunset', '19:30'], ['Rain', '23:00']]
-
-export function Weather() {
-  const { tx } = useLocale()
-  const [scene, setScene] = useState(1)
-  return (
-    <article className="sc-spot is-flipped">
-      <div className="sc-copy">
-        <span className="sc-kicker">{tx('World')}</span>
-        <h3 className="sc-title">{tx('Make sunset last.')}</h3>
-        <p className="sc-text">{tx('Set the hour and freeze the clock for a golden-hour drive. Switch to rain after dark and hold the weather for the whole ride.')}</p>
-        <div className="sky-options">
-          {presets.map(([label], i) => <button key={label} type="button" aria-pressed={i === scene} onClick={() => setScene(i)}>{tx(label)}</button>)}
-        </div>
-      </div>
-      <div className="sky-view" data-scene={scene}>
-        <div className="sky-photo" />
-        {scene === 2 && <div className="sky-rain" />}
-        <b>{presets[scene][1]}</b>
       </div>
     </article>
   )

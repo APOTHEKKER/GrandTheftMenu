@@ -1,12 +1,12 @@
 import { useLocale } from '../Locale.jsx'
-// Highlights: four spotlights, each with a visual made of the menu's own data -- the vehicle
-// spawner with its preview card, the Model Changer, ViceTuner, and the interface itself.
+// Highlights: spotlights for the superpowers, the vehicle spawner with its preview card, the
+// Model Changer and ViceTuner, then a grid of further things to do.
 import { useEffect, useState } from 'react'
 import { PREVIEWS } from '../../menu/menuData.js'
 import { usePlatform } from '../Platform.jsx'
 import { CATALOGS, STATS } from '../content/generated.js'
-import { PC, VICETUNER_PORT, VICETUNER_URL } from '../content/links.js'
-import { Weather } from './Spotlights.jsx'
+import { VICETUNER_PORT, VICETUNER_URL } from '../content/links.js'
+import SuperpowerSpotlight from './Superpowers.jsx'
 import Section from '../ui/Section.jsx'
 import Reveal, { useInView } from '../ui/Reveal.jsx'
 import CountUp from '../ui/CountUp.jsx'
@@ -25,7 +25,7 @@ const FEATURED = ['italirsx', 'cheetah2', 'banshee', 'infernus2', 'comet7', 'jug
 const CARS = FEATURED.map((id) => ({ id, ...PREVIEWS[id] })).filter((c) => c.img)
 const BAR_NAMES = { Speed: 'Speed', Acceleration: 'Acceleration', Braking: 'Braking', Handling: 'Handling' }
 const vehicleClasses = catalogs => catalogs.filter((c) => c.path.startsWith('Vehicles / '))
-  .map((c) => ({ name: c.path.slice('Vehicles / '.length), count: c.count }))
+  .map((c) => ({ name: c.path.split(' / ').pop(), count: c.count }))
 
 function PreviewCard({ car }) {
   const { tx } = useLocale()
@@ -71,8 +71,8 @@ function VehicleSpotlight() {
   const car = CARS[index]
 
   return (
-    <div ref={ref} className="sc-spot">
-      <Reveal from="left" className="sc-copy">
+    <div ref={ref} className="sc-spot is-flipped">
+      <Reveal from="right" className="sc-copy">
         <span className="sc-kicker"><MenuIcon name="car" size={18} /> {tx("Vehicle spawner")}</span>
         <h3 className="sc-title">
           <CountUp to={vehicles} className="text-gradient" /> {tx("rides, one button away")}
@@ -87,7 +87,7 @@ function VehicleSpotlight() {
         </ul>
       </Reveal>
 
-      <Reveal from="right" className="sc-visual sc-visual-cars">
+      <Reveal from="left" className="sc-visual sc-visual-cars">
         <div className="sc-cars-stage" onPointerEnter={() => setPaused(true)} onPointerLeave={() => setPaused(false)}>
           <PreviewCard car={car} />
           <div className="sc-thumbs" role="listbox" aria-label={tx("Pick a vehicle")}>
@@ -121,18 +121,18 @@ function namesOf(prefix, n) {
 const REELS = [
   { title: 'Birds', icon: 'parachute', names: namesOf('Birds', 18) },
   { title: 'Mammals', icon: 'sprint', names: namesOf('Mammals', 18) },
-  { title: 'Story characters', icon: 'user', names: namesOf('Story characters', 18) },
+  { title: 'Reptiles', icon: 'swap', names: namesOf('Reptiles', 18) },
 ]
 
 function ModelSpotlight() {
   const { tx, formatNumber } = useLocale()
   const { pc } = usePlatform()
   return (
-    <div className="sc-spot is-flipped">
-      <Reveal from="right" className="sc-copy">
+    <div className="sc-spot">
+      <Reveal from="left" className="sc-copy">
         <span className="sc-kicker"><MenuIcon name="swap" size={18} /> {tx("Model Changer")}</span>
         <h3 className="sc-title">
-          {tx("Be anyone.")} <span className="text-gradient">{tx("Be anything.")}</span>
+          {tx("Play as a cop.")} <span className="text-gradient">{tx("Or an alligator.")}</span>
         </h3>
         <p className="sc-text">
           {tx("Choose from")} <b>{formatNumber(STATS['characters & animals'])} {tx("characters and animals")}</b>{tx(". Switch instantly, adjust the camera distance and return to your character whenever you like. Pick a bird to fly or a police model to try Police work.")}
@@ -151,7 +151,7 @@ function ModelSpotlight() {
         </ul>
       </Reveal>
 
-      <Reveal from="left" className="sc-visual">
+      <Reveal from="right" className="sc-visual">
         <div className="sc-reels glass-card">
           {REELS.map((reel, r) => (
             <div key={tx(reel.title)} className="sc-reel" style={{ '--r': r }}>
@@ -253,8 +253,8 @@ function TunerSpotlight() {
   const { tx } = useLocale()
   const items = ['FPS unlock', '120 Hz', 'Frame generation', 'Auto HDMI VRR', 'FOV', 'Ultrawide', 'Weather fix']
   return (
-    <div className="sc-spot">
-      <Reveal from="left" className="sc-copy">
+    <div className="sc-spot is-flipped">
+      <Reveal from="right" className="sc-copy">
         <span className="sc-kicker"><MenuIcon name="gauge" size={18} /> {tx("ViceTuner built in")}</span>
         <h3 className="sc-title">
           {tx("Smoother Leonida,")} <span className="text-gradient">{tx("up to 120 Hz")}</span>
@@ -267,45 +267,36 @@ function TunerSpotlight() {
           {items.map((t) => <li key={t}><SiteIcon name="check" size={16} stroke={2.6} />{tx(t)}</li>)}
         </ul>
       </Reveal>
-      <Reveal from="right" className="sc-visual">
+      <Reveal from="left" className="sc-visual">
         <FpsGauge />
       </Reveal>
     </div>
   )
 }
 
-// --- 4. interface ------------------------------------------------------------------------------------
-function InterfaceSpotlight() {
+// --- more things to do -----------------------------------------------------------------------------
+function More() {
   const { tx } = useLocale()
   const { pc } = usePlatform()
-  const cards = pc ? [
-    { icon: 'monitor', title: 'Windows', text: PC.runners },
-    { icon: 'keyboard', title: 'Keyboard', text: 'Press F5 in story mode. Navigate with the arrow keys and switch categories with Q and E.' },
-    { icon: 'gamepad', title: 'Controller', text: 'Play with an Xbox controller, DualSense or DualShock 4.' },
-    { icon: 'globe', title: 'English', text: 'The PC (XBOX) menu is available in English. German is available on PS5.' },
-  ] : [
-    { icon: 'monitor', title: 'Native 4K', text: 'Sharp glass interface at the console’s full resolution, with picture previews.' },
-    { icon: 'globe', title: 'English & Deutsch', text: 'Every row, explanation and notification – switch any time under Info & Display.' },
-    { icon: 'info', title: 'Explains itself', text: 'Every row says what it does; D-pad → on a feature shows its buttons.' },
-    { icon: 'gamepad', title: 'Your buttons', text: 'Opens with L3 + R3 + L1 + R1 – or record your own combination.' },
+  const cards = [
+    { icon: 'warning', title: 'Gore mode', text: 'Hits can tear limbs off, with or without superpowers.' },
+    { icon: 'shield', title: 'Seven bodyguards', text: 'Pick people or animals, arm your people and let them fight whoever attacks you.' },
+    { icon: 'eye', title: 'First person', text: pc ? 'See through your character’s eyes. F9 switches the view.' : 'See through your character’s eyes. R3 + D-pad right switches the view.' },
+    { icon: 'search', title: '13,000 object pictures', text: 'Ramps, furniture, trees and more: you see an object before you place it.' },
+    { icon: 'globe', title: 'Teleport anywhere', text: 'Jump to your waypoint, to shops, police stations and homes, or to places you saved.' },
+    { icon: 'check', title: 'Saved settings', text: 'Your switches and values are still there the next time you start.' },
   ]
   return (
-    <div className="sc-ui">
-      <Reveal className="sc-ui-head">
-        <span className="sc-kicker"><MenuIcon name="star" size={18} /> {tx("The interface")}</span>
-        <h3 className="sc-title">{tx("Keyboard and controller support")}</h3>
-      </Reveal>
-      <div className="sc-ui-grid">
-        {cards.map((c, i) => (
-          <Reveal key={c.title} index={i} stagger={90} from="scale">
-            <div className="sc-ui-card glass-card is-interactive has-rim">
-              <SiteIcon name={c.icon} size={26} />
-              <h4>{tx(c.title)}</h4>
-              <p>{tx(c.text)}</p>
-            </div>
-          </Reveal>
-        ))}
-      </div>
+    <div className="sc-more">
+      {cards.map((c, i) => (
+        <Reveal key={c.title} index={i % 3} stagger={90} from="scale">
+          <div className="sc-more-card glass-card is-interactive has-rim">
+            <SiteIcon name={c.icon} size={26} />
+            <h4>{tx(c.title)}</h4>
+            <p>{tx(c.text)}</p>
+          </div>
+        </Reveal>
+      ))}
     </div>
   )
 }
@@ -317,17 +308,17 @@ export default function Showcase() {
     <Section
       id="showcase"
       eyebrow={tx("Highlights")}
-      title={tx("Made for the story")}
-      intro={tx("A few of the things people open the menu for first.")}
+      title={tx("Fly, drive, shapeshift")}
+      intro={tx("Superpowers, hundreds of vehicles and a new body whenever you want one.")}
       className="sc"
     >
       <div className="sc-spots">
+        <SuperpowerSpotlight />
         <VehicleSpotlight />
         <ModelSpotlight />
-        <Weather />
         {!pc && <TunerSpotlight />}
       </div>
-      <InterfaceSpotlight />
+      <More />
     </Section>
   )
 }

@@ -261,6 +261,18 @@ export default function Install() {
         </a>
       )}
     >
+      <Reveal className="in-easy glass-card">
+        <SiteIcon name="zap" size={24} stroke={2} />
+        <div>
+          <h3>{tx("Easiest way: GTM Remote Loader")}</h3>
+          <p>{pc ? tx("The Windows app finds your runner and installs, repairs, updates or removes the menu.")
+            : tx("The Windows app downloads the files and sends them to your PS5, or installs them in Payload Manager.")}</p>
+        </div>
+        <a href="#download" className="btn btn-primary btn-sm">
+          <SiteIcon name="download" size={16} /> {tx("Download Remote Loader")}
+        </a>
+      </Reveal>
+      <p className="in-manual">{tx("Or by hand:")}</p>
       {!pc && <div className="in-method" role="group" aria-label={tx("Installation")}>
         <button type="button" aria-pressed={!usb} onClick={() => setUsb(false)}>
           <SiteIcon name="globe" size={18} /> {tx("Network")}

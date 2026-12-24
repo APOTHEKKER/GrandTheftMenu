@@ -484,3 +484,12 @@
   .btn:is([href="#download"],.dl-btn)::before { transition: none; }
 }
 
+/* the Remote Loader leads the downloads */
+.dl-bundle.dl-loader {
+  margin: 0 0 20px;
+  background:
+    radial-gradient(90% 140% at 100% 0%, rgba(255, 24, 139, 0.24), transparent 60%),
+    linear-gradient(180deg, var(--glass-top), var(--glass-bot));
+  box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.6), 0 0 50px rgba(255, 24, 139, 0.16);
+}
+.dl-loader h3 { margin-top: 12px; font-size: clamp(18px, 2.2vw, 28px); }

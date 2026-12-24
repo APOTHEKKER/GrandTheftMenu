@@ -150,8 +150,20 @@ export default function Download() {
           </a>
         </div>
       )}
+      {loader && (
+        <article className="dl-bundle dl-loader glass-card has-rim">
+          <LightningFrame radius={22} seed={13} speed={5.5} amplitude={2} />
+          <div>
+            <span className="chip">{tx("★ Recommended")}</span>
+            <h3>{loader.name}</h3>
+            <p>{tx("Windows app: sends the files to your PS5, or installs, updates and removes the PC (XBOX) menu.")}{' · ' + formatBytes(loader.size)}</p>
+            <p><Counter file={LOADER} asset={loader} releases={releases} /></p>
+          </div>
+          <DownloadButton transfer={transfer} asset={loader} fallback={latest.url || RELEASES_URL} primary label={tx("Download Remote Loader")} />
+        </article>
+      )}
       <div className="dl-grid">
-        {files.map((f, i) => <FileCard key={f.name} file={f} asset={asset(f)} release={latest} releases={releases} index={i} transfer={transfer} />)}
+        {files.map((f, i) => <FileCard key={f.name} file={loader ? { ...f, recommended: false } : f} asset={asset(f)} release={latest} releases={releases} index={i} transfer={transfer} />)}
       </div>
 
       {!pc && (
@@ -162,16 +174,6 @@ export default function Download() {
             <p>{tx("All three ELF files and the quick start guide")}{zip && ' · ' + formatBytes(zip.size)}</p>
           </div>
           <DownloadButton transfer={transfer} asset={zip} fallback={latest?.url || RELEASES_URL} label={tx("Download PS5 ZIP")} />
-        </article>
-      )}
-      {loader && (
-        <article className="dl-bundle glass-card">
-          <div>
-            <h3>{loader.name}</h3>
-            <p><Counter file={LOADER} asset={loader} releases={releases} /></p>
-            <p>{tx("Windows app: sends the files to your PS5, or installs, updates and removes the PC (XBOX) menu.")}{' · ' + formatBytes(loader.size)}</p>
-          </div>
-          <DownloadButton transfer={transfer} asset={loader} fallback={latest.url || RELEASES_URL} label={tx("Download Remote Loader")} />
         </article>
       )}
       {createPortal(<DownloadProgress transfer={transfer} />, document.body)}

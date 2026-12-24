@@ -310,3 +310,17 @@
 .in-step-body { overflow-wrap: anywhere; }
 @media (max-width: 490px) { .in-method button { flex: 1 1 auto; padding: 10px; font-size: 14px; } }
 
+.in-easy {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding: clamp(18px, 2vw, 26px);
+  color: var(--color-rose);
+  box-shadow: inset 0 0 0 1px rgba(255, 24, 139, 0.6);
+}
+.in-easy > div { flex: 1 1 260px; }
+.in-easy h3 { font-weight: 800; font-size: 19px; color: #fff; }
+.in-easy p { margin-top: 4px; font-size: 15px; color: var(--color-dim); }
+.in-manual { margin-bottom: 14px; font-weight: 800; color: var(--color-dim); }

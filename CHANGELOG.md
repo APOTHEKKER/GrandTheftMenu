@@ -14,6 +14,14 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.7 — 2026-12-24 (pre-release, PS5)
+
+### 🎮 PS5
+
+- 🐛 With **Superpowers** switched on, the game's Items tab is reachable again: hold **L1** first, then press **R1**. The power wheel now needs **L1 + R1 pressed together**.
+
+---
+
 ## 🏷️ v0.9.6 — 2026-12-24
 
 **Cars in your own area can be taken, TEQUILA runner support and fixes for reported problems**

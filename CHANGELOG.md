@@ -34,7 +34,6 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 ### ⚠️ Known
 
 - Most features have not been checked one by one on a console yet.
-- God mode may not block all damage.
 - On 01.002.001 and on PC stay on v0.9.9.
 
 ---

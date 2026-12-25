@@ -128,10 +128,6 @@ export const CHANGELOG = [
      },
      {
       "kind": "changed",
-      "text": "God mode may not block all damage."
-     },
-     {
-      "kind": "changed",
       "text": "On 01.002.001 and on PC (XBOX) stay on v0.9.9."
      }
     ]
@@ -7362,14 +7358,14 @@ export const RELEASES_FALLBACK = [
   "assets": [
    {
     "digest": "sha256:3545827adc084e79a67010b65f8284ff3880123769c3af1a2db7f5867f68098e",
-    "downloads": 144,
+    "downloads": 146,
     "name": "GTM+VT_Loader.elf",
     "size": 44046720,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM%2BVT_Loader.elf"
    },
    {
     "digest": "sha256:8787de32df77182ddd37c1d795095d97949e2e716ef551f14d82f140e47fe7de",
-    "downloads": 60,
+    "downloads": 61,
     "name": "GTM-Remote-Loader_v1.0.1.exe",
     "size": 9226240,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM-Remote-Loader_v1.0.1.exe"
@@ -7390,14 +7386,14 @@ export const RELEASES_FALLBACK = [
    },
    {
     "digest": "sha256:df21646dd6c4c8407db4c95c714e91f2817886d99521ddf961ffbcec69a52545",
-    "downloads": 149,
+    "downloads": 151,
     "name": "GTM_Loader.elf",
     "size": 43554736,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_Loader.elf"
    },
    {
     "digest": "sha256:27bce6cfbfa3f0067895b33045c20ca591fb10ae91891c4ee408580da50a046b",
-    "downloads": 40,
+    "downloads": 41,
     "name": "GTM_PC_Installer.bat",
     "size": 30150,
     "url": "https://github.com/APOTHEKKER/GrandTheftMenu/releases/download/v0.9.9/GTM_PC_Installer.bat"

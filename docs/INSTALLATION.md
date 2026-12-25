@@ -14,6 +14,8 @@ How to get **GrandTheftMenu** onto your PS5 and how to use it.
 
 ## ✅ Requirements
 
+> 🧪 **PS5 on GTA VI 01.003.001?** Use the [pre-release v0.9.10](https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10) and its `…_1003…` files. It is not 100% stable yet and there is no guarantee that everything works. This guide is written for 01.002.001; the steps are the same.
+
 | | |
 |---|---|
 | 🎮 **Console** | PS5 or PS5 Pro with a [jailbreak](#jailbreak-guides) — [Y2JB Autoloader](https://github.com/itsPLK/ps5-y2jb-autoloader) or [WebKit Autoloader](https://github.com/itsPLK/ps5-webkit-autoloader) |

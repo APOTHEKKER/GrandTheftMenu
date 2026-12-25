@@ -14,6 +14,31 @@ Since v0.8.0 every release contains one package for PS5 (`GTM_v…_PS5.zip`) and
 
 ---
 
+## 🏷️ v0.9.10 — 2026-12-25 (pre-release, PS5 · GTA VI 01.003.001)
+
+**First support for GTA VI 01.003.001**
+
+> ⚠️ Not 100% stable yet, and there is no guarantee that everything works. It is being worked on.
+
+### 🎮 PS5
+
+- ✨ Three new files for game version **01.003.001**: `GTM_1003_Loader.elf`, `GTM+VT_1003_Loader.elf` (with ViceTuner 2.4.2) and `GTM_1003.elf`.
+- 🐛 **BuckMe:** on a save where BuckMe is not unlocked, the menu now says so and creates nothing.
+- 🔧 "Mandy replaces Lucia" and "Vicky replaces Lucia" are removed.
+
+### 🪟 GTM Remote Loader 1.1.0
+
+- ✨ Finds **pre-releases** and lets you pick the release for your game version.
+- 🔧 Refuses to send `GTM.elf` into a game of another version.
+
+### ⚠️ Known
+
+- Most features have not been checked one by one on a console yet.
+- God mode may not block all damage.
+- On 01.002.001 and on PC stay on v0.9.9.
+
+---
+
 ## 🏷️ v0.9.9 — 2026-12-24
 
 **New logo, Korean text on PC and the Items tab on PS5**

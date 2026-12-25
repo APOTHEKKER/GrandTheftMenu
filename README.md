@@ -15,6 +15,8 @@
 
 Player, weapons, vehicles, animals, missions, weather and more, right in the game with your controller.
 Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz and frame generation.
+🧪 **Game version 01.003.001 (PS5):** a first [pre-release v0.9.10](https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10) is out. Not 100% stable yet, no guarantee that everything works; work goes on.
+
 **New in v0.9.9** · New logo, Korean text in your own language files on PC and the Items tab fix on PS5.
 
 [![Latest version](https://img.shields.io/github/v/release/APOTHEKKER/GrandTheftMenu?style=for-the-badge&label=Version&color=e4167a)](https://github.com/APOTHEKKER/GrandTheftMenu/releases/latest)
@@ -41,7 +43,7 @@ Native 4K interface, picture previews and optional **ViceTuner** for FPS, 120 Hz
 ## ⚠️ Important
 
 > **Single player / story mode only.** Never use it online.
-> The menu only works with **GTA VI 01.002.001 (`PPSA38500`)** on PS5 and the **Xbox Series build 1.0.2.1** on PC. After a game update it needs a new menu version.
+> The menu only works with **GTA VI 01.002.001 (`PPSA38500`)** on PS5 and the **Xbox Series build 1.0.2.1** on PC. After a game update it needs a new menu version; for PS5 01.003.001 there is a [pre-release](https://github.com/APOTHEKKER/GrandTheftMenu/releases/tag/v0.9.10).
 > Use at your own risk. Back up your save games first.
 
 ---

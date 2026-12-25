@@ -122,7 +122,9 @@ export default function Download() {
   const { pc, label } = usePlatform()
   const files = pc ? PC_FILES : PS5_FILES
   const requirements = pc ? PC_REQUIREMENTS : PS5_REQUIREMENTS
-  const asset = (file) => latest?.assets.find(a => matches(file, a))
+  // a release can carry two loader versions: offer the higher one
+  const asset = (file) => latest?.assets.filter(a => matches(file, a))
+    .sort((a, b) => b.name.localeCompare(a.name, undefined, { numeric: true }))[0]
   const transfer = useDownload()
   const zip = asset(PS5_ZIP)
   const loader = asset(LOADER)

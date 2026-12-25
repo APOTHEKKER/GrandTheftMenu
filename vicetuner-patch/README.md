@@ -1,5 +1,10 @@
 # ViceTuner changes (GPL-3.0)
 
+> **v0.9.10 (01.003.001 pre-release):** `GTM+VT_1003_Loader.elf` contains [ViceTuner v2.4.2](https://github.com/HSgod/ViceTuner/releases/tag/v2.4.2),
+> changed the same way: the web page takes over settings changed elsewhere and the DualSense shortcuts are off.
+> The exact changes are in [`patch_vicetuner_2.4.2.py`](patch_vicetuner_2.4.2.py). SHA-256 of the original ELF:
+> `c5eec71d9b933a2b2374a1bb9a2dcc8d4213f8b62d2d050908d1b45f6d56cbc7`. The text below is about v2.3.1.
+
 `GTM_Loader.elf` contains **[ViceTuner v2.3.1](https://github.com/HSgod/ViceTuner/releases/tag/v2.3.1)** by [HSgod](https://github.com/HSgod).
 ViceTuner is licensed under the **GNU General Public License v3.0** (see [`LICENSE`](LICENSE)).
 

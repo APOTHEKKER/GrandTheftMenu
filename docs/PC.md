@@ -45,7 +45,7 @@ The installer then
 
 Run it again for every update. **Only the installer file?** `GTM_PC_Installer.bat` also works without the ZIP: it downloads the newest package from this repository by itself.
 
-**Prefer an app?** `GTM-Remote-Loader_v1.0.1.exe` from the same release does the same with a window: it finds your runner and installs, repairs, updates or removes GTM. It keeps your menu settings unless you tick *Discard existing settings*. 
+**Prefer an app?** `GTM-Remote-Loader_v1.1.0.exe` from the same release does the same with a window: it finds your runner and installs, repairs, updates or removes GTM. It keeps your menu settings unless you tick *Discard existing settings*. 
 
 > [!NOTE]
 > Windows may show *"Windows protected your PC"* for a downloaded `.bat` file. Click **More info → Run anyway**. The installer is a plain text file: open it in Notepad to see everything it does.

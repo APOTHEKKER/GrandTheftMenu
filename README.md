@@ -79,7 +79,7 @@ Get the files from **[Releases](https://github.com/APOTHEKKER/GrandTheftMenu/rel
 | 💻 **`GTM_v0.9.9_PC-XBOX.zip`** ⭐ | **PC.** The menu, GTM Host and the installer for seven Windows runners – see [docs/PC.md](docs/PC.md) |
 | 🎮 `GTM_Loader.elf` · `GTM+VT_Loader.elf` · `GTM.elf` | The PS5 files on their own, ready to send |
 | 💻 `GTM_PC_Installer.bat` | The PC installer on its own: downloads the newest PC package by itself |
-| 🖥️ `GTM-Remote-Loader_v1.0.1.exe` | **Windows app for both:** sends the PS5 files to your console, or installs, updates and removes the PC menu (new) |
+| 🖥️ `GTM-Remote-Loader_v1.1.0.exe` | **Windows app for both:** sends the PS5 files to your console, or installs, updates and removes the PC menu (new) |
 | `SHA256SUMS.txt` | Checksums of all files |
 
 ---
@@ -109,7 +109,7 @@ GrandTheftMenu also runs on Windows: the **Xbox Series build of GTA VI (1.0.2.1)
 | 🧍 **Included** | Player, Weapons, Money, Vehicles (spawner with 287 vehicles), Model Changer, Bodyguards, World, Missions (experimental) |
 | ❌ **PS5 only** | Patches, ViceTuner, Vice Extras |
 
-Instead of the batch file you can also use the **GTM Remote Loader** app (`GTM-Remote-Loader_v1.0.1.exe` on the release).
+Instead of the batch file you can also use the **GTM Remote Loader** app (`GTM-Remote-Loader_v1.1.0.exe` on the release).
 
 📖 Requirements, step-by-step install, controls and known issues: **[docs/PC.md](docs/PC.md)**
 
